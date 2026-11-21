@@ -136,15 +136,24 @@ static const ArmConfig ARM_CONFIG[N_ARMS] = {
 #endif
 
 // Ambang RSSI: WAJIB diganti hasil kalibrasi SOP Tahap 4.5
+// #ifndef (21 Nov 2026): RSSI_DETECT, RSSI_EXIT dan COOLDOWN_MS boleh diganti lewat build_flags
+// HANYA pada env uji kalibrasi yang terpisah (izin Pembimbing I untuk uji kalibrasi Candra).
+// Env esp32dev tidak menyetelnya, jadi nilainya dan binary resmi tidak berubah.
+#ifndef RSSI_DETECT
 #define RSSI_DETECT   (-100)     // dBm
+#endif
+#ifndef RSSI_EXIT
 #define RSSI_EXIT     (-105)     // dBm
+#endif
 #define RSSI_TERKALIBRASI 0      // set 1 setelah diisi hasil Tahap 4.5
 
 // ============================================================
 // 4. FSM (Tabel 4.1 naskah + Catatan Perbaikan A.2)
 // ============================================================
 #define TIMEOUT_WINDOW_MS 240000UL // D9: 240 s; T_max terpanjang S3 = 216 s
+#ifndef COOLDOWN_MS
 #define COOLDOWN_MS        60000UL // D9: jeda sebelum boleh masuk ulang
+#endif
 #ifdef UJI_GUARD
   // HANYA untuk uji meja Tahap 4.4 (env uji_guard): ambang dinaikkan di atas
   // tegangan baterai penuh supaya masuk dan keluar guard terlihat tanpa
