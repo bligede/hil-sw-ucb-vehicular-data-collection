@@ -29,3 +29,7 @@ void fsm_tick();
 
 const char* fsm_nama_state(FSMState s);
 FSMState    fsm_state_sekarang();
+
+// Mode sweep: acak urutan putaran berikutnya dan cetak baris SWEEP_PUTARAN.
+// Dipanggil saat reset agen dan sesudah keempat arm satu putaran terpakai.
+void fsm_sweep_putaran_baru();

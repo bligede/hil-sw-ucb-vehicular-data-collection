@@ -21,8 +21,11 @@
 // tetap sepanjang rentang 100 ms, sehingga tiap cuplikan hanya perlu satu
 // transaksi I2C untuk arus.
 //
-// Gerbang uji (SOP Tahap 4.1): rasio energi Arm 4 terhadap Arm 1 harus minimal
-// 2,0. Rasio mendekati 1,0 berarti pencuplikan masih di luar rentang transmisi.
+// Kriteria uji (pesan Pembimbing I 25 Nov 2026 butir 6, menggantikan ambang rasio
+// Arm 4 / Arm 1 >= 2,0 yang dicabut pada catatan 26 Okt 2026 B.1): lama
+// pencuplikan sama dengan waktu udara tiap arm, dan energi naik monoton dari
+// Arm 1 ke Arm 4. Rasio mendekati 1,0 berarti pencuplikan di luar rentang transmisi.
+// Lama pencuplikan dicetak pada baris TX sebagai us=<mikrodetik> sejak node-1.3.
 
 #pragma once
 #include <Arduino.h>
@@ -37,3 +40,5 @@ float energy_baca_vbatt_V();  // pembacaan tegangan baru, di luar transmisi;
                               // NAN bila tiga pembacaan berturut-turut gagal
 uint16_t energy_jumlah_sampel(); // cuplikan pada transmisi terakhir; nol
                                  // menandakan pencuplikan tidak berjalan
+uint32_t energy_lama_us();       // lama pencuplikan transmisi terakhir, dari
+                                 // energy_begin() sampai cuplikan penutup, mikrodetik

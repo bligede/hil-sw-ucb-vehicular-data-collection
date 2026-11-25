@@ -12,6 +12,7 @@ static uint32_t s_t_sampel_us   = 0;      // waktu cuplikan sebelumnya
 static uint32_t s_t_mulai_us    = 0;
 static uint16_t s_n_sampel      = 0;
 static float    s_i_terakhir_mA = 0.0f;   // arus cuplikan terakhir
+static uint32_t s_lama_us       = 0;      // lama pencuplikan transmisi terakhir
 
 bool energy_init() {
     if (!ina219.init()) return false;
@@ -40,6 +41,7 @@ void energy_begin() {
     s_akum_mJ       = 0.0;
     s_n_sampel      = 0;
     s_i_terakhir_mA = 0.0f;
+    s_lama_us       = 0;
     s_t_mulai_us    = micros();
     s_t_sampel_us   = s_t_mulai_us;
 }
@@ -68,6 +70,8 @@ void energy_sample() {
 float energy_end_mJ() {
     // Cuplikan penutup agar sisa rentang sesudah cuplikan terakhir ikut terhitung.
     energy_sample();
+    // Rentang yang benar-benar diintegrasikan (pesan Pembimbing I 25 Nov 2026 butir 6).
+    s_lama_us = s_t_sampel_us - s_t_mulai_us;
 
     if (s_n_sampel == 0) return 0.0f;
     return (float)s_akum_mJ;
@@ -95,3 +99,4 @@ float energy_baca_vbatt_V() {
 }
 
 uint16_t energy_jumlah_sampel() { return s_n_sampel; }
+uint32_t energy_lama_us() { return s_lama_us; }

@@ -7,14 +7,16 @@
 // Total RTC RAM yang dipakai matriks pembelajaran (params.h Bagian 7):
 //   mode SW-UCB: 4 arm x (50 slot x 4 byte + 8 byte) = 832 byte
 //   mode UCB1:   4 arm x 8 byte                      =  32 byte
-// ditambah 1 byte giliran arm untuk mode sweep; semuanya jauh di bawah
-// kapasitas 8 kB.
+// ditambah 15 byte keadaan mode sweep (posisi, urutan putaran, benih, keadaan
+// pembangkit acak, nomor putaran); semuanya jauh di bawah kapasitas 8 kB.
 //
 // Uji persistensi 50 siklus ada pada SOP Tahap 4.2.
 
 #include <Arduino.h>
 #include <Wire.h>
 #include <esp_sleep.h>
+#include <esp_system.h>
+#include "bootloader_random.h"
 #include "config/pin_map.h"
 #include "config/params.h"
 #include "modules/SW_UCB_Agent.h"
@@ -35,7 +37,11 @@ RTC_DATA_ATTR uint32_t rtc_cooldown_sampai_s = 0;
 RTC_DATA_ATTR uint32_t rtc_uptime_s          = 0;
 RTC_DATA_ATTR bool     rtc_dalam_guard       = false;
 RTC_DATA_ATTR uint32_t rtc_penanda_sah       = 0;
-RTC_DATA_ATTR uint8_t  rtc_sweep_arm         = 0;   // giliran arm, mode sweep
+RTC_DATA_ATTR uint8_t  rtc_sweep_arm         = 0;   // posisi di putaran, mode sweep
+RTC_DATA_ATTR uint8_t  rtc_sweep_urutan[N_ARMS] = {0, 1, 2, 3}; // urutan arm putaran berjalan
+RTC_DATA_ATTR uint32_t rtc_sweep_benih       = 0;   // benih yang dicetak di log
+RTC_DATA_ATTR uint32_t rtc_sweep_rng         = 1;   // keadaan xorshift32
+RTC_DATA_ATTR uint16_t rtc_sweep_putaran     = 0;   // nomor putaran sejak reset
 RTC_DATA_ATTR uint16_t rtc_seq_awal          = 0;   // penanda siklus: seq paket berindeks 0 (B.3)
 #ifdef UJI_HILANG
 RTC_DATA_ATTR uint8_t  rtc_uji_kasus         = 0;   // kasus berikutnya, env uji_hilang saja
@@ -43,7 +49,8 @@ RTC_DATA_ATTR uint8_t  rtc_uji_kasus         = 0;   // kasus berikutnya, env uji
 
 // Nilai berganti bila tata letak RTC berubah, supaya keadaan lama tidak dibaca
 // dengan susunan baru. "WUC2": AgentState dengan window bersama (firmware 1.2).
-static const uint32_t PENANDA_SAH = 0x57554332UL;
+// "WUC3": ditambah keadaan urutan acak mode sweep (node-1.3, 25 Nov 2026).
+static const uint32_t PENANDA_SAH = 0x57554333UL;
 
 SW_UCB_Agent agent(&rtc_agen);
 
@@ -56,6 +63,11 @@ static void cetak_parameter() {
     Serial.println("=====================================================");
 #if MODE_SWEEP_AKTIF
     Serial.printf ("  mode=SWEEP (arm bergiliran per siklus ACK, bukan keputusan agen)\n");
+#if defined(SWEEP_URUTAN_1234) || defined(SWEEP_URUTAN_3142)
+    Serial.printf ("  urutan=TETAP (hanya untuk mengulang uji lama)\n");
+#else
+    Serial.printf ("  urutan=ACAK per putaran 4 keputusan; benih pada baris SWEEP_BENIH\n");
+#endif
     Serial.printf ("  label log: Metode Sweep; tidak masuk analisis hipotesis\n");
     Serial.printf ("  alpha=%.2f  beta=%.2f\n", ALPHA, BETA);
 #elif MODE_SW_UCB
@@ -100,7 +112,8 @@ static void cetak_parameter() {
 #endif
 #ifdef UJI_HILANG
     Serial.println("  PERINGATAN: UJI_HILANG aktif. Node sengaja melewatkan paket per pola");
-    Serial.println("              {}, {5}, {4,5}, {8,9}, {7,8,9}, {0}. Bukan firmware penelitian.");
+    Serial.println("              {}, {5}, {4,5}, {8,9}, {7,8,9}, {0}, {0..9}, {0,1,2},");
+    Serial.println("              {} dengan ACK diabaikan. Bukan firmware penelitian.");
 #endif
     Serial.println("=====================================================");
 }
@@ -121,6 +134,19 @@ static void reset_keadaan_agen(const char* sebab) {
     rtc_uptime_s          = 0;
     rtc_sweep_arm         = 0;
     rtc_seq_awal          = 0;
+#if MODE_SWEEP_AKTIF
+    // Benih baru tiap reset agen, yaitu tiap awal sesi. Sumber entropi SAR ADC
+    // dinyalakan sebentar karena Wi-Fi dan Bluetooth tidak aktif; tanpa itu
+    // esp_random() hanya semu-acak. Benih dicetak supaya deret dapat diulang.
+    bootloader_random_enable();
+    rtc_sweep_benih = esp_random();
+    bootloader_random_disable();
+    if (rtc_sweep_benih == 0) rtc_sweep_benih = 1;   // xorshift32 tidak boleh nol
+    rtc_sweep_rng     = rtc_sweep_benih;
+    rtc_sweep_putaran = 0;
+    Serial.printf("SWEEP_BENIH benih=%lu\n", (unsigned long)rtc_sweep_benih);
+    fsm_sweep_putaran_baru();
+#endif
 #ifdef UJI_HILANG
     rtc_uji_kasus         = 0;
 #endif
@@ -166,15 +192,29 @@ void setup() {
                                     "(periksa NSS, RESET, dan tiga pin SPI)");
 
     // Nyalakan pertama kali, atau RTC RAM rusak: mulai pembelajaran dari nol.
+    bool direset = true;
     if (rtc_penanda_sah != PENANDA_SAH) {
         reset_keadaan_agen("RTC RAM kosong atau rusak");
     } else if (reset_diminta_operator()) {
         reset_keadaan_agen("tombol BOOT ditahan");
-    } else if (bangun_dari_sleep) {
-        Serial.printf("Bangun: t=%lu seq=%u vbatt=%.2fV\n",
-                      (unsigned long)agent.t(), (unsigned)rtc_pkt_seq,
-                      rtc_vbatt);
+    } else {
+        direset = false;
+        if (bangun_dari_sleep) {
+            Serial.printf("Bangun: t=%lu seq=%u vbatt=%.2fV\n",
+                          (unsigned long)agent.t(), (unsigned)rtc_pkt_seq,
+                          rtc_vbatt);
+        }
     }
+#if MODE_SWEEP_AKTIF
+    // Boot dingin tanpa reset (tombol EN, RTC RAM masih sah): deret acak berlanjut.
+    if (!direset && !bangun_dari_sleep) {
+        Serial.printf("SWEEP_LANJUT benih=%lu putaran=%u posisi=%u\n",
+                      (unsigned long)rtc_sweep_benih, (unsigned)rtc_sweep_putaran,
+                      (unsigned)rtc_sweep_arm);
+    }
+#else
+    (void)direset;
+#endif
 
     fsm_init();
 }

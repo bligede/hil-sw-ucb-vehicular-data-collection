@@ -3,7 +3,7 @@
 Arsitektur Edge-AI untuk Kendali Transmisi Otonom LoRa pada Pengumpulan Data Kendaraan: Implementasi Algoritma Sliding-Window Upper Confidence Bound pada Kanal Non-Stasioner Kendaraan.
 
 Penulis: I Gede Wahyu Wiranata (NIM 2481711013), Magister Teknik Elektro, Universitas Udayana.
-Versi firmware: node-1.3-swucb, node-1.3-ucb1, node-1.3-sweep, dan gateway-1.5 (wajib berpasangan). Tanggal dokumen: 21 November 2026. Perubahan dari node-1.2 dan gateway-1.4 (catatan Pembimbing I 1 Nov 2026, B.3): byte 0 muatan membawa indeks paket di siklus, gateway menutup siklus berdasarkan posisi paket (ACK_IDLE_MS dihapus), ACK 5 byte membawa penanda siklus yang diperiksa node, beacon diam 7000 ms, dan env uji `uji_hilang`. Perubahan 1.2 dari 1.1: agen mengikuti Persamaan 2.5 dan 2.6 (window bersama, xi di dalam akar), node mencetak indeks tiap keputusan, gateway tidak lagi mengosongkan pencacah saat ID window berganti dan mencetak # GATEWAY_BOOT.
+Versi firmware: node-1.3-swucb, node-1.3-ucb1, node-1.3-sweep, dan gateway-1.5 (wajib berpasangan). Tanggal dokumen: 25 November 2026. Perubahan dari node-1.2 dan gateway-1.4 (catatan Pembimbing I 1 Nov 2026, B.3): byte 0 muatan membawa indeks paket di siklus, gateway menutup siklus berdasarkan posisi paket (ACK_IDLE_MS dihapus), ACK 5 byte membawa penanda siklus yang diperiksa node, beacon diam 7000 ms, dan env uji `uji_hilang`. Perubahan 1.2 dari 1.1: agen mengikuti Persamaan 2.5 dan 2.6 (window bersama, xi di dalam akar), node mencetak indeks tiap keputusan, gateway tidak lagi mengosongkan pencacah saat ID window berganti dan mencetak # GATEWAY_BOOT.
 
 ## 1. Ikhtisar sistem
 
@@ -61,7 +61,8 @@ Alat yang dipakai adalah PlatformIO dengan framework Arduino untuk ESP32. Node d
 |---|---|---|
 | node | `esp32dev` | firmware penelitian, mode SW-UCB (bawaan) |
 | node | `esp32dev` dengan `-DMODE_UCB1` | pembanding UCB1 |
-| node | `esp32dev` dengan `-DMODE_SWEEP` | arm bergiliran per siklus ACK (lintasan eksplorasi) |
+| node | `sweep` (`esp32dev` dengan `-DMODE_SWEEP`) | rekaman sapuan: arm bergiliran per siklus ACK, urutan diacak tiap putaran empat keputusan dengan benih tercatat (Arahan Revisi Tesis 25 Nov 2026 B.1) |
+| node | `sweep_1234`, `sweep_3142` | sweep berurutan tetap ditambah cetak register PA, hanya untuk mengulang sweep dekat 19 Nov |
 | node | `kalibrasi_ina219` | program uji kalibrasi INA219 (Tahap 4.1) |
 | node | `uji_tx_arus`, `uji_tx_radio` | uji pencuplikan arus selama transmisi |
 | node | `uji_rtc_ram`, `uji_rtc_60s`, `uji_rtc_3600s` | uji persistensi RTC RAM (Tahap 4.2) |
@@ -158,7 +159,7 @@ Riwayat: gateway 1.2 sampai 1.4 menutup siklus menurut rentang nomor urut dan, b
 
 Perintah `W` dan ID dari Sheets tidak menyentuh pencacah siklus; ID baru berlaku sesudah siklus terbuka di-ACK. Setiap paket divalidasi sebelum dihitung: arm (4 bit bawah) 1 sampai 4, indeks (4 bit atas) 0 sampai 9 (`indeks`), tegangan paling tinggi 4,50 V, energi paling tinggi 300 mJ, jarak dari paket sah sebelumnya paling sedikit 150 ms, indeks yang sama belum diterima pada siklus yang sama (`duplikat`), siklusnya belum di-ACK (`sesudah_ack`), dan siklusnya tidak lebih lama dari siklus terakhir sampai tiga siklus ke belakang (`di_luar_siklus`; nomor urut 0 sampai 9 dikecualikan sebagai tanda NODE_RESET). Paket yang gagal dicatat sebagai `# TOLAK alasan=... indeks=...` dan tidak dihitung di ACK maupun dicetak sebagai DATA, sehingga jumlah DATA per siklus selalu sama dengan n pada ACK. Lima penolakan beruntun (selain `sesudah_ack`) membuat radio diinisialisasi ulang (`# RADIO_REINIT`). Validasi ditambahkan sejak gateway 1.4, setelah radio gateway terbukti membaca paket yang sama berulang kali (ACK berisi 19) dan menghasilkan paket palsu beruntun pada 1 November 2026.
 
-Uji (B.3): env node `uji_hilang` melewatkan paket menurut pola berulang per siklus {}, {5}, {4,5}, {8,9}, {7,8,9}, {0} (mencetak `UJI_HILANG kasus=<i> lewati=<daftar>` dan `LEWATI seq=<s> indeks=<k>`; paket yang dilewati tetap ditunggu selama waktu udaranya dan dihitung terkirim, energinya 0). `tools/cek_uji_hilang.py` memeriksa kriteria Pembimbing I per kasus: node mendengar ACK dan jumlah pada ACK sama dengan jumlah paket yang tercatat di gateway.
+Uji (B.3): env node `uji_hilang` melewatkan paket menurut pola berulang per siklus {}, {5}, {4,5}, {8,9}, {7,8,9}, {0}, {0..9}, {0,1,2}, dan {} dengan ACK diabaikan node (tiga kasus terakhir sejak 25 Nov 2026, pesan Pembimbing I butir 7c dan 7d; perilaku yang diharapkan ditulis lebih dulu di `docs/SYARAT_PASANGAN_FIRMWARE_25NOV2026.md`) (mencetak `UJI_HILANG kasus=<i> lewati=<daftar>` dan `LEWATI seq=<s> indeks=<k>`; paket yang dilewati tetap ditunggu selama waktu udaranya dan dihitung terkirim, energinya 0). `tools/cek_uji_hilang.py` memeriksa kriteria Pembimbing I per kasus: node mendengar ACK dan jumlah pada ACK sama dengan jumlah paket yang tercatat di gateway.
 
 ### 4.6 Perintah serial gateway (115200 baud)
 
@@ -187,7 +188,9 @@ Deep sleep menghapus RAM biasa dan memulai program dari awal. Karena itu seluruh
 | `rtc_vbatt`, `rtc_e_prev_mJ` | tegangan bus terakhir dan energi paket sebelumnya |
 | `rtc_cooldown_sampai_s`, `rtc_uptime_s` | waktu cooldown dan waktu hidup kumulatif |
 | `rtc_dalam_guard` | status BATTERY_GUARD |
-| `rtc_sweep_arm` | giliran arm pada mode sweep |
+| `rtc_sweep_arm` | posisi di putaran berjalan pada mode sweep (0..3) |
+| `rtc_sweep_urutan` | urutan arm putaran berjalan |
+| `rtc_sweep_benih`, `rtc_sweep_rng`, `rtc_sweep_putaran` | benih yang dicetak, keadaan xorshift32, nomor putaran sejak reset |
 | `rtc_seq_awal` | penanda siklus berjalan: nomor urut paket berindeks 0 (node-1.3) |
 | `rtc_uji_kasus` | kasus berikutnya pada env `uji_hilang` (hanya ada pada build itu) |
 | `rtc_penanda_sah` | penanda keabsahan RTC RAM (0x57554342) |
@@ -241,7 +244,9 @@ Reset keadaan agen (`reset_keadaan_agen()` di `main.cpp`) mengembalikan `t`, `N`
 
 Mode UCB1 (pembanding) memakai rata-rata kumulatif dan `ln(t)` tanpa batas jendela, dengan `XI` di dalam akar seperti SW-UCB dan fungsi reward yang sama; hanya itu perbedaannya, supaya selisih hasil murni berasal dari jendela geser.
 
-Mode sweep tidak memakai keputusan agen: arm bergantian 1, 2, 3, 4 per siklus ACK (`rtc_sweep_arm`), dan agen tetap menerima reward supaya keadaan RTC konsisten.
+Mode sweep tidak memakai keputusan agen: arm bergantian per siklus ACK, dan agen tetap menerima reward supaya keadaan RTC konsisten. Sejak node-1.3 (Arahan Revisi Tesis 25 Nov 2026 B.1) urutan keempat arm diacak tiap putaran dengan Fisher-Yates di atas xorshift32. Benih diambil dari `esp_random()` dengan sumber entropi SAR ADC dinyalakan sebentar, satu kali tiap reset agen, dan dicetak sebagai `SWEEP_BENIH benih=<n>`; tiap putaran baru dicetak sebagai `SWEEP_PUTARAN p=<n> urutan=a,b,c,d`. Keadaan pembangkit ada di RTC RAM, jadi giliran berlanjut lintas deep sleep dan lintas lintasan. Siklus yang terpotong `timeout_window` tidak memajukan giliran, sehingga arm itu diulang pada window berikutnya. Boot dingin tanpa reset (tombol EN) mencetak `SWEEP_LANJUT benih=.. putaran=.. posisi=..`. `tools/urutan_sweep.py` membangun ulang deret dari benih dan memeriksa log. Urutan tetap tersedia lewat `-DSWEEP_URUTAN_1234` atau `-DSWEEP_URUTAN_3142`. Penanda RTC berganti dari "WUC2" ke "WUC3", jadi nyala pertama sesudah pemrograman selalu me-reset agen.
+
+Baris TX node-1.3: `TX seq=<s> arm=<a> e=<mJ>mJ n=<cuplikan> k=<indeks> us=<lama pencuplikan>`. Nilai `us` adalah rentang yang diintegrasikan modul energi, dari `energy_begin()` sampai cuplikan penutup sesudah TxDone (pesan Pembimbing I 25 Nov 2026 butir 6).
 
 ### 5.4 Fungsi reward
 

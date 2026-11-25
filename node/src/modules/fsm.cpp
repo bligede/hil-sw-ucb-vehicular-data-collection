@@ -19,6 +19,9 @@ extern uint32_t rtc_cooldown_sampai_s;
 extern uint32_t rtc_uptime_s;
 extern bool     rtc_dalam_guard;
 extern uint8_t  rtc_sweep_arm;
+extern uint8_t  rtc_sweep_urutan[];
+extern uint32_t rtc_sweep_rng;
+extern uint16_t rtc_sweep_putaran;
 extern uint16_t rtc_seq_awal;
 #ifdef UJI_HILANG
 extern uint8_t  rtc_uji_kasus;
@@ -40,7 +43,14 @@ static const uint16_t UJI_HILANG_POLA[] = {
     (1u << 8) | (1u << 9),           // kasus 3: dua terakhir
     (1u << 7) | (1u << 8) | (1u << 9), // kasus 4: tiga terakhir
     (1u << 0),                       // kasus 5: paket pertama
+    // Tiga kasus berikut ditambahkan menurut pesan Pembimbing I 25 Nov 2026 butir 7c dan 7d.
+    0x3FFu,                          // kasus 6: seluruh sepuluh paket
+    (1u << 0) | (1u << 1) | (1u << 2), // kasus 7: tiga pertama
+    (1u << 15),                      // kasus 8: semua terkirim, ACK diabaikan node (ACK hilang)
 };
+// Bit 15: node tidak mendengarkan ACK siklus itu, meniru ACK yang hilang di kanal
+// sementara gateway menerima seluruh paket (perilaku beacon diam, butir 7d).
+static const uint16_t UJI_HILANG_ABAIKAN_ACK = (1u << 15);
 static const uint8_t UJI_HILANG_N_KASUS = sizeof(UJI_HILANG_POLA) / sizeof(UJI_HILANG_POLA[0]);
 // Waktu udara terukur per arm (DOKUMENTASI_FIRMWARE.md Bagian 4.1), dibulatkan ke ms.
 static const uint16_t UJI_HILANG_WAKTU_UDARA_MS[N_ARMS] = {83, 83, 99, 107};
@@ -55,7 +65,8 @@ static void cetak_kasus_uji(uint8_t kasus, uint16_t pola) {
             pos += snprintf(daftar + pos, sizeof(daftar) - pos, "%s%u", pos ? "," : "", (unsigned)k);
         }
     }
-    Serial.printf("UJI_HILANG kasus=%u lewati={%s}\n", (unsigned)kasus, daftar);
+    Serial.printf("UJI_HILANG kasus=%u lewati={%s}%s\n", (unsigned)kasus, daftar,
+                  (pola & UJI_HILANG_ABAIKAN_ACK) ? " abaikan_ack" : "");
 }
 #endif
 
@@ -89,18 +100,60 @@ static void tidur(uint64_t detik) {
     esp_deep_sleep((uint64_t)detik * 1000000ULL);
 }
 
+// ------------------------------ sweep -------------------------------------
+#if MODE_SWEEP_AKTIF
+// Urutan arm mode sweep diacak tiap putaran empat keputusan, dengan benih yang
+// dicetak di log (Arahan Revisi Tesis 25 Nov 2026 B.1). Pada skenario tercepat
+// hanya ada sekitar dua keputusan per lintasan, sehingga urutan tetap 1, 2, 3, 4
+// akan selalu menaruh arm yang sama di bagian zona yang sama.
+//
+// Pembangkit xorshift32 (Marsaglia, 2003). Keadaannya disimpan di RTC RAM, jadi
+// deret berlanjut lintas deep sleep dan lintas lintasan; giliran tidak kembali
+// ke awal pada contact window berikutnya. Seluruh deret dapat dibangun ulang dari
+// benih pada baris SWEEP_BENIH dengan tools/urutan_sweep.py.
+static_assert(N_ARMS == 4, "baris SWEEP_PUTARAN mencetak empat arm");
+
+static uint32_t sweep_acak() {
+    uint32_t x = rtc_sweep_rng;
+    x ^= x << 13;
+    x ^= x >> 17;
+    x ^= x << 5;
+    rtc_sweep_rng = x;
+    return x;
+}
+
+void fsm_sweep_putaran_baru() {
+#if defined(SWEEP_URUTAN_1234) || defined(SWEEP_URUTAN_3142)
+    // Urutan tetap hanya untuk mengulang uji lama (sweep dekat 19 Nov, C.3).
+#ifdef SWEEP_URUTAN_3142
+    static const uint8_t TETAP[N_ARMS] = {2, 0, 3, 1};
+#else
+    static const uint8_t TETAP[N_ARMS] = {0, 1, 2, 3};
+#endif
+    for (uint8_t i = 0; i < N_ARMS; i++) rtc_sweep_urutan[i] = TETAP[i];
+#else
+    // Fisher-Yates dari urutan 1, 2, 3, 4 pada setiap putaran.
+    for (uint8_t i = 0; i < N_ARMS; i++) rtc_sweep_urutan[i] = i;
+    for (uint8_t i = N_ARMS - 1; i > 0; i--) {
+        const uint8_t j = (uint8_t)(sweep_acak() % (uint32_t)(i + 1));
+        const uint8_t t = rtc_sweep_urutan[i];
+        rtc_sweep_urutan[i] = rtc_sweep_urutan[j];
+        rtc_sweep_urutan[j] = t;
+    }
+#endif
+    rtc_sweep_arm = 0;
+    rtc_sweep_putaran++;
+    Serial.printf("SWEEP_PUTARAN p=%u urutan=%u,%u,%u,%u\n", (unsigned)rtc_sweep_putaran,
+                  (unsigned)(rtc_sweep_urutan[0] + 1), (unsigned)(rtc_sweep_urutan[1] + 1),
+                  (unsigned)(rtc_sweep_urutan[2] + 1), (unsigned)(rtc_sweep_urutan[3] + 1));
+}
+#endif
+
 // ------------------------- CONTACT_WINDOW ---------------------------------
 static void kirim_satu_paket() {
 #if MODE_SWEEP_AKTIF
-    // Arm tetap sepanjang satu siklus ACK; berganti di evaluasi_reward().
-    // SWEEP_URUTAN (indeks 0-based) mengatur urutan giliran; bawaan 1, 2, 3, 4.
-    // C.3 (catatan 2 Nov 2026) meminta urutan diubah, misalnya 3, 1, 4, 2.
-#ifdef SWEEP_URUTAN_3142
-    static const uint8_t SWEEP_URUTAN[N_ARMS] = {2, 0, 3, 1};
-#else
-    static const uint8_t SWEEP_URUTAN[N_ARMS] = {0, 1, 2, 3};
-#endif
-    uint8_t arm_idx = SWEEP_URUTAN[rtc_sweep_arm % N_ARMS];
+    // Arm tetap sepanjang satu siklus ACK; posisi putaran maju di evaluasi_reward().
+    uint8_t arm_idx = rtc_sweep_urutan[rtc_sweep_arm % N_ARMS];
 #else
     // Satu keputusan per siklus ACK (naskah Bab III): arm dipilih pada paket pertama
     // siklus dan dipakai sepuluh paket, sehingga t naik satu per siklus. rtc_ack_counter
@@ -169,9 +222,11 @@ static void kirim_satu_paket() {
     rtc_ack_counter++;
 
     // k = indeks paket di siklus, ditambahkan di ujung baris pada node-1.3.
-    Serial.printf("TX seq=%u arm=%u e=%.2fmJ n=%u k=%u\n",
+    // us = lama pencuplikan energi transmisi ini (pesan Pembimbing I 25 Nov 2026 butir 6).
+    Serial.printf("TX seq=%u arm=%u e=%.2fmJ n=%u k=%u us=%lu\n",
                   (unsigned)p.seq, (unsigned)p.arm, e_mJ,
-                  (unsigned)energy_jumlah_sampel(), (unsigned)indeks);
+                  (unsigned)energy_jumlah_sampel(), (unsigned)indeks,
+                  (unsigned long)energy_lama_us());
 
     if (rtc_ack_counter >= ACK_SETIAP_N) s_state = STATE_REWARD_EVAL;
 }
@@ -196,7 +251,19 @@ static void kirim_satu_paket() {
 // kendaraan menjauh, bukan akibat pilihan arm. Pengaruhnya melemah seiring
 // bertambahnya jumlah jendela dan perlu disebut di Bab Pembahasan.
 static void evaluasi_reward() {
+#ifdef UJI_HILANG
+    int n_diterima;
+    if (s_pola_lewati & UJI_HILANG_ABAIKAN_ACK) {
+        // Radio tidak menerima selama batas tunggu ACK, seolah ACK hilang di kanal.
+        Serial.println("UJI_HILANG ACK diabaikan");
+        delay(ACK_TIMEOUT_MS);
+        n_diterima = -1;
+    } else {
+        n_diterima = radio_tunggu_ack(rtc_seq_awal);
+    }
+#else
     int n_diterima = radio_tunggu_ack(rtc_seq_awal);
+#endif
     float reward;
     bool kendaraan_pergi = false;
 
@@ -233,9 +300,11 @@ static void evaluasi_reward() {
                   (unsigned)(rtc_arm_sekarang + 1), reward);
 
 #if MODE_SWEEP_AKTIF
-    // Giliran lanjut ke arm berikutnya, juga lintas contact window, sehingga
-    // sebaran siklus antar-arm tetap merata sepanjang sesi.
-    rtc_sweep_arm = (uint8_t)((rtc_sweep_arm + 1) % N_ARMS);
+    // Giliran lanjut ke arm berikutnya dalam putaran, juga lintas contact window,
+    // sehingga sebaran siklus antar-arm tetap merata sepanjang sesi. Siklus yang
+    // terpotong timeout_window tidak sampai ke sini, jadi arm-nya diulang.
+    rtc_sweep_arm++;
+    if (rtc_sweep_arm >= N_ARMS) fsm_sweep_putaran_baru();
 #endif
 
     rtc_ack_counter = 0;

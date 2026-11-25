@@ -8,6 +8,14 @@ paket berindeks 0), lalu memeriksa kriteria Pembimbing I per kasus:
   LULUS bila pada setiap siklus kasus itu node mendengar ACK (tidak ada "ACK timeout")
   dan jumlah pada ACK sama dengan jumlah paket yang tercatat di gateway.
 
+Dua jenis kasus tambahan (pesan Pembimbing I 25 Nov 2026 butir 7c dan 7d) memakai kriteria
+yang dituliskan sebelum uji dijalankan (docs/SYARAT_PASANGAN_FIRMWARE_25NOV2026.md):
+  - seluruh sepuluh paket dilewati: LULUS bila node mencatat ACK timeout dan gateway tidak
+    mengirim ACK maupun mencatat DATA untuk siklus itu;
+  - "abaikan_ack" (node tidak mendengarkan ACK): LULUS bila node mencatat ACK timeout dan
+    gateway mengirim ACK berpenanda siklus itu dengan n sama dengan jumlah DATA-nya.
+Untuk kedua jenis itu dicetak juga jeda tanpa DATA di gateway sampai siklus berikutnya.
+
 Untuk tiap siklus dibandingkan tiga angka: n yang diterima node (baris ACK_TERIMA,
 cadangan dari REWARD pdr=), n pada baris ACK gateway untuk seq_awal itu (kolom ke-4,
 seq_awal di kolom ke-5), dan jumlah baris DATA gateway bernomor urut seq_awal..seq_awal+9
@@ -28,7 +36,7 @@ import csv
 import re
 import sys
 
-RE_KASUS = re.compile(r"UJI_HILANG kasus=(\d+) lewati=\{([\d,]*)\}")
+RE_KASUS = re.compile(r"UJI_HILANG kasus=(\d+) lewati=\{([\d,]*)\}( abaikan_ack)?")
 RE_TX = re.compile(r"\bTX seq=(\d+) arm=(\d+) .*\bk=(\d+)")
 RE_LEWATI = re.compile(r"\bLEWATI seq=(\d+) indeks=(\d+)")
 RE_ACK_TERIMA = re.compile(r"ACK_TERIMA n=(\d+) penanda=(\d+)")
@@ -39,9 +47,10 @@ N_SIKLUS = 10
 
 
 class SiklusNode:
-    def __init__(self, kasus, lewati):
+    def __init__(self, kasus, lewati, abaikan=False):
         self.kasus = kasus
         self.lewati = lewati
+        self.abaikan = abaikan  # node sengaja tidak mendengarkan ACK
         self.seq_awal = None
         self.arm = None
         self.n_tx = 0           # paket dipancarkan
@@ -78,7 +87,7 @@ def baca_node(berkas):
         m = RE_KASUS.search(baris)
         if m:
             lew = tuple(int(x) for x in m.group(2).split(",") if x)
-            kasus_tunda = (int(m.group(1)), lew)
+            kasus_tunda = (int(m.group(1)), lew, bool(m.group(3)))
             continue
         m_tx = RE_TX.search(baris)
         m_lw = RE_LEWATI.search(baris)
@@ -87,9 +96,9 @@ def baca_node(berkas):
             k = int(m_tx.group(3)) if m_tx else int(m_lw.group(2))
             if k == 0 or cur is None or cur.selesai:
                 tutup("siklus baru sebelum evaluasi ACK")
-                kasus, lew = kasus_tunda if kasus_tunda else (None, ())
+                kasus, lew, abaikan = kasus_tunda if kasus_tunda else (None, (), False)
                 kasus_tunda = None
-                cur = SiklusNode(kasus, lew)
+                cur = SiklusNode(kasus, lew, abaikan)
                 siklus.append(cur)
             if cur.seq_awal is None:
                 cur.seq_awal = (seq - k) & 0xFFFF
@@ -132,10 +141,11 @@ def baca_node(berkas):
 
 
 def baca_gateway(berkas):
-    """Kembalikan daftar siklus gateway berurutan: (seq_awal, n_ack, n_data, seq_data)."""
+    """Kembalikan daftar siklus gateway berurutan (seq_awal, n_ack, n_data, seq_data),
+    jumlah baris # TOLAK, dan daftar (ts_ms, seq) seluruh baris DATA."""
     with open(berkas, "rb") as f:
         teks = f.read().decode("utf-8", "replace").replace("\x00", "")
-    hasil, data, tolak = [], [], 0
+    hasil, data, tolak, waktu = [], [], 0, []
     for baris in teks.splitlines():
         if baris.startswith("# TOLAK"):
             tolak += 1
@@ -151,6 +161,7 @@ def baca_gateway(berkas):
         try:
             if kol[0] == "DATA":
                 data.append(int(kol[3]))
+                waktu.append((int(kol[1]), int(kol[3])))
             else:
                 n_ack = int(kol[3])
                 if not kol[4].strip():
@@ -164,7 +175,19 @@ def baca_gateway(berkas):
                 data = []
         except ValueError:
             continue
-    return hasil, tolak
+    return hasil, tolak, waktu
+
+
+def jeda_tanpa_data(waktu, seq_awal):
+    """Jeda (s) dari DATA terakhir bernomor < seq_awal+10 ke DATA pertama bernomor
+    >= seq_awal+10, serta indeks paket DATA pertama itu di siklusnya."""
+    batas = (seq_awal + N_SIKLUS) & 0xFFFF
+    sebelum = [t for t, q in waktu if 1 <= ((batas - q) & 0xFFFF) <= 3 * N_SIKLUS]
+    sesudah = [(t, q) for t, q in waktu if ((q - batas) & 0xFFFF) < 3 * N_SIKLUS]
+    if not sebelum or not sesudah:
+        return None, None
+    t1, q1 = min(sesudah)
+    return (t1 - max(sebelum)) / 1000.0, ((q1 - batas) & 0xFFFF) % N_SIKLUS
 
 
 def cocokkan(sn, gw, mulai):
@@ -192,7 +215,7 @@ def main():
         ap.error("sebutkan --awalan, atau --node dan --gateway")
 
     siklus = baca_node(node)
-    gw, n_tolak_gw = baca_gateway(gwy)
+    gw, n_tolak_gw, waktu_gw = baca_gateway(gwy)
 
     sah = [s for s in siklus if s.potong is None]
     potong = [s for s in siklus if s.potong is not None]
@@ -214,9 +237,20 @@ def main():
         dengar = (not s.timeout) and n_node is not None
         n_ack_gw = g["n_ack"] if g else None
         n_data_gw = g["n_data"] if g else None
-        lulus = dengar and g is not None and n_node == n_ack_gw == n_data_gw
+        semua_lewat = len(s.lewati) == N_SIKLUS
+        if semua_lewat:
+            data_siklus = [q for _, q in waktu_gw if ((q - s.seq_awal) & 0xFFFF) < N_SIKLUS]
+            lulus = s.timeout and g is None and not data_siklus
+        elif s.abaikan:
+            lulus = s.timeout and g is not None and n_ack_gw == n_data_gw
+        else:
+            lulus = dengar and g is not None and n_node == n_ack_gw == n_data_gw
         catatan = []
-        if g is None:
+        if semua_lewat or s.abaikan:
+            jeda, k1 = jeda_tanpa_data(waktu_gw, s.seq_awal)
+            if jeda is not None:
+                catatan.append("jeda tanpa DATA %.2f s sampai paket indeks %d siklus berikutnya" % (jeda, k1))
+        if g is None and not semua_lewat:
             catatan.append("tidak ada ACK gateway berpenanda %s" % s.seq_awal)
         if s.tolak:
             catatan.append("ACK_TOLAK x%d (%s)" % (len(s.tolak), s.tolak[0]))
@@ -225,7 +259,7 @@ def main():
         harap = N_SIKLUS - len(s.lewati)
         if n_data_gw is not None and n_data_gw != harap:
             catatan.append("kanal kehilangan %d paket di luar pola" % (harap - n_data_gw))
-        kunci = (s.kasus, s.lewati)
+        kunci = (s.kasus, s.lewati + (("abaikan_ack",) if s.abaikan else ()))
         per_kasus.setdefault(kunci, []).append(lulus)
         print("%-6s %-9s %-7s %-4s %-5d %-6s %-8s %-7s %-7s %-6s %s" % (
             fmt(s.kasus), "{%s}" % ",".join(map(str, s.lewati)), fmt(s.seq_awal), fmt(s.arm), harap,
