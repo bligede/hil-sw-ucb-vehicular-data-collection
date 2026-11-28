@@ -1,0 +1,26 @@
+G9_A0_1m       up Arm1 -69.0 n=60 SNR 12.0    Arm4 -56.0 n=44 SNR 12.2    | ACK -68.0 (n=21, -69..-66) beacon -77 | boot 0
+G9_A0_3m_G     up Arm1 -75.0 n=60 SNR 11.8    Arm4 -61.0 n=50 SNR 12.5    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A0_3m_N     up Arm1 -                      Arm4 -                      | ACK -74.0 (n=22, -77..-72) beacon - | boot 0
+G9_A0_10m_G    up Arm1 -84.0 n=50 SNR 10.8    Arm4 -70.0 n=60 SNR 12.0    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A0_10m_N    up Arm1 -                      Arm4 -                      | ACK -78.0 (n=11, -84..-77) beacon -86 | boot 0
+G9_B1_10m_G    up Arm1 -83.0 n=30 SNR 10.8    Arm4 -69.0 n=30 SNR 12.2    | ACK - (n=0, -..-) beacon - | boot 1
+G9_B1_10m_N    up Arm1 -                      Arm4 -                      | ACK -76.0 (n=11, -77..-73) beacon -85 | boot 0
+G9_B1_3m_G     up Arm1 -77.0 n=58 SNR 11.5    Arm4 -64.0 n=60 SNR 12.2    | ACK - (n=0, -..-) beacon - | boot 0
+G9_B1_3m_N     up Arm1 -                      Arm4 -                      | ACK -69.0 (n=22, -70..-68) beacon - | boot 0
+G9_B1_1m       up Arm1 -63.0 n=40 SNR 12.0    Arm4 -50.0 n=40 SNR 12.2    | ACK -62.0 (n=16, -63..-61) beacon -71 | boot 0
+G9_A1_1m       up Arm1 -63.0 n=57 SNR 12.0    Arm4 -49.0 n=60 SNR 12.0    | ACK -63.0 (n=22, -64..-62) beacon - | boot 0
+G9_A1_3m_G     up Arm1 -68.0 n=60 SNR 12.0    Arm4 -56.0 n=41 SNR 12.2    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A1_3m_N     up Arm1 -                      Arm4 -                      | ACK -70.0 (n=21, -79..-68) beacon - | boot 0
+G9_A1_10m_G    up Arm1 -79.0 n=40 SNR 11.2    Arm4 -67.0 n=47 SNR 12.0    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A1_10m_N    up Arm1 -                      Arm4 -                      | ACK -78.0 (n=13, -79..-78) beacon -87 | boot 0
+G9_B2_10m_G    up Arm1 -78.5 n=50 SNR 11.5    Arm4 -65.0 n=50 SNR 12.0    | ACK - (n=0, -..-) beacon - | boot 0
+G9_B2_10m_N    up Arm1 -                      Arm4 -                      | ACK -84.0 (n=14, -85..-83) beacon -92 | boot 0
+G9_B2_3m_G     up Arm1 -71.0 n=21 SNR 11.8    Arm4 -57.0 n=20 SNR 12.5    | ACK - (n=0, -..-) beacon - | boot 0
+G9_B2_3m_N     up Arm1 -                      Arm4 -                      | ACK -82.0 (n=5, -84..-80) beacon -87 | boot 0
+G9_B2_3m_N2    up Arm1 -                      Arm4 -                      | ACK -80.0 (n=9, -83..-79) beacon - | boot 0
+G9_B2_1m       up Arm1 -62.0 n=50 SNR 10.8    Arm4 -49.0 n=40 SNR 12.0    | ACK -61.0 (n=19, -62..-60) beacon -71 | boot 0
+G9_A2_1m       up Arm1 -61.0 n=60 SNR 11.2    Arm4 -48.0 n=47 SNR 12.2    | ACK -60.0 (n=22, -62..-60) beacon - | boot 0
+G9_A2_3m_G     up Arm1 -70.0 n=31 SNR 11.8    Arm4 -57.0 n=20 SNR 12.1    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A2_3m_N     up Arm1 -                      Arm4 -                      | ACK -76.0 (n=27, -79..-72) beacon - | boot 0
+G9_A2_10m_G    up Arm1 -80.0 n=50 SNR 11.2    Arm4 -67.0 n=56 SNR 12.2    | ACK - (n=0, -..-) beacon - | boot 0
+G9_A2_10m_N    up Arm1 -                      Arm4 -                      | ACK -80.0 (n=16, -82..-79) beacon -89 | boot 0
