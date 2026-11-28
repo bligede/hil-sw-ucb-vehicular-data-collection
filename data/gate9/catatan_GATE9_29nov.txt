@@ -6,8 +6,8 @@ Arm 4, dibandingkan dengan ruang bebas. Pigtail gateway tidak ditukar karena tid
 
 Firmware: node-1.3-sweep_73ee956 (sha256 3463200..., verify_flash 28 Nov 22:37, flash_verify_node13_sweep_73ee956_28nov.txt),
 keempat arm bergiliran acak; gateway-1.5 2b4aee16 (beacon dan ACK setTxPower(17), gateway/src/main.cpp:264).
-Susunan: luar ruangan, node dicatu SEL-B1 (vbatt 3,70 V), gateway dicatu charger; kedua antena tegak, tinggi sama.
-Tinggi tumpuan dan keterangan lokasi: [ISI oleh operator]. Jarak diukur antena ke antena dengan meteran.
+Susunan: teras rumah, node dicatu SEL-B1 (vbatt 3,70 V), gateway dicatu charger; kedua antena tegak, tinggi sama.
+Tinggi tumpuan 80 cm. Lokasi: teras rumah (laporan operator). Jarak diukur antena ke antena dengan meteran.
 Perekaman: satu laptop (HP Android dengan OTG tidak mengenali CP2102). Pada 1 m log gateway (G) dan node (N)
 direkam serentak; pada 3 dan 10 m bergantian, G lalu N, dengan node dan gateway tidak digeser dan laptop
 dipindah ke sebelah papan yang direkam. Tiap bagian 120 s (A2 bagian N 150 s).
@@ -58,7 +58,7 @@ Pengamatan:
 3. Asimetri: ACK (gateway 17 dBm) terbaca setara dengan uplink Arm 1 (node 5 dBm) dan sekitar 12 dB di bawah uplink
    Arm 4 (node 20 dBm). Kanal bersifat timbal balik, jadi bila daya pancar sesuai setelan, ACK seharusnya sekitar
    3 dB di bawah Arm 4. Ada kekurangan sekitar 9-12 dB yang hanya muncul di arah gateway ke node. Sebabnya belum
-   diketahui; kemungkinan yang dapat diuji: daya pancar gateway sebenarnya, atau rantai terima node.
+   diketahui.
 4. Selisih Arm 4 terhadap Arm 1 di gateway 12-14 dB (setelan 15 dB), konsisten dengan uji meja 19 Nov (12 dB).
 5. Kepekaan posisi: rekaman A1 3 m pertama, yang ternyata diambil pada 3,3 m, memberi Arm 1 -86,5 dBm (SNR 7,7 dB);
    sesudah jarak dibetulkan ke 3 m menjadi -68 dBm. Selisih 18 dB untuk 30 cm tidak dijelaskan ruang bebas (<1 dB);
@@ -71,7 +71,6 @@ Kejadian:
   sesudah reset normal. Rekaman kosong disimpan di batal/.
 - A0 3 m: rekaman G pertama gagal karena CP2102 GATEWAY tercabut saat laptop dipindah (tanpa berkas).
 
-Kesimpulan untuk butir 9 (sementara, menunggu arahan): penukaran RA-02 dan antena gateway tidak memulihkan RSSI;
+Kesimpulan untuk butir 9: penukaran RA-02 dan antena gateway tidak mengubah RSSI di luar variasi pengulangan;
 kekurangan sekitar 40-50 dB terhadap ruang bebas tetap ada di kedua arah, ditambah kekurangan sekitar 10 dB yang
-khusus arah gateway ke node. Langkah yang diusulkan: tukar silang antena (dan bila mungkin RA-02) node dengan gateway,
-ukur daya pancar gateway dengan alat ukur bila tersedia, dan ganti pigtail gateway bila cadangan dibeli.
+khusus arah gateway ke node. Sebabnya belum diketahui.
