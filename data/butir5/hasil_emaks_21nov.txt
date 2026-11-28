@@ -1,0 +1,34 @@
+Butir 5 (arahan Pembimbing I 15 Nov 2026; B.1 langkah 4 catatan 2 Nov): sweep dingin 15 menit pada rakitan beku.
+
+E MAKSIMUM = 80,5 mJ  (median energi per transmisi Arm 4 = 80,500 mJ, dibulatkan ke atas ke 0,1 mJ)
+
+Tanggal dan jam: 21 Nov 2026 16:30:53-16:46:54 (rekaman), node dinyalakan sekitar 16:31 sesudah istirahat sejak
+20 Nov 07:14 (lebih dari 30 jam).
+Rakitan: rakitan beku 20 Nov 2026 (data/butir4_pembekuan/rakitan_beku_20nov.txt): node ESP32 MAC
+ac:67:b2:3c:84:24, RA-02 asli, antena asli TEGAK, pigtail u.FL-SMA baru 20 cm (dilem 20 Nov 05:45), soket SMA
+dikencangkan, rantai catu SEL-B1 -> TP4056 berproteksi -> INA219 cadangan -> J5019 -> saklar -> VIN.
+Gateway: gateway-1.4 (1c68c229), ESP32 MAC 28:05:a5:0f:f9:38, charger HP VCA7JACH BZ6. Node 30 cm dari gateway.
+Program pengukuran: firmware node mode sweep (env sweep_1234, arm bergiliran 1,2,3,4 per siklus ACK, energi
+dihitung oleh modul energi firmware yang sama dengan firmware resmi), sha256 71999826c1f0ef86c04327158fb520e0
+264d04bdb44a497be3a56bd6acf6e74d, verify_flash OK 20 Nov (flash_verify_node_sweep1234_20nov.txt).
+INA219 cadangan: shunt firmware 0,1021 ohm; kalibrasi 19 Nov shunt efektif 0,1009-0,1012 ohm sampai 264 mA,
+sehingga energi firmware sekitar 1 % lebih rendah dari acuan Fluke (di dalam ketelitian Fluke).
+
+Hasil (log node, energi per transmisi, mJ):
+ arm  n    median   p10     p90     min     maks
+ 1    350  42,440   42,36   42,53   42,25   42,59
+ 2    346  46,230   46,13   46,30   45,96   46,36
+ 3    341  59,390   59,27   59,47   59,13   59,54
+ 4    341  80,500   80,33   80,62   80,03   80,77
+Gateway: 1377 DATA, 140 ACK, TOLAK 0, RADIO_REINIT 0, GATEWAY_BOOT 0, 15,84 menit; RSSI median arm 1-4
+-59 / -56 / -51 / -46 dBm; vbatt 3,75 -> 3,74 V.
+Ulangan 20 Nov 06:58 (rakitan sama, antena DATAR): median arm 4 80,45 mJ -> juga 80,5.
+
+Firmware resmi node dengan E_MAKS_mJ 80,5: commit 9a0b987, env esp32dev (node-1.2-swucb, xi 0,05),
+data/build/node-1.2-swucb_xi005_emaks805_firmware.bin, sha256 e775aedbdda262f3818fa83c3452eba3d2806ec2f062f1bdd8aa3062d41fc68e.
+Belum diprogramkan ke node (node masih memuat sweep_1234); diprogramkan + verify_flash sebelum rekaman resmi.
+Nilai lama 93,7 mJ (Tahap 4.1) tidak berlaku lagi.
+
+Catatan: energi arm 4 sekitar 86-87 mJ pada 19 Nov malam (pigtail baru, sebelum pengeleman u.FL) dan sekitar
+80,5 mJ sesudah pengeleman 20 Nov 05:45; RSSI pada 30 cm juga naik sekitar 13 dB. Dugaan: u.FL baru duduk
+sempurna saat dilem; belum terbukti. Karena itu E maksimum ini hanya sah untuk rakitan beku apa adanya.

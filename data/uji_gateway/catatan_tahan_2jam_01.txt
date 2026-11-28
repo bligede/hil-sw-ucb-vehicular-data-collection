@@ -1,0 +1,39 @@
+Uji tahan 2 jam gateway 1.4 (arahan Pembimbing I 15 Nov 2026 butir 8, jalur penutup bila sebab reset
+tidak terbukti; sebab reset uji_node_macet_01 sudah dijelaskan di data/tahap43/catatan_reset_macet_01.txt,
+jadi uji ini pelengkap). 16 Nov 2026 22:01:42 - 17 Nov 2026 00:01:43.
+
+Susunan: sama dengan uji tanpa-reset (catatan_uji_port_01.txt): gateway-1.4 (1c68c229, verify_flash OK 21:49),
+rangkaian lengkap dicatu USB laptop (USB-C lewat adaptor OTG, tanpa charger); node-1.2 (aa327ab7) dari baterai,
+sekitar 1,5 m. Perekam: tools/rekam.py --gateway COM11 --id TAHAP43_TAHAN_2JAM_01 --detik 7200
+--awalan data/uji_gateway/tahan_2jam_01. Data: tahan_2jam_01_gateway.csv.
+
+HASIL REKAMAN SERIAL: TIDAK LENGKAP
+- Baris gateway yang sah hanya sekitar 77 s pertama: ts_ms 456878 sampai 534341 (kira-kira 22:01:42-22:03:00),
+  143 DATA dan 15 ACK, seq node 555-697, ID window diterima. Pada rentang ini: GATEWAY_BOOT 0, rst 0,
+  TOLAK 0, RADIO_REINIT 0, FATAL 0.
+- Berkas juga berisi 7918 baris "9,975". Firmware gateway tidak mencetak baris seperti itu; isinya sama dengan
+  ujung baris DATA ("...,249,975"). Di berkas, baris-baris ini letaknya SESUDAH "# rekam mulai" dan SEBELUM
+  DATA pertama. Asal dan urutannya belum dapat dijelaskan.
+- Sesudah sekitar 22:03 tidak ada lagi data gateway yang sampai ke laptop. Perekam tidak error dan selesai
+  normal 00:01:43 (baris=8078).
+- 17 Nov 00:13: COM11 (CP210x serial 0001) tidak ada di daftar perangkat ("Present False"), padahal kabel
+  USB tidak dicabut (operator) dan gateway tetap menyala dari USB laptop. Artinya sambungan data USB
+  gateway-laptop hilang sementara catu 5 V tetap ada.
+- Log System Windows 22:01-00:30: tidak ada kejadian USB, tidak ada tidur/hibernasi. Satu kejadian
+  "Power source change" 23:05:59; operator tidak mencolok atau mencabut charger laptop. Sebabnya belum diketahui.
+
+BUKTI DARI LCD GATEWAY (dibaca operator, 17 Nov sekitar 00:10-00:13, tanpa menyentuh rangkaian)
+- Baris ID window: TAHAP43_TAHAN_2JAM_01.
+  ID window hanya disimpan di RAM (main.cpp: id_window awal "BELUM-DISET") dan hanya diisi lewat perintah W
+  dari laptop, yang dikirim sekali pukul 22:01:42. Reset apa pun mengembalikan LCD ke "!BELUM-DISET!".
+  Jadi gateway TIDAK menyala ulang sejak 22:01:42 sampai pembacaan, lebih dari 2 jam.
+- Bacaan 1: Pkt 0/10 Tot 11782 ACK 1188. Bacaan 2 (sekitar 1 menit kemudian): Pkt 4/10 Tot 11972.
+  Tot dihitung sejak gateway menyala (sekitar 21:54); pada 22:03 nilainya sekitar 700. Tot naik terus, jadi
+  node tetap mengirim dan gateway tetap menerima serta mengirim ACK selama uji.
+
+KESIMPULAN
+- Gateway 1.4: 0 kali menyala ulang selama lebih dari 2 jam dengan siklus aktif (bukti: ID window di LCD
+  tetap, Tot naik). Ini memenuhi syarat "0 GATEWAY_BOOT" pada butir 8.
+- Yang TIDAK terbukti untuk 2 jam itu karena log serial hilang: jumlah TOLAK, RADIO_REINIT, dan urutan ts_ms.
+- Temuan baru: sambungan data USB gateway ke laptop hilang sekitar 22:03 tanpa gateway reset. Sebab belum
+  diketahui. Ini penting untuk rekaman resmi (butir 9), yang bergantung pada log serial gateway selama rekaman.

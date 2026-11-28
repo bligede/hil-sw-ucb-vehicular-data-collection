@@ -1,0 +1,11 @@
+Biner dari commit 73ee956 (25 Nov 2026), dibangun ulang dari kode bersih:
+3463200365294ced6b1fce54ed12463f3404a23cff25a05c5adf34fa01f21e00  node-1.3-sweep_73ee956_firmware.bin
+ed89f19602424b0c59ba643b495008491f5182714e1f92b8b4b45b9f0b4342d1  node-1.3-swucb_73ee956_firmware.bin
+2991ca9da9d0f9c00c80b5383fc4088a14735d451c722bd03368043e7d5d2413  node-1.3-uji_agen_73ee956_firmware.bin
+e6da2fc5ae76bb9e49ee8e8b965968133115644faf3b23bbfd060724ce43602f  node-1.3-uji_agen_ucb1_73ee956_firmware.bin
+46e596fa768485639691bc978c9f3b7b7e1b5fac91bde9f533b905ee28f9cc81  node-1.3-uji_hilang_73ee956_firmware.bin
+
+Gateway: tidak ada perubahan kode sejak 41ed7e5; biner resmi tetap gateway-1.5_firmware.bin (2b4aee16...).
+Bangun ulang gateway 25 Nov memberi hash lain (51e61424...) karena inti Arduino ikut dikompilasi ulang dan
+menyisipkan tanggal dan jam kompilasi (teks 'Software Info ... Compile Date', 7 byte) beserta dua sidik SHA-256
+turunannya. Kode program identik. Acuan hash selalu biner yang diarsipkan di folder ini, bukan hasil bangun ulang.

@@ -1,0 +1,42 @@
+Arahan Pembimbing I 19 Nov 2026 nomor 3 (verifikasi daya pancar) dan nomor 4 (INA219 lawan Fluke), 19-20 Nov 2026.
+Rakitan: node dengan PIGTAIL BARU (pigtail lama ditemukan putus 19 Nov sekitar 22:40, soket SMA enclosure goyang,
+dikencangkan), INA219 cadangan (shunt firmware 0,1021 ohm), SEL-B1 sekitar 3,78 V.
+Program: node/uji/uji_tx_arm.cpp (env uji_tx_arm): IDLE 30 s, lalu tiap arm TX beruntun 40 s + IDLE 20 s;
+SF8 BW 125 kHz, sync 0x34; daya dari ARM_CONFIG lewat setTxPower() (tidak diubah).
+
+Nomor 3: register daya dibaca balik sesudah setTxPower() (sama di semua rekaman sweep dan uji_tx_arm):
+ arm  TP nominal  RegPaConfig  RegPaDac  RegOcp       rail 3V3 saat TX  arus sel INA (Fluke)  RSSI median*
+ 1    5 dBm       0x83         0x84      0x2B (100mA) 3,279 V           138,5 mA (140)        -62 / -72
+ 2    10 dBm      0x88         0x84      0x2B         3,280 V           158,1 mA (160)        -58 / -68
+ 3    14 dBm      0x8C         0x84      0x2B         3,280 V           170,4 mA (172)        -55 / -65
+ 4    20 dBm      0x8F         0x87      0x31 (140mA) 3,280 V           218,7 mA (221)        -49 / -59
+ diam: rail 3V3 3,278 V; arus sel 78,9 mA (80).
+ * RSSI median di gateway dengan pigtail baru: sweep_dekat2_3142 (5-8 cm) / antena A-B-A bagian A (30 cm).
+ Register sesuai PA_BOOST: Pout = 2 + OutputPower dBm; arm 4 memakai mode +20 dBm (PaDac 0x87, OCP 140 mA).
+ Rail 3V3 (Fluke V DC, probe terjepit di pin 3V3 dan GND node, node dari baterai): rata 3,278-3,280 V di semua
+ fase, tidak turun saat TX. Percobaan pertama: 3,277 V saat TX arm 1, lalu node mati karena probe tergelincir
+ (operator); proteksi DW01 diaktifkan ulang dengan USB TP4056.
+ Antena cadangan (A-B-A, pigtail baru, 30 cm): A -72/-68/-65/-59, B -73/-69/-65/-60, A lagi -73/-69/-66/-60 dBm:
+ kedua antena setara (sekitar 1 dB). Perbandingan pertama (pigtail lama) tidak dipakai karena tercampur
+ kerusakan pigtail (data/tahap43/catatan_sweep_dekat_antena_19nov.txt).
+ Selisih RSSI arm 1 ke arm 4: 7-8 dB dengan pigtail lama, 12-13 dB dengan pigtail baru (nominal 15 dB).
+
+Nomor 4: Fluke 15B+ rentang A seri di sisi sel (TP4056 OUT+ -> Fluke -> INA219 Vin+), dibaca paruh kedua tiap fase.
+ fase       Fluke   INA normal  INA 90 derajat  Fluke/INA (normal)  batas Fluke +-(1,5 % + 3 digit)
+ diam       80 mA   78,9        79,2            1,014               +-4,2 mA
+ TX arm 1   140     138,5       138,6           1,011               +-5,1
+ TX arm 2   160     158,1       157,8           1,012               +-5,4
+ TX arm 3   172     170,4       170,0           1,009               +-5,6
+ TX arm 4   221     218,7       218,0           1,011               +-6,3
+ Kedua posisi: INA219 dan Fluke sepakat di dalam batas ketelitian Fluke; INA219 tidak berubah dengan posisi
+ antena (selisih terbesar 0,7 mA). Selisih sekitar 1,1 % sama dengan kalibrasi 19 Nov (shunt efektif 0,1009-0,1012).
+
+Temuan terkait selisih energi Tahap 4.1 (B.1 langkah 3):
+ Energi per TX menurut firmware (mode sweep, median, mJ, arm 1/2/3/4):
+  pigtail lama 19 Nov    59,6 / 68,0 / 95,0 / 114,8
+  pigtail baru 19-20 Nov 43,0 / 48,8 / 62,7 / 86,4   (dua sweep, 1122 dan 1200 DATA)
+  Tahap 4.1 asli         46,7 / 52,8 / 67,8 / 93,4  -> dikoreksi kelebihan baca modul lama (~7 %): 43,6 / 49,3 / 63,4 / 87,3
+ Arus sel saat TX: pigtail lama (16 Nov, sweep 02) 178,6 / 204,7 / 239,2 / 262,2 mA; pigtail baru 138,5 / 158,1 /
+ 170,4 / 218,7 mA (dibenarkan Fluke). Satu-satunya bagian yang berubah adalah pigtail. Tafsiran: pigtail yang rusak
+ membuat beban PA tidak sesuai sehingga PA menarik arus lebih besar; belum dibuktikan dengan alat RF.
+ Kapan pigtail mulai rusak tidak diketahui; node dipindah ke enclosure baru pada 1 Nov sore (sesudah Tahap 4.1).

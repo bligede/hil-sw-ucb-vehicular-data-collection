@@ -1,0 +1,18 @@
+Tegangan catu gateway dengan charger dan kabel yang dibekukan (arahan Pembimbing I 19 Nov 2026 butir b), 21 Nov 2026.
+
+Charger: power supply unit VCA7JACH BZ6 (input 100-240 V 50/60 Hz 0,5 A; label keluaran 5 V 2 A), SN JA20183GC1005858;
+kabel USB tanpa merek 1 m. Pasangan yang sama dipakai di semua rekaman resmi.
+Program: gateway/uji/uji_catu_spi.cpp (fase IDLE 20 s dan TX beruntun 17 dBm 20 s, fase tampil di LCD); ESP32 gateway
+(MAC 28:05:a5:0f:f9:38) diprogram dalam keadaan lepas dari rangkaian, lalu dipasang kembali.
+Alat: Fluke 15B+ V DC, probe dijepit kabel jumper ke pin header (probe hitam di GND ESP32).
+
+ titik  IDLE      TX        turun
+ VIN    4,65 V    4,46 V    0,19 V
+ 3V3    3,308 V   3,306 V   0,002 V
+
+Tegangan tepat di colokan (VBUS, sebelum dioda USB->VIN di papan) TIDAK diukur: tidak ada titik ukur yang aman di papan
+(ujung dioda SMD kecil dan berdekatan, risiko hubung singkat; keputusan operator). Bila diperlukan, cara aman adalah
+USB tester inline di antara charger dan kabel.
+Untuk SOP: tegangan catu gateway ditulis sebagai VIN terukur 4,65 V diam / 4,46 V saat TX beruntun, bukan "5 V".
+Pembanding 16 Nov (charger HP, catatan_catu_spi_16nov.txt): VIN 4,374 / 4,165 V, 3V3 3,308 / 3,269 V.
+Sesudah pengukuran, gateway-1.4 dipasang kembali + verify_flash (lihat flash_verify_gateway14_21nov.txt).

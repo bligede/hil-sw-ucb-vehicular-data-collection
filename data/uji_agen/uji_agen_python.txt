@@ -1,0 +1,10 @@
+LOLOS K1a semua N=0, pilih Arm 1         t=1 I=inf;inf;inf;inf pilih=1 (harap 1)
+LOLOS K2 t=1 tanpa bonus, pilih Arm 2    t=2 I=0.500000;inf;inf;inf pilih=2 (harap 2)
+LOLOS K1b t=4, N=1 semua, pilih Arm 1    t=5 I=1.332555;1.232555;1.132555;1.032555 pilih=1 (harap 1)
+LOLOS K3 Arm 2 keluar window, N=0        t=7 I=0.901178;inf;inf;inf pilih=2 (harap 2)
+LOLOS K4 artefak -1 keluar window        t=8 I=1.397061;1.297061;0.934318;1.097061 pilih=1 (harap 1)
+LOLOS K5 siklus tanpa reward geser t     t=7 I=1.397061;1.297061;1.197061;1.097061 pilih=1 (harap 1)
+LOLOS K6a W=50, t=50, Arm 2 masih di window t=51 I=0.689796;0.956575;inf;inf pilih=3 (harap 3)
+LOLOS K6b W=50, t=51, Arm 2 keluar window t=52 I=0.687788;inf;inf;inf pilih=2 (harap 2)
+LOLOS K7 UCB1 t=5, pilih Arm 2           t=6 I=1.034318;1.297061;1.197061;1.097061 pilih=2 (harap 2)
+# HASIL lolos=9 gagal=0

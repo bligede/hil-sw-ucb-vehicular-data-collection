@@ -1,0 +1,34 @@
+Pembekuan rakitan (arahan Pembimbing I 15 Nov 2026 butir 4), 20 Nov 2026.
+Sesudah tanggal ini, setiap perubahan pada rantai catu, enclosure, posisi antena, atau pengkabelan berarti
+E maksimum (butir 5) diukur ulang. Foto disimpan di folder ini.
+
+NODE
+- ESP32: ESP32-D0WDQ6 rev 1.0, MAC ac:67:b2:3c:84:24 (verify_flash 16 Nov dan 20 Nov)
+- Modul LoRa: RA-02 (SX1278) asli node (bukan cadangan) (tanpa tanda tambahan tercatat)
+- Antena: antena asli node, 3 dBi 433 MHz, SMA male, tanpa tulisan
+- Pigtail: u.FL (IPEX) ke SMA female, BARU, dipasang 19 Nov 2026 sekitar 22:40 (pigtail lama putus)
+  panjang 20 cm; soket SMA di dinding enclosure dikencangkan 19 Nov
+- Pengunci u.FL: lem tembak, 20 Nov 2026 05:45 (operator)
+- Rantai catu (D19 final, disetujui 19 Nov): SEL-B1 (INNOVATE 18650 2500 mAh) -> TP4056 berproteksi RobotDyn
+  (DW01 + FS8205) -> INA219 CADANGAN (shunt efektif 0,1009-0,1012 ohm, firmware 0,1021) -> J5019 unit asli
+  -> saklar -> VIN ESP32
+- Sensor: ADXL345 (GY-291), offset OFSZ -114
+- Enclosure: Duradus 15 x 15 cm, putih; posisi antena: antena tegak
+- Panel surya: terpasang di tutup enclosure tetapi kabelnya TIDAK tersambung ke rangkaian (operator, 21 Nov)
+- Tombol BOOT luar: kabel oranye dari tombol BOOT ESP32 ke tombol di dinding enclosure (operator, 21 Nov)
+- Kabel USB ke ESP32 node: boleh tetap terpasang di papan, tetapi ujungnya tidak tersambung ke apa pun saat
+  pengukuran dan rekaman (node hanya dicatu baterai)
+
+GATEWAY
+- ESP32: ESP32-D0WD-V3 rev 3.1, MAC 28:05:a5:0f:f9:38; firmware gateway-1.4 (sha256 1c68c229...)
+- Modul LoRa: RA-02 gateway (disolder ulang 14 Nov); pigtail gateway diuji kontinuitas 19 Nov: baik
+- Pengunci u.FL gateway: lem tembak, 20 Nov 2026 05:45 (operator)
+- Catu: charger HP power supply unit model VCA7JACH BZ6, input 100-240 V 50/60 Hz 0,5 A, output 5 V 2 A atau 10 V 6,5 A, SN JA20183GC1005858 (operator; penulisan model dan keluaran 10 V 6,5 A disalin apa adanya dari label) dan kabel kabel USB tanpa merek, panjang 1 m (operator); sama untuk semua rekaman resmi
+- LCD 20x4 I2C 0x27, dua LED dua warna
+
+LOG
+- CP2102 GATEWAY (Ichibot, serial 0001) di USB-A laptop: RXD-TX0, GND (TXD dilepas saat merekam)
+- CP2102 NODE (Ichibot, serial 0001) di USB-C laptop lewat adaptor: RXD-TX0 node, GND
+
+FOTO (folder ini, 21 Nov 2026): node-tampak-luar.jpeg, node-tampak-dalam.jpeg, gateway-tampak-luar.jpeg,
+gateway-tampak-dalam.jpeg, susunan-meja.jpeg

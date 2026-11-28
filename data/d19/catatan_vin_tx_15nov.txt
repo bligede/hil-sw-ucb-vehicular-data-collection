@@ -1,0 +1,29 @@
+Catatan uji VIN saat transmisi Arm 4 lawan idle (D19, arahan Pembimbing I 15 Nov 2026 butir 1).
+15 Nov 2026 malam, selesai sekitar 21:55.
+
+Rakitan: SEL-B1 (INNOVATE 18650 2500 mAh) -> TP4056 berproteksi (RobotDyn) B+/B- -> OUT+ -> INA219
+Vin+ -> Vin- -> J5019 BAT+ -> J5019 OUT+ -> saklar -> ESP32 VIN. Panel surya tidak terpasang.
+Node dicatu baterai, USB tidak tersambung. Antena node terpasang.
+
+Program: node/uji/uji_vin_tx.cpp (env uji_vin_tx), bukan firmware node.
+- Fase IDLE 20 s (radio standby) dan fase TX 20 s bergantian.
+- Fase TX: paket Arm 4 (20 dBm, CR 4/8, SF8, BW 125 kHz, 12 bait) dikirim beruntun; uji di USB
+  sebelum pengukuran: 187 paket per 20 s (~107 ms per paket), sehingga PA aktif hampir terus.
+- Sync word 0x34 supaya gateway tidak menerima paket uji.
+- Tegangan fase TX ini kasus terburuk dibanding paket sebenarnya (~0,1 s).
+
+Alat: Fluke 15B+, DC V. Angka dibaca operator setelah tampilan stabil.
+Pola 20 s terlihat jelas di TP4056 OUT+ (bukti fase TX berjalan saat dicatu baterai).
+
+Hasil:
+  Titik              Idle      TX        Selisih
+  ESP32 VIN - GND    5,00 V    4,97 V    -0,03 V   (Fluke menampilkan 2 desimal di titik ini)
+  TP4056 OUT+ - GND  4,076 V   4,049 V   -0,027 V  (sisi sel, sebelum INA219 dan J5019)
+
+Catatan:
+- VIN juga naik-turun 4,97-5,00 V lebih cepat dari 20 s (riak keluaran J5019 yang terbaca Fluke),
+  jadi selisih VIN 0,03 V adalah batas atas, bukan angka yang terpisah tegas dari riak.
+- Turun sisi sel 27 mV saat TX sejalan dengan uji 25 Okt (0,04 V pada 216 mA).
+- Pembacaan VIN sebelumnya (pasca-solder 14 Nov, beban tidur): 4,99 V; J5019 OUT 5,02 V (Tahap 4.1).
+Kesimpulan: VIN tetap 4,97-5,00 V saat transmisi Arm 4 beruntun; turunnya paling banyak 0,03 V.
+Rail 3,3 V node belum diukur (jenis regulator di papan belum diperiksa).

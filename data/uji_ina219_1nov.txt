@@ -1,0 +1,20 @@
+titik A port COM11 n=12 | vbus 4.016 V | vshunt -0.0283 mV | i_INA -0.243 mA (sd antar detik 0.007)
+titik B port COM11 n=12 | vbus 4.016 V | vshunt 0.4575 mV | i_INA 4.122 mA (sd antar detik 0.009)
+titik C port COM11 n=12 | vbus 4.012 V | vshunt 1.4333 mV | i_INA 12.983 mA (sd antar detik 0.009)
+titik D port COM11 n=13 | vbus 4.012 V | vshunt 1.9177 mV | i_INA 17.362 mA (sd antar detik 0.012)
+gain 1.0845 offset -0.249 mA
+E41 46.77  sekarang 64.0  terkoreksi gain 59.0  (+26%)
+E41 52.78  sekarang 72.5  terkoreksi gain 66.9  (+27%)
+E41 67.85  sekarang 100.6  terkoreksi gain 92.8  (+37%)
+E41 93.70  sekarang 121.8  terkoreksi gain 112.3  (+20%)
+# modul INA219 cadangan
+titik A_cadangan port COM11 n=12 | vbus 4.012 V | vshunt -0.0225 mV | i_INA -0.171 mA (sd antar detik 0.010)
+titik B_cadangan port COM11 n=12 | vbus 4.012 V | vshunt 0.3942 mV | i_INA 3.552 mA (sd antar detik 0.009)
+titik C_cadangan port COM11 n=12 | vbus 4.012 V | vshunt 1.2225 mV | i_INA 11.089 mA (sd antar detik 0.009)
+titik D_cadangan port COM11 n=12 | vbus 4.009 V | vshunt 1.6383 mV | i_INA 14.855 mA (sd antar detik 0.007)
+modul cadangan: shunt efektif 0.1021 ohm, offset -0.0210 mV
+modul lama: shunt efektif 0.1198 ohm (kalibrasi 23 Okt 0.1104)
+  ref 0.000 mA  cadangan -0.220 mA  (0.0%)
+  ref 4.037 mA  cadangan 3.859 mA  (-4.4%)
+  ref 12.200 mA  cadangan 11.968 mA  (-1.9%)
+  ref 16.231 mA  cadangan 16.038 mA  (-1.2%)

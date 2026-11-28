@@ -1,0 +1,21 @@
+Uji modul USB-serial CP2102 pengganti FT232RL (FT232RL A50285BI mati 15 Nov 2026), 17 Nov 2026.
+
+Modul: Ichibot "USB to TTL CP2102", colokan USB-A; pin 3V3, TXD, RXD, GND, +5V.
+Dikenali Windows: Silicon Labs CP210x USB to UART Bridge, COM11, VID:PID 10C4:EA60, nomor seri 0001,
+"CP2102 USB to UART Bridge Controller", lokasi Port_#0002.Hub_#0002 (root hub 5&256bc450).
+
+Uji loopback (jumper TXD-RXD), 20 blok acak 256 bait per baud:
+  9600     20/20 cocok
+  115200   20/20 cocok
+  460800   20/20 cocok
+  921600   20/20 cocok
+  baris teks "DATA,uji,loopback" kembali utuh.
+Kesimpulan: modul berfungsi.
+
+Catatan:
+- Nomor seri 0001 SAMA dengan papan node dan gateway (keduanya CP210x serial 0001). Bila dua papan bernomor
+  seri sama tercolok bersamaan, Windows memberi papan kedua nomor COM lain (pernah muncul COM13-COM16).
+  Kenali gateway dengan perintah S; kenali port lewat lokasi USB.
+- Untuk membaca log, hanya RXD modul ke TX0 papan dan GND ke GND. 3V3 dan +5V modul tidak disambung,
+  supaya papan tidak dicatu dari laptop.
+- Pengganti ini berfungsi sama dengan FT232RL yang disebut di arahan butir 9; disebutkan di laporan.

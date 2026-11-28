@@ -1,0 +1,47 @@
+Catatan uji tidur 3600 s (D19), 14 Nov 2026. Node SEL-B1 lewat TP4056 berproteksi -> INA219 -> J5019, tanpa USB.
+
+Run 01 (rtc3600_01_gateway.csv)
+- 20:31:44 paket boot arm 3, 4,08 V, RSSI -58.
+- 21:31:45 laporan siklus 1 tidak diterima. Uji 60 s (25 Okt) memperlihatkan error timer 0,1 %, jadi bukan penyimpangan jam.
+- 21:47 node berdaya (J5019 4,99 V, TP4056 OUT 4,063 V, LED merah menyala) dan tidur (shunt INA219 1 mV, sekitar 10 mA).
+  Beacon gateway berkedip, gateway total 1.
+- Gateway dipindah ke charger HP: LCD "LoRa gagal init" dua kali. Operator menyolder ulang semua sambungan
+  RA-02 ke ESP32 gateway (tidak ada kabel lepas; sambungan yang buruk tidak diketahui). Sesudahnya normal di laptop.
+- Saklar node dimatikan operator (jam tidak tercatat). Run 01 berakhir, RTC RAM hilang.
+- Sambungan RA-02 gateway yang kurang baik adalah kandidat penyebab laporan 21:31 hilang, BELUM terbukti.
+
+Run 01b (rtc3600_01b_gateway.csv, perekam mulai 22:33:29)
+- Sekitar 22:38 paket boot arm 3, 4,08 V, RSSI -58.
+- Laptop dan gateway dipindah ke kamar sekitar 22:40-22:55. Aliran serial ke perekam berhenti
+  (berkas terakhir berubah 22:37:55) tetapi gateway tidak menyala ulang (Tot terus naik).
+- Siklus 1 (sekitar 23:38) diterima gateway, tidak terekam di berkas. Isi LCD dibaca operator 23:41:
+    TAHAP42_RTC3600
+    Pkt 0/10 Tot 2
+    R-64 S12.0 A1 244s
+    V4.07 ACK2 n1
+  Arm 1 = RTC RAM utuh (bukan boot dingin). Kolom ay/az siklus 1 tidak tampil di LCD;
+  nilai kumulatifnya terbawa di siklus berikutnya.
+
+Run 01c (rtc3600_01c_gateway.csv): 23:42 port COM11 "semaphore timeout"; USB gateway dicolok ulang
+(gateway menyala ulang, Tot kembali 0). 23:55:35 perekam jalan tetapi berkas kebanjiran ~550 KB:
+potongan teks gateway yang sama berulang tiap 64 bait (ukuran paket USB). Jalur USB rusak, bukan gateway.
+Berkas ini tidak dipakai untuk analisis.
+
+Run 01d (rtc3600_01d_gateway.csv): kabel USB gateway diganti atau dicolok ulang (15 Nov ~00:08).
+Uji S 00:10:31 bersih (237 bait, tanpa pengulangan). Perekam mulai 00:10:40. Node tidak disentuh
+sejak ~22:38; laporan siklus 2 diperkirakan ~00:38.
+- Siklus 2 terekam ~00:37: arm 1, rusak siklus ini 0, ay (kumulatif) 0, az 0, 4,07 V, RSSI -72, SNR 11,5.
+  ay = 0 kumulatif juga menutup siklus 1 yang tidak terekam di berkas.
+- Siklus 3 sampai 8 terekam (terakhir ~06:34). Perekam dihentikan 15 Nov 06:41.
+
+HASIL RUN 01b/01d (node menyala ~22:38 sampai 06:34, sekitar 8 jam, tidak disentuh):
+- 8 kali bangun dari tidur 3600 s, semuanya arm 1 (siklus 1 dari LCD, siklus 2-8 dari berkas).
+- ay (elemen RTC RAM rusak, kumulatif) = 0; az (boot dingin tak terduga) = 0; tidak ada arm 2.
+- Tidak ada GATEWAY_BOOT selama rekaman 01d; 14 baris TOLAK, semuanya "duplikat"
+  (pengiriman ke-2 dan ke-3 dari tiga kiriman per siklus, memang disengaja).
+- Interval bangun menurut jam gateway: 3573,3 sampai 3576,2 s, rata-rata 3574,7 s (-0,70 % dari 3600 s;
+  angka ini sudah termasuk waktu bangun node). Timer RTC node berjalan sedikit cepat; tidak memengaruhi uji.
+- vbatt 4,08 V (22:38) turun ke 4,04 V (06:34); resolusi paket 0,01 V.
+- RSSI -70 sampai -72 dBm, SNR 11,0 sampai 12,0 dB (gateway di kamar).
+Kesimpulan: J5019 tetap memberi daya pada beban ringan selama tidur 1 jam berulang, RTC RAM utuh.
+Catatan: laporan 21:31 pada run 01 tetap hilang dan penyebabnya belum terbukti.

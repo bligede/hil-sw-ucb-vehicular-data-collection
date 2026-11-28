@@ -1,0 +1,29 @@
+Uji kirim perintah ke gateway lewat adaptor luar ke RX0 (persiapan susunan rekaman resmi, arahan Pembimbing I
+15 Nov 2026 butir 9), 17 Nov 2026 21:56:39-21:57:08.
+
+Masalah yang diuji: dengan gateway dicatu charger HP dan log dibaca lewat CP2102 di TX0 (uji tahan 2 jam 02),
+laptop tidak dapat mengirim perintah W (ID window) dan S. Pin RX0 gateway juga dikendalikan chip USB-serial di
+papan ESP32 gateway (menyala karena papan dicatu lewat USB), jadi keluaran adaptor luar bertabrakan dengan
+keluaran chip itu.
+
+Susunan:
+- gateway-1.4 (1c68c229) dicatu charger HP lewat USB ESP32; node-1.2 dari baterai, siklus berjalan;
+- CP2102 Ichibot di port USB-A laptop (COM11): RXD -> TX0 gateway; GND -> GND;
+  TXD -> dua resistor 100 ohm seri (200 ohm) -> RX0 gateway (pembatas arus tabrakan, < ~17 mA);
+  3V3 dan +5V modul tidak disambung.
+- Gateway dinyalakan ulang saat perakitan (S pertama: total=48), sebelum uji dimulai.
+Program: tools/uji_perintah_rx0.py. Data: uji_w_rx0_01.csv.
+
+Hasil:
+- S dikirim 5 kali, jeda 3 s: 5/5 berbalas, isi balasan utuh (id_window, total, jendela_berjalan,
+  seq_awal, tolak=0, radio_reinit=0).
+- W TAHAP43_UJI_W_01: "diterima, berlaku pada siklus berikutnya", lalu "berlaku" pada siklus berikutnya;
+  12 baris DATA sesudahnya ber-ID TAHAP43_UJI_W_01; S akhir melaporkan id_window=TAHAP43_UJI_W_01.
+- GATEWAY_BOOT/rst 0; ts_ms tidak turun (60 baris DATA/ACK); 0 karakter rusak di berkas.
+Kesimpulan: LULUS. Perintah W dan S dapat dikirim lewat adaptor luar ke RX0 dengan resistor seri 200 ohm,
+sementara chip USB papan gateway tetap aktif. Satu uji singkat; jumlah perintah sedikit (6 S + 1 W).
+
+Akibat untuk rekaman resmi (usulan, belum diputuskan):
+- gateway di charger HP; log dan perintah lewat CP2102 (RXD-TX0, TXD-200 ohm-RX0, GND);
+  port USB papan gateway tidak dibuka oleh program mana pun;
+- log node butuh adaptor kedua (RXD-TX0 node, GND), karena CP2102 yang ada dipakai untuk gateway.

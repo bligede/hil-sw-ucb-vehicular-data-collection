@@ -1,0 +1,49 @@
+UJI BATTERY_GUARD AMBANG ASLI (UJI_GUARD_01), 22 November 2026
+=============================================================
+Tujuan: membuktikan logika BATTERY_GUARD node pada sel nyata: masuk di bawah V_BATT_MIN 3,30 V, tetap tidur
+selama tegangan di pita 3,30-3,50 V (histeresis), keluar hanya di atas V_BATT_PULIH 3,50 V.
+
+Firmware node: env uji_guard_nyata (node-1.3 + -DUJI_GUARD_NYATA: V_BATT_MIN 3,30 V, V_BATT_PULIH 3,50 V,
+  GUARD_SLEEP_S 60 s; ambang sama dengan firmware biasa, hanya tidur guard 60 s, bukan 3600 s).
+  sha256 ed37175b5a7a19f5b6a2be8c1375ee3836b25ed0bb0bafafe7654930ec7ba727
+  (data/build/node-1.3-uji_guard_nyata_firmware.bin), verify_flash OK, MAC ac:67:b2:3c:84:24
+  (flash_verify_node13_guard_22nov.txt).
+Gateway: gateway-1.5 (2b4aee16), di rangkaian, CP2102 GATEWAY COM25.
+Sel: SEL-B1 sesudah uji kapasitas (catatan_kapasitas_selb1.txt), bank 7R dilepas 09:56:19, tegangan bus
+  pulih pelan dari 2,66 V ke sekitar 2,72 V.
+Susunan: USB papan node dicabut; node dicatu sel lewat saklar ON; log node lewat modul CP2102 NODE (JST, COM11).
+Perekam: tools/rekam.py --gateway COM25 --node COM11 --id UJI_GUARD_01 --awalan data/uji_guard/UJI_GUARD_01.
+Jam tiap baris guard: jam_guard.txt (cap waktu saat baris terbaca; dua baris pertama dicap saat pencatat
+  mulai 10:03:57, jam sebenarnya sekitar 10:02:23 dan 10:03:23).
+
+Kronologi:
+  10:00:59  rekaman mulai
+  10:02     saklar node ON. Boot dingin, RESET AGEN (RTC RAM kosong), BATTERY_GUARD masuk vbatt=2.72V
+  10:03:23  bangun DEEPSLEEP_RESET: BATTERY_GUARD tetap vbatt=2.71V
+  10:05:4x  USB TP4056 dicolok (LED merah menyala). Kenaikan pelan (mode prapengisian) sampai sekitar 2,86 V,
+            sesudah itu lebih cepat
+  10:09:23 - 10:11:23  modul CP2102 NODE sempat tercabut; jalur node perekam pertama mati (SerialException),
+            bangun sekitar 10:10:23 tidak terekam. Log node lanjut di UJI_GUARD_01b_node.txt.
+            Rekaman gateway tidak terputus.
+  10:22:23  tetap vbatt=3.30V (pertama di atas ambang masuk)
+  10:53:21  tetap vbatt=3.50V (tampilan dua desimal; nilai sebenarnya di bawah 3,50 V)
+  10:54:21  BATTERY_GUARD pulih vbatt=3.50V, langsung CONTACT_WINDOW masuk rssi=-22, IDX, TX seq=0 arm=1
+  sekitar 11:0x  saklar node OFF, perekam dihentikan
+
+Hasil:
+  Fase A (masuk) : LULUS. Masuk guard pada 2,72 V; tidak ada paket di gateway selama guard.
+  Fase B (pita)  : LULUS. 50 kali "tetap" (2,70-3,50 V), 32 di antaranya >= 3,30 V; node tidak memancar.
+  Fase C (keluar): LULUS. Keluar pada bacaan 3,50 V (kondisi firmware vbatt > 3,50), node kembali IDLE dan
+                   memancar.
+  Sesudah pulih: node TX seq 0-328 (329 paket), gateway DATA seq 0-328 (329), 0 hilang. RSSI gateway rata-rata
+  -54,7 dBm (min -58, maks -42). Node ACK_TERIMA 32 kali (n=10), gateway ACK 33 baris (siklus terakhir
+  terpotong saklar OFF pada k=8; gateway menutup siklus itu dengan tenggat B.3). Tidak ada ACK_TOLAK,
+  timeout, atau GATEWAY_BOOT.
+
+Catatan:
+  1. Fase B dan C berlangsung saat sel diisi TP4056: vbatt yang terbaca adalah tegangan pengisian (sedikit di
+     atas tegangan diam sel). Untuk uji logika firmware ini tidak masalah; ambang 3,50 V di lapangan akan
+     dicapai lebih lambat (tegangan diam).
+  2. id_window di gateway tercatat BELUM-DISET walaupun perekam mengirim "W UJI_GUARD_01". Dugaan (belum
+     dicek): kabel TXD CP2102 GATEWAY masih tercabut sejak prosedur RESMI_02. Tidak memengaruhi uji ini.
+  3. Satu siklus log node hilang karena modul CP2102 tercabut (lihat kronologi); urutan tetap-pulih utuh.

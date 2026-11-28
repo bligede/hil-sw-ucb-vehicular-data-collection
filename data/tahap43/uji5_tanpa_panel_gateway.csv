@@ -1,0 +1,10 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-11-01 19:11:46 port=COM11
+# id_window=UJI5_TANPA_PANEL diterima, berlaku pada siklus berikutnya
+# id_window=UJI5_TANPA_PANEL berlaku
+DATA,2168617,UJI5_TANPA_PANEL,44034,1,99.9,4.00,-58,11.8,-475,46,994
+ACK,2170530,UJI5_TANPA_PANEL,1,,,,,,,,
+DATA,2221676,UJI5_TANPA_PANEL,44032,65,99.9,4.00,-58,11.8,-475,46,994
+ACK,2224052,UJI5_TANPA_PANEL,1,,,,,,,,
+DATA,2224053,UJI5_TANPA_PANEL,19201,172,99.9,4.00,-58,11.8,-475,46,994
+# rekam selesai 2026-11-01 19:12:56 baris=7

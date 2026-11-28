@@ -1,0 +1,8 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-11-14 20:31:25 port=COM11
+# id_window=TAHAP42_RTC3600 diterima, berlaku pada siklus berikutnya
+# id_window=TAHAP42_RTC3600 berlaku
+DATA,33584,TAHAP42_RTC3600,0,3,0.0,4.08,-58,11.5,0,0,0
+# TOLAK alasan=duplikat seq=0 arm=3 rssi=-58 ts=33818
+# TOLAK alasan=duplikat seq=0 arm=3 rssi=-58 ts=34051
+ACK,35096,TAHAP42_RTC3600,1,,,,,,,,

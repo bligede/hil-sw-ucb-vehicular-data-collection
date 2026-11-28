@@ -1,0 +1,40 @@
+Rekaman acuan C.3 (anomali Arm 3) dan perbandingan dengan sweep 16 Nov. Analisis 17 Nov 2026.
+
+Koreksi: catatan keputusan Pembimbing I 2 Nov 2026 butir C.3 menyebut rekamannya secara tegas:
+"Pada SWEEP_EMAKS_01, SNR Arm 3 hanya 1 sampai 4 dB pada 7 dari 11 menit, padahal pada menit yang sama,
+dengan siklus yang bergantian, SNR Arm 1, 2, dan 4 sekitar 11 dB. Node saat itu dicatu baterai."
+Catatan sweep 16 Nov (catatan_sapuan_arm_01.txt) yang membandingkan dengan dekat_idx_02 dan menulis
+"perlu dipastikan rekaman mana yang dirujuk" keliru: rekaman acuannya SWEEP_EMAKS_01.
+
+SWEEP_EMAKS_01: data/tahap41/sweep_emaks_01_gateway.csv, 1 Nov 2026 21:34:10-21:46:41, gateway COM11.
+SNR median per arm per menit (dB), n paket dalam kurung, menit dihitung dari DATA pertama:
+ menit  arm1        arm2        arm3        arm4
+ 0      11.2 (30)   11.5 (29)    1.0 (28)   11.2 (21)
+ 1      11.5 (30)    9.9 (26)    2.0 (22)   11.5 (30)
+ 2      11.5 (23)   10.2 (24)   11.0 (30)   12.0 (30)
+ 3      11.5 (17)    5.3 (20)   11.0 (20)   12.0 (12)
+ 4      11.0 (10)   11.5 (10)    3.5 (7)    11.8 (10)
+ 5      10.9 (30)   11.5 (25)    2.8 (23)   11.8 (30)
+ 6      11.0 (22)   11.5 (25)    2.9 (30)   11.5 (30)
+ 7      11.5 (28)   11.8 (29)    3.8 (30)   10.0 (20)
+ 8      11.3 (20)   11.5 (20)    4.3 (12)   10.0 (20)
+ 9      11.5 (10)   11.1 (4)    11.2 (10)   11.5 (10)
+ 10     (sesudah NODE_RESET; ada baris dengan nilai arm tidak sah, tidak dipakai)
+Seluruh rekaman: arm1 SNR med 11.2 RSSI med -52; arm2 11.5 / -44; arm3 4.5 / -43; arm4 11.8 / -44.
+Arm 3 rendah pada menit 0, 1, 4, 5, 6, 7, 8 (7 menit), cocok dengan catatan Pembimbing I.
+Arm 2 juga turun sekali (menit 3, 5.3 dB) saat Arm 3 normal.
+
+Perbandingan dengan sweep 16 Nov (urutan 3,1,4,2, blok 1 menit per arm):
+ run 01: RSSI -57 sampai -65 dBm, semua arm ~12 dB
+ run 02: RSSI -63 sampai -75 dBm, semua arm ~12 dB
+SWEEP_EMAKS_01 berjalan pada RSSI sekitar -43 dBm (Arm 2-4), 15-29 dB lebih kuat. Jadi kondisi jarak dekat
+tempat anomali muncul BELUM diulang; "tidak muncul pada sweep 16 Nov" belum cukup untuk menyimpulkan
+anomali hilang. Perbedaan lain: susunan siklus (bergantian per siklus lawan blok per arm), program node,
+build gateway (16 Nov: build Sheets), dan rakitan (enclosure, RA-02 gateway disolder ulang 14 Nov).
+
+Energi (bagian lain C.3: Arm 3 naik 33 % dari Tahap 4.1, arm lain 21-23 %):
+ perkiraan sweep 02 (16 Nov) terhadap Tahap 4.1: arm1 +28,7 %, arm2 +30,3 %, arm3 +41,4 %, arm4 +21,7 %.
+ Arm 3 tetap kenaikan terbesar (cara hitung sweep 02 bukan cara firmware, hanya petunjuk).
+
+Langkah yang diusulkan: sweep urutan 3,1,4,2 pada posisi dan jarak SWEEP_EMAKS_01 (RSSI sekitar -43 dBm),
+sebelum atau sesudah penggantian modul LoRa dan antena node, sesuai keputusan Pembimbing I.

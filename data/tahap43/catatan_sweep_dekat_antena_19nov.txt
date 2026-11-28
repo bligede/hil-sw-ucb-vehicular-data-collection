@@ -1,0 +1,41 @@
+Arahan Pembimbing I 19 Nov 2026 nomor 2 dan 3: sweep jarak dekat dan perbandingan antena, 19 Nov 2026 malam.
+
+Susunan: gateway-1.4 dicatu charger HP, log lewat CP2102 GATEWAY (USB-A, COM25: RXD-TX0, GND; TXD TIDAK
+tersambung); node dari baterai, log lewat CP2102 NODE (USB-C, COM11: RXD-TX0, GND). Node 30 cm dari gateway
+(operator), yang menyala di sekitar gateway hanya laptop (operator). Posisi SWEEP_EMAKS_01 pada 1 Nov: 1 m
+(operator), RSSI waktu itu sekitar -43 dBm.
+Program node: env sweep_1234 / sweep_3142 (mode sweep firmware node, arm bergiliran per siklus ACK seperti
+SWEEP_EMAKS_01; cetak balik register daya). Olah: tools/olah_sweep_dekat.py.
+
+Register daya (log node, tiap arm berganti; sama di semua rekaman):
+  arm 1 tp 5   PaConfig 0x83  PaDac 0x84  Ocp 0x2B (OCP 100 mA)  ModemConfig1 0x72 (CR 4/5)
+  arm 2 tp 10  PaConfig 0x88  PaDac 0x84  Ocp 0x2B               ModemConfig1 0x72
+  arm 3 tp 14  PaConfig 0x8C  PaDac 0x84  Ocp 0x2B               ModemConfig1 0x76 (CR 4/7)
+  arm 4 tp 20  PaConfig 0x8F  PaDac 0x87  Ocp 0x31 (OCP 140 mA)  ModemConfig1 0x78 (CR 4/8)
+  Semua sesuai PA_BOOST dan setTxPower() pustaka (Pout = 2 + OutputPower; +20 dBm dengan PaDac 0x87).
+
+Rekaman (RSSI median per arm 1/2/3/4, dBm; SNR rendah = median satu arm >= 5 dB di bawah arm lain pada menit sama):
+ pemosisian 1 (sekitar 50 cm)         -61 / -60,5 / -57 / -52
+ pemosisian 2 (dekat, sedang digeser) RSSI tidak urut (arm 4 lebih lemah dari arm 2-3); satu siklus arm 1
+                                       SNR 4,9 dB pada RSSI -40,5 dBm (seq 610-619)
+ sweep_dekat_1234 (21:08-21:21)       -53 / -51 / -47 / -45   SNR median per menit 10,0-12,2; RENDAH: tidak ada
+ sweep_dekat_3142 (21:39-21:53)       -60 / -58 / -55 / -52   RENDAH: tidak ada; RSSI melemah ~7 dB selama
+                                       13 menit tanpa disentuh (operator)
+ antena A1 asli (21:53-21:56)         -57 / -56 / -50 / -50
+ antena B cadangan (22:08-22:11)      -80 / -77 / -74 / -73   (sesudah antena asli dilepas pertama kali)
+ antena A2 asli lagi (22:13-22:16)    -82 / -79 / -76 / -75
+ A3 sesudah u.FL "ditekan" (22:17)    -81 / -78 / -75 / -73   (operator: u.FL ternyata tidak disentuh)
+ A4 sesudah enclosure dibuka (22:31)  node tidak menangkap beacon sama sekali (39 kali bangun); reset gateway
+                                       (GATEWAY_BOOT sebab=1) tidak memulihkan -> sisi node
+ Pemeriksaan operator: soket SMA female di dinding enclosure node GOYANG; pigtail u.FL-SMA PUTUS; diganti.
+ A5 pigtail baru (22:4x, 3,3 menit)   -71 / -67 / -64 / -59   RENDAH: tidak ada; 360 DATA, TOLAK 0
+
+Pengamatan:
+- Penurunan sekitar 22 dB muncul saat antena pertama kali dilepas dan tetap ada dengan antena asli (A2), jadi bukan
+  karena antena. Pigtail kemudian ditemukan putus; soket SMA yang goyang ikut berputar saat antena diputar dan
+  diduga memuntir pigtail. Kaitan pigtail dengan selisih RSSI arm yang kecil dan dengan gejala SNR 1 Nov BELUM
+  terbukti.
+- Selisih RSSI arm 1 ke arm 4: 7-8 dB dengan pigtail lama (semua rekaman), 12 dB dengan pigtail baru.
+- Dengan pigtail baru, level RSSI 10-14 dB di bawah A1 pada posisi yang sama; dan pada 1 Nov RSSI -43 dBm pada 1 m,
+  sekarang -59 dBm pada 30 cm. Penyebab rugi ini belum diketahui; pigtail gateway belum diperiksa.
+- Kedua sweep jarak dekat berjalan dengan pigtail lama; diulang dengan pigtail baru (rakitan akhir).

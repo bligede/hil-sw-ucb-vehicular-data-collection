@@ -1,0 +1,11 @@
+# W dan S sebelum rekaman, 2026-11-28 21:18:27, lewat CP2102 TXD-200 ohm-RX0
+# id_window=BELUM-DISET total=6970 jendela_berjalan=0 seq_awal=1087 terbuka=0 tolak=0 radio_reinit=0
+# unggah Sheets nonaktif (build tanpa -DUNGGAH_SHEETS)
+# lcd alamat=0x27
+# biled: LoRa=26/25 3k-GND [mati GPIO=0/0] Sheets=32/27 3k-GND [mati GPIO=0/0]
+# id_window=KONFIRMASI_7E_02 diterima, berlaku pada siklus berikutnya
+# id_window=KONFIRMASI_7E_02 berlaku
+# id_window=KONFIRMASI_7E_02 total=6970 jendela_berjalan=0 seq_awal=1087 terbuka=0 tolak=0 radio_reinit=0
+# unggah Sheets nonaktif (build tanpa -DUNGGAH_SHEETS)
+# lcd alamat=0x27
+# biled: LoRa=26/25 3k-GND [mati GPIO=0/0] Sheets=32/27 3k-GND [mati GPIO=0/0]

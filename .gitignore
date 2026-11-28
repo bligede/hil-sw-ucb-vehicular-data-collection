@@ -19,10 +19,8 @@ venv/
 *.png
 ringkas_*.csv
 
-# Data lapangan tidak masuk repo kode.
-# Log sesi berukuran puluhan ribu baris per fase dan disimpan terpisah
-# beserta cadangannya, sesuai prosedur pencadangan data.
-data/
+# Log dan catatan uji (data/) masuk repo sejak 28 Nov 2026, termasuk biner arsip
+# acuan sha256. Berkas data/ sudah diperiksa tidak memuat nilai secrets.h.
 *.log
 
 # Sistem
@@ -32,3 +30,6 @@ desktop.ini
 
 # Kredensial hotspot dan token web app; jangan pernah di-commit.
 secrets.h
+
+# Keluaran galat perintah salah folder (4 Nov 2026), bukan log uji
+node/data/

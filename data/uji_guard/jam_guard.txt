@@ -1,0 +1,95 @@
+10:03:57 BATTERY_GUARD masuk vbatt=2.72V -> tidur 60s
+10:03:57 BATTERY_GUARD tetap vbatt=2.71V (pulih di 3.50V)
+10:04:23 BATTERY_GUARD tetap vbatt=2.70V (pulih di 3.50V)
+10:05:23 BATTERY_GUARD tetap vbatt=2.70V (pulih di 3.50V)
+10:06:23 BATTERY_GUARD tetap vbatt=2.74V (pulih di 3.50V)
+10:07:23 BATTERY_GUARD tetap vbatt=2.77V (pulih di 3.50V)
+10:08:23 BATTERY_GUARD tetap vbatt=2.79V (pulih di 3.50V)
+10:09:23 BATTERY_GUARD tetap vbatt=2.81V (pulih di 3.50V)
+# 10:10:44 modul CP2102 node sempat tercabut; thread node rekam.py mati sesudah 10:09:23; rekaman node lanjut di UJI_GUARD_01b_node.txt
+10:12:23 Bangun: t=0 seq=0 vbatt=2.82V
+10:12:23 BATTERY_GUARD tetap vbatt=2.83V (pulih di 3.50V)
+10:13:22 Bangun: t=0 seq=0 vbatt=2.83V
+10:13:22 BATTERY_GUARD tetap vbatt=2.84V (pulih di 3.50V)
+10:14:23 Bangun: t=0 seq=0 vbatt=2.84V
+10:14:23 BATTERY_GUARD tetap vbatt=2.86V (pulih di 3.50V)
+10:15:22 Bangun: t=0 seq=0 vbatt=2.86V
+10:15:22 BATTERY_GUARD tetap vbatt=3.00V (pulih di 3.50V)
+10:16:23 Bangun: t=0 seq=0 vbatt=3.00V
+10:16:23 BATTERY_GUARD tetap vbatt=3.08V (pulih di 3.50V)
+10:17:23 Bangun: t=0 seq=0 vbatt=3.08V
+10:17:23 BATTERY_GUARD tetap vbatt=3.14V (pulih di 3.50V)
+10:18:22 Bangun: t=0 seq=0 vbatt=3.14V
+10:18:22 BATTERY_GUARD tetap vbatt=3.18V (pulih di 3.50V)
+10:19:22 Bangun: t=0 seq=0 vbatt=3.18V
+10:19:22 BATTERY_GUARD tetap vbatt=3.22V (pulih di 3.50V)
+10:20:23 Bangun: t=0 seq=0 vbatt=3.22V
+10:20:23 BATTERY_GUARD tetap vbatt=3.25V (pulih di 3.50V)
+10:21:22 Bangun: t=0 seq=0 vbatt=3.25V
+10:21:22 BATTERY_GUARD tetap vbatt=3.28V (pulih di 3.50V)
+10:22:23 Bangun: t=0 seq=0 vbatt=3.28V
+10:22:23 BATTERY_GUARD tetap vbatt=3.30V (pulih di 3.50V)
+10:23:22 Bangun: t=0 seq=0 vbatt=3.30V
+10:23:22 BATTERY_GUARD tetap vbatt=3.32V (pulih di 3.50V)
+10:24:23 Bangun: t=0 seq=0 vbatt=3.32V
+10:24:23 BATTERY_GUARD tetap vbatt=3.34V (pulih di 3.50V)
+10:25:22 Bangun: t=0 seq=0 vbatt=3.34V
+10:25:22 BATTERY_GUARD tetap vbatt=3.36V (pulih di 3.50V)
+10:26:22 Bangun: t=0 seq=0 vbatt=3.36V
+10:26:22 BATTERY_GUARD tetap vbatt=3.38V (pulih di 3.50V)
+10:27:22 Bangun: t=0 seq=0 vbatt=3.38V
+10:27:22 BATTERY_GUARD tetap vbatt=3.39V (pulih di 3.50V)
+10:28:23 Bangun: t=0 seq=0 vbatt=3.39V
+10:28:23 BATTERY_GUARD tetap vbatt=3.40V (pulih di 3.50V)
+10:29:22 Bangun: t=0 seq=0 vbatt=3.40V
+10:29:22 BATTERY_GUARD tetap vbatt=3.41V (pulih di 3.50V)
+10:30:22 Bangun: t=0 seq=0 vbatt=3.41V
+10:30:22 BATTERY_GUARD tetap vbatt=3.42V (pulih di 3.50V)
+10:31:22 Bangun: t=0 seq=0 vbatt=3.42V
+10:31:22 BATTERY_GUARD tetap vbatt=3.42V (pulih di 3.50V)
+10:32:22 Bangun: t=0 seq=0 vbatt=3.42V
+10:32:22 BATTERY_GUARD tetap vbatt=3.43V (pulih di 3.50V)
+10:33:22 Bangun: t=0 seq=0 vbatt=3.43V
+10:33:22 BATTERY_GUARD tetap vbatt=3.43V (pulih di 3.50V)
+10:34:22 Bangun: t=0 seq=0 vbatt=3.43V
+10:34:22 BATTERY_GUARD tetap vbatt=3.43V (pulih di 3.50V)
+10:35:21 Bangun: t=0 seq=0 vbatt=3.43V
+10:35:21 BATTERY_GUARD tetap vbatt=3.44V (pulih di 3.50V)
+10:36:22 Bangun: t=0 seq=0 vbatt=3.44V
+10:36:22 BATTERY_GUARD tetap vbatt=3.44V (pulih di 3.50V)
+10:37:22 Bangun: t=0 seq=0 vbatt=3.44V
+10:37:22 BATTERY_GUARD tetap vbatt=3.44V (pulih di 3.50V)
+10:38:21 Bangun: t=0 seq=0 vbatt=3.44V
+10:38:21 BATTERY_GUARD tetap vbatt=3.45V (pulih di 3.50V)
+10:39:22 Bangun: t=0 seq=0 vbatt=3.45V
+10:39:22 BATTERY_GUARD tetap vbatt=3.45V (pulih di 3.50V)
+10:40:21 Bangun: t=0 seq=0 vbatt=3.45V
+10:40:21 BATTERY_GUARD tetap vbatt=3.45V (pulih di 3.50V)
+10:41:22 Bangun: t=0 seq=0 vbatt=3.45V
+10:41:22 BATTERY_GUARD tetap vbatt=3.46V (pulih di 3.50V)
+10:42:21 Bangun: t=0 seq=0 vbatt=3.46V
+10:42:21 BATTERY_GUARD tetap vbatt=3.46V (pulih di 3.50V)
+10:43:22 Bangun: t=0 seq=0 vbatt=3.46V
+10:43:22 BATTERY_GUARD tetap vbatt=3.46V (pulih di 3.50V)
+10:44:21 Bangun: t=0 seq=0 vbatt=3.46V
+10:44:21 BATTERY_GUARD tetap vbatt=3.46V (pulih di 3.50V)
+10:45:22 Bangun: t=0 seq=0 vbatt=3.46V
+10:45:22 BATTERY_GUARD tetap vbatt=3.47V (pulih di 3.50V)
+10:46:21 Bangun: t=0 seq=0 vbatt=3.47V
+10:46:21 BATTERY_GUARD tetap vbatt=3.47V (pulih di 3.50V)
+10:47:21 Bangun: t=0 seq=0 vbatt=3.47V
+10:47:21 BATTERY_GUARD tetap vbatt=3.48V (pulih di 3.50V)
+10:48:21 Bangun: t=0 seq=0 vbatt=3.48V
+10:48:21 BATTERY_GUARD tetap vbatt=3.48V (pulih di 3.50V)
+10:49:21 Bangun: t=0 seq=0 vbatt=3.48V
+10:49:21 BATTERY_GUARD tetap vbatt=3.48V (pulih di 3.50V)
+10:50:21 Bangun: t=0 seq=0 vbatt=3.48V
+10:50:21 BATTERY_GUARD tetap vbatt=3.49V (pulih di 3.50V)
+10:51:21 Bangun: t=0 seq=0 vbatt=3.49V
+10:51:21 BATTERY_GUARD tetap vbatt=3.49V (pulih di 3.50V)
+10:52:21 Bangun: t=0 seq=0 vbatt=3.49V
+10:52:21 BATTERY_GUARD tetap vbatt=3.49V (pulih di 3.50V)
+10:53:21 Bangun: t=0 seq=0 vbatt=3.49V
+10:53:21 BATTERY_GUARD tetap vbatt=3.50V (pulih di 3.50V)
+10:54:21 Bangun: t=0 seq=0 vbatt=3.50V
+10:54:21 BATTERY_GUARD pulih vbatt=3.50V

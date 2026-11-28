@@ -1,0 +1,43 @@
+# rekam mulai 2026-11-01 17:47:44 port=COM4
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+
+=====================================================
+  Node sensor  node-1.2-swucb
+=====================================================
+  mode=SW-UCB (Persamaan 2.5-2.6: window bersama W keputusan, xi di dalam akar)
+  W=50  xi=0.50  alpha=1.00  beta=1.00
+  E_maks=93.7 mJ  (terukur Tahap 4.1)
+  RSSI detect=-100 exit=-105  (DEFAULT - belum dikalibrasi)
+  scan=1200ms sleep=3s jeda_paket=500ms
+  timeout_window=240000ms cooldown=60000ms
+  ADXL345 offset OFS x=0 y=0 z=-114 (15,6 mg/LSB)
+  cuplik_saat_tx=1  ack_tiap=10 paket
+  Arm 1: TP=5 dBm CR=4/5
+  Arm 2: TP=10 dBm CR=4/5
+  Arm 3: TP=14 dBm CR=4/7
+  Arm 4: TP=20 dBm CR=4/8
+  PERINGATAN: threshold RSSI belum dikalibrasi (Tahap 4.5).
+=====================================================
+RESET AGEN sebab="RTC RAM kosong atau rusak": t, N, isi window, seq, penghitung ACK = 0
+CONTACT_WINDOW masuk rssi=-73 t=0
+IDX,t=1,I=inf;inf;inf;inf,N=0;0;0;0,pilih=1
+TX seq=0 arm=1 e=9.70mJ n=61
+TX seq=1 arm=1 e=9.60mJ n=62
+TX seq=2 arm=1 e=9.84mJ n=63
+TX seq=3 arm=1 e=9.75mJ n=62
+TX seq=4 arm=1 e=9.80mJ n=61
+TX seq=5 arm=1 e=9.60mJ n=62
+TX seq=6 arm=1 e=9.77mJ n=62
+TX seq=7 arm=1 e=9.75mJ n=60
+TX seq=8 arm=1 e=9.70mJ n=62
+TX seq=9 arm=1 e=9.63mJ n=61
+BATTERY_GUARD masuk vbatt=0.00V -> tidur 3600s

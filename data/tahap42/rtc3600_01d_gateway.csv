@@ -1,0 +1,32 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-11-15 00:10:40 port=COM11
+# id_window=TAHAP42_RTC3600 diterima, berlaku pada siklus berikutnya
+# id_window=TAHAP42_RTC3600 berlaku
+DATA,1609216,TAHAP42_RTC3600,2,1,0.0,4.07,-72,11.5,2,0,0
+# TOLAK alasan=duplikat seq=2 arm=1 rssi=-72 ts=1609450
+# TOLAK alasan=duplikat seq=2 arm=1 rssi=-73 ts=1609683
+ACK,1610728,TAHAP42_RTC3600,1,,,,,,,,
+DATA,5185429,TAHAP42_RTC3600,3,1,0.0,4.06,-71,11.2,3,0,0
+# TOLAK alasan=duplikat seq=3 arm=1 rssi=-72 ts=5185663
+# TOLAK alasan=duplikat seq=3 arm=1 rssi=-71 ts=5185896
+ACK,5186941,TAHAP42_RTC3600,1,,,,,,,,
+DATA,8758726,TAHAP42_RTC3600,4,1,0.0,4.06,-71,11.5,4,0,0
+# TOLAK alasan=duplikat seq=4 arm=1 rssi=-73 ts=8758960
+# TOLAK alasan=duplikat seq=4 arm=1 rssi=-72 ts=8759193
+ACK,8760238,TAHAP42_RTC3600,1,,,,,,,,
+DATA,12333893,TAHAP42_RTC3600,5,1,0.0,4.05,-72,11.8,5,0,0
+# TOLAK alasan=duplikat seq=5 arm=1 rssi=-73 ts=12334127
+# TOLAK alasan=duplikat seq=5 arm=1 rssi=-74 ts=12334360
+ACK,12335405,TAHAP42_RTC3600,1,,,,,,,,
+DATA,15908122,TAHAP42_RTC3600,6,1,0.0,4.05,-70,12.0,6,0,0
+# TOLAK alasan=duplikat seq=6 arm=1 rssi=-72 ts=15908356
+# TOLAK alasan=duplikat seq=6 arm=1 rssi=-73 ts=15908589
+ACK,15909634,TAHAP42_RTC3600,1,,,,,,,,
+DATA,19482383,TAHAP42_RTC3600,7,1,0.0,4.05,-71,11.5,7,0,0
+# TOLAK alasan=duplikat seq=7 arm=1 rssi=-73 ts=19482617
+# TOLAK alasan=duplikat seq=7 arm=1 rssi=-73 ts=19482850
+ACK,19483895,TAHAP42_RTC3600,1,,,,,,,,
+DATA,23057486,TAHAP42_RTC3600,8,1,0.0,4.04,-71,11.0,8,0,0
+# TOLAK alasan=duplikat seq=8 arm=1 rssi=-72 ts=23057720
+# TOLAK alasan=duplikat seq=8 arm=1 rssi=-72 ts=23057953
+ACK,23058998,TAHAP42_RTC3600,1,,,,,,,,

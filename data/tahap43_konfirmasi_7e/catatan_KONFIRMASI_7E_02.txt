@@ -1,0 +1,45 @@
+Rekaman konfirmasi syarat 7e (arahan Pembimbing I 25 Nov 2026): KONFIRMASI_7E_02, 28 Nov 2026 21:19:04-21:37:04.
+STATUS: DITERIMA (semua kriteria 7e lulus, termasuk prasyarat tegangan).
+
+Firmware: node-1.3-swucb_73ee956 (sha256 ed89f196...), diprogram dan verify_flash 14:15 (tidak diprogram ulang sejak itu);
+gateway-1.5 2b4aee16 (verify_flash 28 Nov, ESP32 lepas). Rakitan dan posisi sama dengan RESMI_01/02 dan KONFIRMASI_7E_01:
+50 cm, sejajar, tinggi sama, antena tegak.
+
+Penyiapan sel sesudah KONFIRMASI_7E_01 (yang ditolak karena vbatt 3,81 V):
+- bank 7x100 ohm dipasang dengan node berjalan; vbatt di bawah bank 3,70 V (19:10) sampai 3,60 V (19:50), bank dilepas 19:55
+- tanpa bank, vbatt paket 3,66-3,68 V dan turun perlahan; diisi 5 menit dengan node ON (naik sekitar 0,01-0,02 V saja),
+  lalu 15 menit dengan node OFF; sesudah cabut charger, sel B+/B- 3,76 V (multimeter operator)
+- node dibiarkan OFF; 21:18 W KONFIRMASI_7E_02 dan S lewat CP2102 TXD-200 ohm-RX0 (perintah_sebelum_rekam_7e_02.txt),
+  TXD dicabut; perekaman dimulai; node dinyalakan (boot dingin); node dimatikan sebelum perekam berhenti.
+
+Temuan di luar rekaman: status gateway sebelum W menunjukkan id_window=BELUM-DISET (total=6970). id_window hanya
+bernilai BELUM-DISET sesudah gateway menyala, jadi gateway menyala ulang satu kali antara 14:45 dan 21:18, saat
+tidak direkam. Waktu dan sebabnya tidak diketahui. Rekaman ini tidak terpengaruh (GATEWAY_BOOT 0 selama rekaman).
+
+Hasil:
+- vbatt node 3,74 V di semua baris; vbatt paket 3,72-3,76 V (awal 3,74-3,76, akhir 3,74). Prasyarat sekitar 3,73 V terpenuhi.
+- ID window di semua 1396 baris DATA: KONFIRMASI_7E_02
+- gateway: GATEWAY_BOOT 0, TOLAK 0, FATAL 0, RADIO_REINIT 0, rst 0; ts_ms tidak turun
+- seq 0-1395, 0 paket hilang; celah 3 x sekitar 61,5 s = cooldown sesudah window 240 s; durasi DATA 15,82 menit
+- node: POWERON 1 (awal), brownout 0, ACK timeout 0, BATTERY_GUARD 0, RESET AGEN 1; 3 DEEPSLEEP_RESET = cooldown
+- baris terakhir log node "ets Jun  8 2016 00:2" terpotong sesudah TX seq=1395 k=4, tercetak saat saklar OFF
+  (sama seperti KONFIRMASI_7E_01; sebab tidak dibuktikan)
+- ACK gateway 141: n=10 x 137, n=7 x 3 (timeout_window), n=5 x 1 (siklus terakhir terpotong saklar OFF)
+- replay indeks: 141 dari 141 cocok, selisih terbesar 8,85e-07, reset agen 1
+- RSSI 10 paket awal -63 sampai -65 dBm; median RSSI -63 dBm, SNR median 11,2 dB
+- pilihan arm (IDX): arm 1 91, arm 2 37, arm 3 10, arm 4 3
+- energi median per arm (TX) terhadap sweep dingin 21 Nov, kriteria dalam 1 %:
+    arm 1  904 TX  42,75 mJ  acuan 42,44  +0,73 %  lulus
+    arm 2  365 TX  46,38 mJ  acuan 46,23  +0,32 %  lulus
+    arm 3   97 TX  59,64 mJ  acuan 59,39  +0,42 %  lulus
+    arm 4   30 TX  80,81 mJ  acuan 80,50  +0,38 %  lulus
+  Lama pencuplikan median (us): 83243 / 83328 / 99674 / 107908.
+
+Pengamatan (bukan kesimpulan): pada KONFIRMASI_7E_01 (vbatt 3,81 V) median energi +0,93 sampai +1,27 %, pada
+KONFIRMASI_7E_02 (3,74 V) +0,32 sampai +0,73 %, pada uji guard (sekitar 3,5 V, sambil mengisi) +3 sampai +5 %.
+Arah ketergantungan pada tegangan tidak searah; mekanismenya belum diketahui.
+
+sha256:
+4c46e7f5f19edc2575e90d05e7af38a6addaf2f19f4c01a0f297f39b1e5ffd11  KONFIRMASI_7E_02_gateway.csv
+f19c5456715d43129dd6bb7c963eff34b9b5d7668552e410572c386a8c481348  KONFIRMASI_7E_02_node.txt
+798b5ce94cfc3585126654f471fd0270e37e3f850ce30b52fbe65df96cb6b633  perintah_sebelum_rekam_7e_02.txt

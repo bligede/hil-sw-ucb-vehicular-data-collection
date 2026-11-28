@@ -1,0 +1,19 @@
+drv:0x00,wp
+=====================================================
+  Node sensor  node-1.0-swucb
+=====================================================
+  mode=SW-UCB (jendela W, Persamaan 2.5-2.6)
+  W=50  xi=0.50  alpha=1.00  beta=1.00
+  E_maks=93.7 mJ  (terukur Tahap 4.1)
+  RSSI detect=-100 exit=-105  (DEFAULT - belum dikalibrasi)
+  scan=1200ms sleep=3s jeda_paket=500ms
+  timeout_window=240000ms cooldown=60000ms
+  ADXL345 offset OFS x=0 y=0 z=-114 (15,6 mg/LSB)
+  cuplik_saat_tx=1  ack_tiap=10 paket
+  Arm 1: TP=5 dBm CR=4/5
+  Arm 2: TP=10 dBm CR=4/5
+  Arm 3: TP=14 dBm CR=4/7
+  Arm 4: TP=20 dBm CR=4/8
+  PERINGATAN: threshold RSSI belum dikalibrasi (Tahap 4.5).
+=====================================================
+RTC RAM kosong atau rusak -> reset keadaan agen

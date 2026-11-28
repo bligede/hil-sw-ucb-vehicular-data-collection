@@ -1,0 +1,43 @@
+LAMA PENCUPLIKAN DAN KONVERSI EFEKTIF PER ARM, SWEEP DINGIN 21 NOVEMBER 2026
+(pesan Pembimbing I 25 Nov 2026, butir 6; tanpa pengukuran baru)
+==========================================================================
+
+Sumber: butir5/sweep_dingin_21nov_node.txt (firmware node sweep, modul energi sama dengan firmware resmi).
+Baris log node: "TX seq=.. arm=.. e=..mJ n=.. k=..", n = jumlah pembacaan arus INA219 selama satu transmisi
+(radio.cpp: energy_sample() dipanggil berulang sampai flag TxDone, batas 500 ms; energy_end_mJ() menambah satu
+cuplikan penutup). Lama pencuplikan TIDAK dicetak di log; yang tercetak hanya n.
+
+Pengaturan INA219 (energy_meter.cpp): ADC 12-bit tanpa perataan, mode kontinu, waktu konversi 532 us.
+Muatan 12 byte, SF8, BW 125 kHz, header eksplisit, CRC aktif, LDRO mati, preambul 8 simbol.
+
+Waktu udara (rumus Semtech AN1200.13; simbol 2,048 ms; 12,25 simbol preambul):
+  CR 4/5 (Arm 1, 2): 8 + 4 x 5 = 28 simbol muatan -> 40,25 simbol = 82,4 ms
+  CR 4/7 (Arm 3)   : 8 + 4 x 7 = 36 simbol muatan -> 48,25 simbol = 98,8 ms
+  CR 4/8 (Arm 4)   : 8 + 4 x 8 = 40 simbol muatan -> 52,25 simbol = 107,0 ms
+
+Jumlah pembacaan n per transmisi (sweep dingin):
+  Arm 1: n = 392 (345 transmisi), 391 (5)
+  Arm 2: n = 392 (340), 391 (6)
+  Arm 3: n = 469 (341)
+  Arm 4: n = 508 (339), 507 (2)
+
+Perbandingan:
+  Arm | waktu udara | n   | n / n(Arm 1) | waktu udara / waktu udara(Arm 1)
+  1   | 82,4 ms     | 392 | 1,000        | 1,000
+  2   | 82,4 ms     | 392 | 1,000        | 1,000
+  3   | 98,8 ms     | 469 | 1,196        | 1,199
+  4   | 107,0 ms    | 508 | 1,296        | 1,298
+  Rasio n sama dengan rasio waktu udara sampai 0,3 %, dan sebaran n per arm hanya 1 pembacaan.
+
+Tafsiran:
+  - Selang pencuplikan mengikuti waktu udara tiap arm secara proporsional, dan berakhir pada TxDone.
+  - Bila selang pencuplikan sama dengan waktu udara, satu pembacaan memerlukan sekitar 210 us
+    (82,4 ms / 392). Anggapan ini belum dibuktikan langsung karena lama pencuplikan tidak dicetak.
+  - Konversi efektif (independen) per transmisi = waktu udara / 532 us:
+      Arm 1 dan 2: sekitar 155; Arm 3: sekitar 186; Arm 4: sekitar 201.
+    Satu hasil konversi terbaca sekitar 2,5 kali (392 / 155), sehingga n bukan jumlah konversi independen
+    (SOP II.4.1 langkah 10).
+
+Batas: lama pencuplikan absolut tidak tercatat. Usul: pada commit firmware B.6, baris TX ditambah lama
+pencuplikan dalam mikrodetik (selisih micros() energy_begin sampai energy_end), sehingga rekaman 7e
+memberi bukti langsung.

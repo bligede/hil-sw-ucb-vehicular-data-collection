@@ -1,0 +1,86 @@
+Pemeriksaan: SWUCBCepat identik dengan SWUCB pada 3 x 500 keputusan.
+Tabel sapuan lengkap: data/sapuan/sapuan_xi_w.csv
+
+Pemilihan (seed 1-200): perpindahan arm greedy rata-rata (gagal = 250), SW-UCB lawan UCB1
+  xi=0.05 W=25  memenuhi regret rata   29.6 | g=0.30 13.3/95.8  g=0.10 14.8/123.5  g=0.03 24.5/173.7
+  xi=0.05 W=50  memenuhi regret rata   20.4 | g=0.30 10.4/95.8  g=0.10 17.6/123.5  g=0.03 28.1/173.7
+  xi=0.05 W=100 memenuhi regret rata   20.6 | g=0.30 36.2/95.8  g=0.10 44.2/123.5  g=0.03 60.4/173.7
+  xi=0.1  W=25  memenuhi regret rata   36.2 | g=0.30 12.1/80.3  g=0.10 14.9/103.1  g=0.03 22.2/165.8
+  xi=0.1  W=50  memenuhi regret rata   26.8 | g=0.30 12.8/80.3  g=0.10 21.2/103.1  g=0.03 30.7/165.8
+  xi=0.1  W=100 memenuhi regret rata   23.7 | g=0.30 32.1/80.3  g=0.10 44.0/103.1  g=0.03 60.1/165.8
+  xi=0.2  W=25  memenuhi regret rata   46.1 | g=0.30 11.8/77.2  g=0.10 15.3/146.2  g=0.03 25.9/178.6
+  xi=0.2  W=50  memenuhi regret rata   35.3 | g=0.30 16.0/77.2  g=0.10 21.0/146.2  g=0.03 31.4/178.6
+  xi=0.2  W=100 memenuhi regret rata   28.9 | g=0.30 33.7/77.2  g=0.10 43.2/146.2  g=0.03 60.7/178.6
+  xi=0.5  W=25  memenuhi regret rata   60.2 | g=0.30 12.4/151.8  g=0.10 14.7/193.0  g=0.03 26.5/194.4
+  xi=0.5  W=50  memenuhi regret rata   49.1 | g=0.30 19.8/151.8  g=0.10 23.3/193.0  g=0.03 35.9/194.4
+  xi=0.5  W=100 memenuhi regret rata   40.2 | g=0.30 40.5/151.8  g=0.10 45.5/193.0  g=0.03 66.5/194.4
+
+TERPILIH: xi = 0.05, W = 50 (regret SW-UCB rata-rata terkecil di antara yang memenuhi)
+
+Table 5 (seed 1001-1200), xi = 0.05, W = 50. Rata-rata dengan ulangan gagal = 250:
+  g=0.3  SW-UCB  dominansi    6.8 (median   6.0, gagal   0) | greedy   10.7 (gagal   0) | regret   21.7 | porsi stabil  90.8%
+  g=0.3  UCB1    dominansi   74.8 (median  56.0, gagal  12) | greedy   91.3 (gagal  12) | regret   46.3 | porsi stabil  95.9%
+  g=0.3 dominansi: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 177/200
+  seri               :   3/200
+  UCB1 lebih cepat   :  20/200
+  selisih rata-rata (UCB1 - SW-UCB): 56.8 iterasi, selang kepercayaan bootstrap 95% [50.3, 63.5] (10000 sampel ulang, benih 0, 188 pasangan)
+  uji tanda eksak dua sisi (197 ulangan tidak seri): p = 1.3e-32
+
+  g=0.3 perpindahan greedy: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 199/200
+  seri               :   0/200
+  UCB1 lebih cepat   :   1/200
+  selisih rata-rata (UCB1 - SW-UCB): 70.4 iterasi, selang kepercayaan bootstrap 95% [64.1, 77.0] (10000 sampel ulang, benih 0, 188 pasangan)
+  uji tanda eksak dua sisi (200 ulangan tidak seri): p = 2.5e-58
+
+  g=0.1  SW-UCB  dominansi   14.8 (median   9.0, gagal   0) | greedy   17.7 (gagal   0) | regret   21.6 | porsi stabil  75.1%
+  g=0.1  UCB1    dominansi   88.5 (median  42.0, gagal  31) | greedy  121.2 (gagal  35) | regret   24.1 | porsi stabil  87.8%
+  g=0.1 dominansi: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 151/200
+  seri               :   1/200
+  UCB1 lebih cepat   :  48/200
+  selisih rata-rata (UCB1 - SW-UCB): 43.7 iterasi, selang kepercayaan bootstrap 95% [34.8, 52.8] (10000 sampel ulang, benih 0, 169 pasangan)
+  uji tanda eksak dua sisi (199 ulangan tidak seri): p = 1.3e-13
+
+  g=0.1 perpindahan greedy: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 195/200
+  seri               :   2/200
+  UCB1 lebih cepat   :   3/200
+  selisih rata-rata (UCB1 - SW-UCB): 75.7 iterasi, selang kepercayaan bootstrap 95% [67.3, 84.5] (10000 sampel ulang, benih 0, 165 pasangan)
+  uji tanda eksak dua sisi (198 ulangan tidak seri): p = 6.4e-54
+
+  g=0.03 SW-UCB  dominansi   31.2 (median  19.5, gagal   0) | greedy   28.9 (gagal   0) | regret   17.6 | porsi stabil  54.9%
+  g=0.03 UCB1    dominansi  141.8 (median  50.0, gagal  79) | greedy  176.3 (gagal  87) | regret   15.4 | porsi stabil  66.5%
+  g=0.03 dominansi: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 161/200
+  seri               :   2/200
+  UCB1 lebih cepat   :  37/200
+  selisih rata-rata (UCB1 - SW-UCB): 39.7 iterasi, selang kepercayaan bootstrap 95% [26.6, 52.6] (10000 sampel ulang, benih 0, 121 pasangan)
+  uji tanda eksak dua sisi (198 ulangan tidak seri): p = 1.2e-19
+
+  g=0.03 perpindahan greedy: Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 192/200
+  seri               :   1/200
+  UCB1 lebih cepat   :   7/200
+  selisih rata-rata (UCB1 - SW-UCB): 88.0 iterasi, selang kepercayaan bootstrap 95% [75.8, 100.2] (10000 sampel ulang, benih 0, 113 pasangan)
+  uji tanda eksak dua sisi (199 ulangan tidak seri): p = 5.7e-48
+
+
+Table 6 (seed 1001-1200): kepekaan UCB1 terhadap xi. Rata-rata dengan ulangan gagal = 250; angka dalam kurung adalah jumlah ulangan itu.
+  g     agen                           greedy      dominansi   regret
+  0.3   SW-UCB (xi 0.05, W 50)     10.7 (  0)      6.8 (  0)     21.7
+  0.3   UCB1 xi = 0.05             91.3 ( 12)     74.8 ( 12)     46.3
+  0.3   UCB1 xi = 0.1              78.3 (  1)     50.7 (  0)     34.2
+  0.3   UCB1 xi = 0.2              83.7 (  1)     29.5 (  0)     24.8
+  0.3   UCB1 xi = 0.5             161.2 ( 10)     11.6 (  0)     22.5
+  0.1   SW-UCB (xi 0.05, W 50)     17.7 (  0)     14.8 (  0)     21.6
+  0.1   UCB1 xi = 0.05            121.2 ( 35)     88.5 ( 31)     24.1
+  0.1   UCB1 xi = 0.1             111.5 (  7)     45.6 (  2)     17.7
+  0.1   UCB1 xi = 0.2             149.7 (  7)     25.5 (  0)     17.2
+  0.1   UCB1 xi = 0.5             193.7 (  6)     10.3 (  0)     25.3
+  0.03  SW-UCB (xi 0.05, W 50)     28.9 (  0)     31.2 (  0)     17.6
+  0.03  UCB1 xi = 0.05            176.3 ( 87)    141.8 ( 79)     15.4
+  0.03  UCB1 xi = 0.1             161.0 ( 33)     65.8 ( 12)     13.1
+  0.03  UCB1 xi = 0.2             180.8 ( 24)     34.2 (  0)     15.3
+  0.03  UCB1 xi = 0.5             201.5 ( 40)     17.7 (  0)     22.0

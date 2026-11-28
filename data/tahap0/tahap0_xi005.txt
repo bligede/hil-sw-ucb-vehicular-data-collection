@@ -1,0 +1,25 @@
+Pra-validasi SW-UCB vs UCB1, SOP Tahap 0
+W=50 xi=0.05 iterasi=500 ganti_di=250 ulangan=200
+
+Waktu re-konvergensi sesudah distribusi berganti:
+  SW-UCB  : rata    6.7   median   6.0   simpangan baku   4.7   min   1   maks  46   gagal 0/200
+  UCB1    : rata   72.9   median  69.0   simpangan baku  47.0   min   0   maks 223   gagal 13/200
+  Dengan ulangan gagal dihitung 250 keputusan:
+    SW-UCB  : rata    6.7   median   6.0
+    UCB1    : rata   84.4   median  73.5
+
+Pembandingan berpasangan (benih acak sama untuk kedua algoritma):
+  SW-UCB lebih cepat : 191/200
+  seri               :   2/200
+  UCB1 lebih cepat   :   7/200
+  selisih rata-rata (UCB1 - SW-UCB): 66.3 iterasi, selang kepercayaan bootstrap 95% [59.5, 73.3] (10000 sampel ulang, benih 0, 187 pasangan)
+  uji tanda eksak dua sisi (198 ulangan tidak seri): p = 1.1e-47
+
+Kriteria lolos (Panduan HIL 0.3):
+  [v] SW-UCB re-konvergen <= 30 iterasi
+  [v] SW-UCB lebih cepat daripada UCB1
+
+LOLOS. Simpan angka UCB1 di atas sebagai rujukan Subbab 4.8.5,
+lalu laporkan ke Pembimbing I bersama E maksimum Tahap 4.1.
+
+Grafik disimpan: data/tahap0/konvergensi_tahap0_xi005.png

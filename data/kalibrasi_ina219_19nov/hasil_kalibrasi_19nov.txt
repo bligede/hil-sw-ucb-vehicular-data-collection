@@ -1,0 +1,40 @@
+Kalibrasi modul INA219 CADANGAN (terpasang) di atas 200 mA, 19 Nov 2026 20:27-20:50.
+Arahan Pembimbing I 19 Nov 2026 nomor 1 (titik 240 dan 280 mA, enam dan tujuh resistor, kedua cara).
+
+Cara: sama dengan 14 Nov (data/kalibrasi_ina219_14nov). Program node/uji/kalibrasi_ina219.cpp (shunt firmware
+0,1021 ohm, gain 320 mV, bus 16 V, 12 bit, 200 cuplikan per baris), saklar node OFF, ESP32 dicatu USB, sumber
+SEL-B1 lewat TP4056 OUT+ (3,90 V tanpa beban). Bank resistor karbon 100 ohm 1/2 W dari Vin- ke GND:
+R1-R5 sama dengan 14 Nov, ditambah R6 dan R7 (baru). Data mentah: ina219_cadangan_19nov.txt (cap waktu laptop);
+angka Fluke: titik_fluke.csv. Nilai INA219 = rata-rata 15 s terakhir dari tiap bagian yang stabil.
+
+Tahanan individu (Fluke 15B+, dingin, dikurangi probe 0,6 ohm): R1-R5 99,6 / 97,8 / 99,2 / 98,8 / 99,2
+(14 Nov); R6 102,3; R7 100,5. Bank terhitung: 5R 19,783; 6R 16,577; 7R 14,230 ohm.
+
+Cara 1: Fluke rentang A seri (OUT+ -> Fluke -> Vin+), resolusi 1 mA, ketelitian +-(1,5 % + 3 digit).
+ titik  I_fluke_mA  I_ina_mA  fluke/ina  shunt_efektif_ohm  batas_fluke_mA
+ 0        0          -0,05
+ 5R     191         189,04    1,0104     0,1011             +-5,9
+ 6R     228         225,40    1,0115     0,1009             +-6,4
+ 7R     264         261,58    1,0092     0,1012             +-7,0
+
+Cara 2: V/R (Fluke V DC di Vin- ke GND; I_ref = V / R_bank), OUT+ disambung langsung ke Vin+.
+ titik  V_fluke  I_ina_mA  I_ref_dingin  ina/ref -> rasio ref/ina   I_ref_panas*  rasio ref/ina
+ 5R     3,785    191,35    191,33        0,9999                     194,28        1,0153
+ 6R     3,739    228,42    225,55        0,9874                     229,03        1,0027
+ 7R     3,729    264,91    262,05        0,9892                     266,09        1,0045
+ * panas = bank terhitung x faktor panas 0,9848 dari 14 Nov.
+ 6R: bacaan INA219 bergeser 226,4-228,4 mA selama 50 s (diduga sambungan R6 baru); dipakai bagian akhir yang stabil.
+ Bank 7R diukur langsung sesudah titik 7R: panas 14,2, dingin 15,2 ohm (dengan probe; 13,6 dan 14,6 tanpa probe).
+ Keduanya tidak cocok dengan bank terhitung 14,230 ohm (dingin terukur lebih TINGGI dari terhitung, panas lebih
+ rendah 4,4 %, jauh dari faktor panas 1,5 % pada 14 Nov). Pada sekitar 14 ohm, ketelitian Fluke rentang 400 ohm
+ +-(0,5 % + 3 digit) = +-0,37 ohm (2,6 %), dan sambungan bank yang dilepas-pasang menambah tahanan kontak.
+ Pengukuran bank langsung ini tidak dipakai; I_ref memakai bank terhitung dari tahanan individu.
+
+Kesimpulan:
+- Target 240 dan 280 mA tidak tercapai tepat karena sel SEL-B1 sekarang 3,90 V; titik yang tercapai 228 dan
+  264-265 mA. Rentang ini mencakup arus Arm 3 (239 mA) dan Arm 4 (262 mA) dari sweep 16 Nov.
+- Cara 1: Fluke/INA 1,009-1,012 pada 191-264 mA, shunt efektif 0,1009-0,1012 ohm, sama dengan 14 Nov (0,1009).
+  Selisih terhadap firmware (sekitar 1 %) di dalam batas ketelitian Fluke rentang A (2,6-3,1 %).
+- Cara 2: rasio 0,987-1,015 tergantung koreksi panas; nilai firmware 0,1021 ohm berada di dalam rentang kedua cara.
+- Modul cadangan dengan firmware 0,1021 ohm membaca arus 190-265 mA dalam sekitar +-1,5 % dari acuan; tidak ada
+  tanda nonlinier di atas 200 mA.

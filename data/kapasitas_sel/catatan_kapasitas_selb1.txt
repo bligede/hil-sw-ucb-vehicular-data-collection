@@ -1,0 +1,45 @@
+UJI KAPASITAS SEL SEL-B1, 21-22 November 2026
+=============================================
+Sel: SEL-B1, INNOVATE 18650 3,7 V 2500 mAh (label), diisi penuh lewat USB TP4056 berproteksi 21 Nov malam
+(indikator penuh dilaporkan pengguna sekitar 23:0x).
+Program: node env kalibrasi_ina219, sha256 726dffaad164a14b9d16b238259ddc9257ea97fbb60060d3b52a0b5c015125b7
+(data/build/node-kalibrasi_ina219_21nov_firmware.bin), verify_flash OK, MAC ac:67:b2:3c:84:24.
+Satu baris per detik: rata-rata 200 cuplikan arus INA219 cadangan (shunt firmware 0,1021 ohm).
+Susunan: saklar node OFF, ESP32 dicatu USB papan (COM11, USB-C). Jalur sel -> TP4056 B+/B- -> OUT+ -> Vin+ INA219
+-> Vin- -> bank 7 x 100 ohm paralel -> GND (J5019 tetap terpasang di Vin-, arus diamnya ikut terhitung beban).
+Kabel OUT+ ke Vin+ TIDAK dilepas (tanpa Fluke seri).
+Perekam: scratchpad log_kal.py COM11 kapasitas_selb1.txt perintah_kapasitas.txt (cap waktu laptop, sambung ulang
+otomatis). Laptop: sleep dan hibernate "never" pada AC dan baterai.
+
+Kronologi:
+  sekitar 23:1x  bank 7R dipasang (USB TP4056 masih tercolok; USB node sempat tercabut, jadi belum terekam)
+  23:21:12       rekaman mulai (baris data pertama); 287,7 mA pada 4,084 V
+  23:21          USB TP4056 dicabut (laporan pengguna). Tidak ada lompatan tegangan atau arus di log: pengisian
+                 TP4056 sudah berhenti (penuh), jadi bank sudah dicatu sel sebelum USB dicabut.
+
+Ketidakpastian awal: menit-menit antara pemasangan bank dan awal rekaman tidak terekam. Bila selama itu bank
+dicatu sel (bukan charger), kapasitas terhitung kurang sekitar 288 mA x lama jeda (sekitar 5 menit = 24 mAh,
+sekitar 1 %). Dilaporkan sebagai batas bawah.
+
+Arus 288 mA sedikit di atas titik kalibrasi tertinggi 19 Nov (264 mA); faktor koreksi tetap dari kalibrasi itu
+(shunt efektif 0,1009-0,1012 ohm, faktor sekitar 1,0104), tidak ada tanda nonlinier sampai 264 mA.
+
+Olah: python tools/olah_kapasitas.py data/kapasitas_sel/kapasitas_selb1.txt --batas 3.0 --faktor 1.0104
+Batas akhir: 3,0 V untuk angka kapasitas. Rencana diubah: bank TIDAK dibiarkan sampai DW01 memutus, supaya sel
+yang terkuras bisa langsung dipakai uji BATTERY_GUARD tanpa harus diaktifkan ulang lewat USB TP4056.
+
+Kronologi akhir (22 Nov):
+  09:43:06       bus 3,00 V tercapai (batas kapasitas)
+  09:43-09:56    bank tetap terpasang karena pemantauan terlambat (kelalaian pemantau, bukan rencana)
+  09:55:10       USB node sempat dicabut pengguna, sambung ulang otomatis, penghitung baris mulai ulang
+  09:56:18       sampel berbeban terakhir: 2,584 V, sekitar 185 mA (minimum uji; DW01 tidak memutus)
+  09:56:19       bank dilepas; arus sekitar 0 mA, bus 2,660 V lalu naik (2,692 V pada 09:56:43)
+
+Hasil (olah_kapasitas.py --batas 3.0 --faktor 1.0104):
+  Lama beban sampai 3,0 V : 10 jam 22 menit (23:21:12 - 09:43:06), tanpa celah > 5 s
+  Arus awal/akhir          : 290,8 mA pada 4,084 V / sekitar 193 mA pada 2,75 V
+  Kapasitas sampai 3,0 V   : 2663 mAh, 9,70 Wh (batas bawah, lihat ketidakpastian awal)
+  Sampai 2,756 V (09:53:37): 2699 mAh, 9,80 Wh
+  Label sel 2500 mAh: kapasitas terukur di atas label pada arus sekitar 0,1 C.
+  Catatan: tegangan bus diukur sesudah shunt, kabel, dan MOSFET DW01, jadi tegangan terminal sel sedikit lebih
+  tinggi; batas 3,0 V adalah tegangan bus, bukan terminal sel.

@@ -1,0 +1,196 @@
+Log node   : data/uji_hilang/UJI_HILANG_02_node.txt (177 siklus, 1 terpotong)
+Log gateway: data/uji_hilang/UJI_HILANG_02_gateway.csv (157 ACK berpenanda, 0 baris # TOLAK)
+
+kasus  lewati    seq_aw  arm  harap dengar ACK_node ACK_gw  DATA_gw hasil  catatan
+0      {}        0       1    10    ya     10       10      10      LULUS  
+1      {5}       10      2    9     ya     9        9       9       LULUS  
+2      {4,5}     20      3    8     ya     8        8       8       LULUS  
+3      {8,9}     30      4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   40      1    7     ya     7        7       7       LULUS  
+5      {0}       50      2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 60      -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.50 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   70      2    7     ya     7        7       7       LULUS  
+8      {}        80      3    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        90      4    10    ya     10       10      10      LULUS  
+1      {5}       100     4    9     ya     9        9       9       LULUS  
+2      {4,5}     110     4    8     ya     8        8       8       LULUS  
+3      {8,9}     120     2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   130     2    7     ya     7        7       7       LULUS  
+5      {0}       140     2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 150     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.74 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   160     2    7     ya     7        7       7       LULUS  
+8      {}        170     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        180     2    10    ya     10       10      10      LULUS  
+1      {5}       190     2    9     ya     9        9       9       LULUS  
+2      {4,5}     200     2    8     ya     8        8       8       LULUS  
+3      {8,9}     210     2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   220     2    7     ya     7        7       7       LULUS  
+5      {0}       230     2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 240     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.51 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   250     2    7     ya     7        7       7       LULUS  
+8      {}        260     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        270     4    10    ya     10       10      10      LULUS  
+1      {5}       280     4    9     ya     9        9       9       LULUS  
+2      {4,5}     290     4    8     ya     8        8       8       LULUS  
+3      {8,9}     300     4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   310     4    7     ya     7        7       7       LULUS  
+5      {0}       320     4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 330     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.76 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   340     1    7     ya     7        7       7       LULUS  
+8      {}        350     1    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        360     2    10    ya     10       10      10      LULUS  
+1      {5}       370     2    9     ya     9        9       9       LULUS  
+2      {4,5}     380     2    8     ya     8        8       8       LULUS  
+3      {8,9}     390     2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   400     2    7     ya     7        7       7       LULUS  
+5      {0}       410     2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 420     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.51 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   430     2    7     ya     7        7       7       LULUS  
+8      {}        440     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        450     4    10    ya     10       10      10      LULUS  
+1      {5}       460     4    9     ya     9        9       9       LULUS  
+2      {4,5}     470     4    8     ya     8        8       8       LULUS  
+3      {8,9}     480     4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   490     4    7     ya     7        7       7       LULUS  
+5      {0}       500     4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 510     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.85 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   520     4    7     ya     7        7       7       LULUS  
+8      {}        530     4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        540     2    10    ya     10       10      10      LULUS  
+1      {5}       550     2    9     ya     9        9       9       LULUS  
+2      {4,5}     560     2    8     ya     8        8       8       LULUS  
+3      {8,9}     570     2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   580     2    7     ya     7        7       7       LULUS  
+5      {0}       590     3    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 600     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.67 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   610     2    7     ya     7        7       7       LULUS  
+8      {}        620     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        630     2    10    ya     10       10      10      LULUS  
+1      {5}       640     2    9     ya     9        9       9       LULUS  
+2      {4,5}     650     2    8     ya     8        8       8       LULUS  
+3      {8,9}     660     2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   670     2    7     ya     7        7       7       LULUS  
+5      {0}       680     2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 690     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.52 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   700     2    7     ya     7        7       7       LULUS  
+8      {}        710     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.81 s sampai paket indeks 0 siklus berikutnya
+0      {}        720     4    10    ya     10       10      10      LULUS  
+1      {5}       730     4    9     ya     9        9       9       LULUS  
+2      {4,5}     740     4    8     ya     8        8       8       LULUS  
+3      {8,9}     750     4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   760     4    7     ya     7        7       7       LULUS  
+5      {0}       770     2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 780     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.61 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   790     4    7     ya     7        7       7       LULUS  
+8      {}        800     2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        810     4    10    ya     10       10      10      LULUS  
+1      {5}       820     4    9     ya     9        9       9       LULUS  
+2      {4,5}     830     4    8     ya     8        8       8       LULUS  
+3      {8,9}     840     4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   850     4    7     ya     7        7       7       LULUS  
+5      {0}       860     1    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 870     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.61 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   880     4    7     ya     7        7       7       LULUS  
+8      {}        890     4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        900     4    10    ya     10       10      10      LULUS  
+1      {5}       910     4    9     ya     9        9       9       LULUS  
+2      {4,5}     920     4    8     ya     8        8       8       LULUS  
+3      {8,9}     930     4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   940     4    7     ya     7        7       7       LULUS  
+5      {0}       950     4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 960     -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.85 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   970     4    7     ya     7        7       7       LULUS  
+8      {}        980     4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        990     2    10    ya     10       10      10      LULUS  
+1      {5}       1000    2    9     ya     9        9       9       LULUS  
+2      {4,5}     1010    2    8     ya     8        8       8       LULUS  
+3      {8,9}     1020    2    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1030    2    7     ya     7        7       7       LULUS  
+5      {0}       1040    2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1050    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.61 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1060    4    7     ya     7        7       7       LULUS  
+8      {}        1070    4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1080    4    10    ya     10       10      10      LULUS  
+1      {5}       1090    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1100    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1110    3    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1120    3    7     ya     7        7       7       LULUS  
+5      {0}       1130    3    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1140    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.74 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1150    3    7     ya     7        7       7       LULUS  
+8      {}        1160    3    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1170    4    10    ya     10       10      10      LULUS  
+1      {5}       1180    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1190    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1200    4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1210    4    7     ya     7        7       7       LULUS  
+5      {0}       1220    4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1230    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.75 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1240    2    7     ya     7        7       7       LULUS  
+8      {}        1250    2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1260    4    10    ya     10       10      10      LULUS  
+1      {5}       1270    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1280    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1290    4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1300    4    7     ya     7        7       7       LULUS  
+5      {0}       1310    2    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1320    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.51 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1330    2    7     ya     7        7       7       LULUS  
+8      {}        1340    2    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1350    4    10    ya     10       10      10      LULUS  
+1      {5}       1360    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1370    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1380    1    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1390    1    7     ya     7        7       7       LULUS  
+5      {0}       1400    1    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1410    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.52 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1420    1    7     ya     7        7       7       LULUS  
+8      {}        1430    1    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1440    4    10    ya     10       10      10      LULUS  
+1      {5}       1450    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1460    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1470    4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1480    4    7     ya     7        7       7       LULUS  
+5      {0}       1490    4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1500    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.85 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1510    4    7     ya     7        7       7       LULUS  
+8      {}        1520    4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1530    4    10    ya     10       10      10      LULUS  
+1      {5}       1540    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1550    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1560    4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1570    4    7     ya     7        7       7       LULUS  
+5      {0}       1580    4    9     ya     9        9       9       LULUS  
+6      {0,1,2,3,4,5,6,7,8,9} 1590    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.85 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1600    4    7     ya     7        7       7       LULUS  
+8      {}        1610    4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.80 s sampai paket indeks 0 siklus berikutnya
+0      {}        1620    4    10    ya     10       10      10      LULUS  
+1      {5}       1630    4    9     ya     9        9       9       LULUS  
+2      {4,5}     1640    4    8     ya     8        8       8       LULUS  
+3      {8,9}     1650    4    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1660    4    7     ya     7        7       7       LULUS  
+5      {0}       1670    3    9     ya     8        8       8       LULUS  kanal kehilangan 1 paket di luar pola
+6      {0,1,2,3,4,5,6,7,8,9} 1680    -    0     TIDAK  -        -       -       LULUS  jeda tanpa DATA 10.77 s sampai paket indeks 3 siklus berikutnya
+7      {0,1,2}   1690    4    7     ya     7        7       7       LULUS  
+8      {}        1700    4    10    TIDAK  -        10      10      LULUS  jeda tanpa DATA 7.78 s sampai paket indeks 0 siklus berikutnya
+0      {}        1710    1    10    ya     10       10      10      LULUS  
+1      {5}       1720    1    9     ya     9        9       9       LULUS  
+2      {4,5}     1730    1    8     ya     8        8       8       LULUS  
+3      {8,9}     1740    1    8     ya     8        8       8       LULUS  
+4      {7,8,9}   1750    1    7     ya     7        7       7       LULUS  
+
+Siklus terpotong (dikecualikan dari kriteria):
+  kasus=5 lewati={0} seq_awal=1760 paket=8 sebab=akhir rekaman
+
+Ringkasan per kasus:
+  kasus 0    lewati={}        siklus=20  lulus=20  -> LULUS
+  kasus 1    lewati={5}       siklus=20  lulus=20  -> LULUS
+  kasus 2    lewati={4,5}     siklus=20  lulus=20  -> LULUS
+  kasus 3    lewati={8,9}     siklus=20  lulus=20  -> LULUS
+  kasus 4    lewati={7,8,9}   siklus=20  lulus=20  -> LULUS
+  kasus 5    lewati={0}       siklus=19  lulus=19  -> LULUS
+  kasus 6    lewati={0,1,2,3,4,5,6,7,8,9} siklus=19  lulus=19  -> LULUS
+  kasus 7    lewati={0,1,2}   siklus=19  lulus=19  -> LULUS
+  kasus 8    lewati={abaikan_ack} siklus=19  lulus=19  -> LULUS
+
+HASIL: SEMUA KASUS LULUS

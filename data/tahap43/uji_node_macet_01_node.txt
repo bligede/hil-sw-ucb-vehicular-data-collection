@@ -1,0 +1,663 @@
+# rekam mulai 2026-11-01 22:48:01 port=COM5
+TX seq=48 arm=1 e=-0.02mJ n=401
+TX seq=49 arm=1 e=-0.02mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-72
+UPD,t=5,arm=1,r=1.000000
+IDX,t=6,I=1.634318;1.897061;1.896979;1.896766,N=2;1;1;1,pilih=2
+TX seq=50 arm=2 e=-0.01mJ n=401
+TX seq=51 arm=2 e=-0.00mJ n=401
+TX seq=52 arm=2 e=-0.02mJ n=401
+TX seq=53 arm=2 e=-0.01mJ n=401
+TX seq=54 arm=2 e=-0.01mJ n=402
+TX seq=55 arm=2 e=-0.00mJ n=402
+TX seq=56 arm=2 e=0.00mJ n=401
+TX seq=57 arm=2 e=-0.01mJ n=402
+TX seq=58 arm=2 e=-0.00mJ n=401
+TX seq=59 arm=2 e=-0.01mJ n=402
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-69
+UPD,t=6,arm=2,r=1.000000
+IDX,t=7,I=1.669283;1.669283;1.946427;1.946214,N=2;2;1;1,pilih=3
+TX seq=60 arm=3 e=0.00mJ n=481
+TX seq=61 arm=3 e=0.00mJ n=480
+TX seq=62 arm=3 e=0.01mJ n=481
+TX seq=63 arm=3 e=0.00mJ n=481
+TX seq=64 arm=3 e=0.01mJ n=481
+TX seq=65 arm=3 e=0.00mJ n=480
+TX seq=66 arm=3 e=0.00mJ n=480
+TX seq=67 arm=3 e=0.01mJ n=481
+TX seq=68 arm=3 e=0.01mJ n=481
+TX seq=69 arm=3 e=0.01mJ n=481
+ACK timeout -> penalti, keluar contact window
+UPD,t=7,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:1184
+load:0x40078000,len:13232
+load:0x40080400,len:3028
+entry 0x400805e4
+Bangun: t=7 seq=70 vbatt=3.98V
+CONTACT_WINDOW masuk rssi=-79 t=7
+IDX,t=8,I=1.697479;1.697479;0.697438;1.986090,N=2;2;2;1,pilih=4
+TX seq=70 arm=4 e=0.02mJ n=520
+TX seq=71 arm=4 e=0.03mJ n=520
+TX seq=72 arm=4 e=0.02mJ n=520
+TX seq=73 arm=4 e=0.03mJ n=520
+TX seq=74 arm=4 e=0.03mJ n=521
+TX seq=75 arm=4 e=0.02mJ n=520
+TX seq=76 arm=4 e=0.02mJ n=520
+TX seq=77 arm=4 e=0.02mJ n=520
+TX seq=78 arm=4 e=0.02mJ n=521
+TX seq=79 arm=4 e=0.03mJ n=520
+REWARD pdr=1.00 e_rata=0.02mJ e_norm=0.000 r=1.000 rssi=-69
+UPD,t=8,arm=4,r=0.999740
+IDX,t=9,I=1.721013;1.721013;0.720972;1.720736,N=2;2;2;2,pilih=1
+TX seq=80 arm=1 e=-0.01mJ n=401
+TX seq=81 arm=1 e=-0.01mJ n=401
+TX seq=82 arm=1 e=-0.01mJ n=402
+TX seq=83 arm=1 e=-0.00mJ n=401
+TX seq=84 arm=1 e=-0.01mJ n=401
+TX seq=85 arm=1 e=-0.01mJ n=401
+TX seq=86 arm=1 e=-0.01mJ n=401
+TX seq=87 arm=1 e=-0.01mJ n=401
+TX seq=88 arm=1 e=0.00mJ n=401
+TX seq=89 arm=1 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-72
+UPD,t=9,arm=1,r=1.000000
+IDX,t=10,I=1.605148;1.741152;0.741111;1.740875,N=3;2;2;2,pilih=2
+TX seq=90 arm=2 e=-0.01mJ n=401
+TX seq=91 arm=2 e=-0.00mJ n=401
+TX seq=92 arm=2 e=0.01mJ n=402
+TX seq=93 arm=2 e=-0.01mJ n=402
+TX seq=94 arm=2 e=-0.00mJ n=401
+TX seq=95 arm=2 e=-0.01mJ n=401
+TX seq=96 arm=2 e=-0.01mJ n=401
+TX seq=97 arm=2 e=-0.01mJ n=401
+TX seq=98 arm=2 e=-0.00mJ n=402
+TX seq=99 arm=2 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-72
+UPD,t=10,arm=2,r=1.000000
+IDX,t=11,I=1.619487;1.619487;0.758672;1.758436,N=3;3;2;2,pilih=4
+TX seq=100 arm=4 e=0.03mJ n=520
+TX seq=101 arm=4 e=0.03mJ n=521
+TX seq=102 arm=4 e=0.03mJ n=520
+TX seq=103 arm=4 e=0.04mJ n=520
+TX seq=104 arm=4 e=0.03mJ n=520
+TX seq=105 arm=4 e=0.04mJ n=520
+TX seq=106 arm=4 e=0.03mJ n=520
+TX seq=107 arm=4 e=0.03mJ n=521
+TX seq=108 arm=4 e=0.03mJ n=521
+TX seq=109 arm=4 e=0.03mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-71
+UPD,t=11,arm=4,r=0.999661
+IDX,t=12,I=1.632178;1.632178;0.774216;1.631880,N=3;3;2;3,pilih=1
+TX seq=110 arm=1 e=-0.01mJ n=401
+TX seq=111 arm=1 e=-0.01mJ n=401
+TX seq=112 arm=1 e=-0.01mJ n=401
+TX seq=113 arm=1 e=-0.02mJ n=401
+TX seq=114 arm=1 e=-0.01mJ n=401
+TX seq=115 arm=1 e=-0.02mJ n=401
+TX seq=116 arm=1 e=-0.01mJ n=402
+TX seq=117 arm=1 e=-0.01mJ n=401
+TX seq=118 arm=1 e=-0.01mJ n=401
+TX seq=119 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-71
+UPD,t=12,arm=1,r=1.000000
+IDX,t=13,I=1.557327;1.643546;0.788138;1.643248,N=4;3;2;3,pilih=2
+TX seq=120 arm=2 e=-0.01mJ n=401
+TX seq=121 arm=2 e=-0.01mJ n=401
+TX seq=122 arm=2 e=0.00mJ n=401
+TX seq=123 arm=2 e=0.01mJ n=401
+TX seq=124 arm=2 e=-0.00mJ n=401
+TX seq=125 arm=2 e=-0.00mJ n=401
+TX seq=126 arm=2 e=0.00mJ n=401
+TX seq=127 arm=2 e=-0.00mJ n=401
+TX seq=128 arm=2 e=0.01mJ n=401
+TX seq=129 arm=2 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-71
+UPD,t=13,arm=2,r=1.000000
+IDX,t=14,I=1.566232;1.566232;0.800732;1.653531,N=4;4;2;3,pilih=4
+TX seq=130 arm=4 e=0.04mJ n=521
+TX seq=131 arm=4 e=0.02mJ n=520
+TX seq=132 arm=4 e=0.03mJ n=520
+TX seq=133 arm=4 e=0.04mJ n=520
+TX seq=134 arm=4 e=0.03mJ n=520
+TX seq=135 arm=4 e=0.03mJ n=520
+TX seq=136 arm=4 e=0.03mJ n=520
+TX seq=137 arm=4 e=0.03mJ n=520
+TX seq=138 arm=4 e=0.04mJ n=520
+TX seq=139 arm=4 e=0.03mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-77
+UPD,t=14,arm=4,r=0.999669
+IDX,t=15,I=1.574354;1.574354;0.812217;1.574048,N=4;4;2;4,pilih=1
+TX seq=140 arm=1 e=-0.01mJ n=401
+TX seq=141 arm=1 e=-0.00mJ n=401
+TX seq=142 arm=1 e=-0.01mJ n=402
+TX seq=143 arm=1 e=-0.01mJ n=401
+TX seq=144 arm=1 e=-0.01mJ n=402
+TX seq=145 arm=1 e=-0.02mJ n=401
+TX seq=146 arm=1 e=-0.01mJ n=401
+TX seq=147 arm=1 e=-0.01mJ n=401
+TX seq=148 arm=1 e=-0.00mJ n=401
+TX seq=149 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-74
+UPD,t=15,arm=1,r=1.000000
+IDX,t=16,I=1.520389;1.581813;0.822766;1.581507,N=5;4;2;4,pilih=2
+TX seq=150 arm=2 e=-0.01mJ n=401
+TX seq=151 arm=2 e=-0.00mJ n=401
+TX seq=152 arm=2 e=0.00mJ n=401
+TX seq=153 arm=2 e=-0.01mJ n=401
+TX seq=154 arm=2 e=0.00mJ n=401
+TX seq=155 arm=2 e=-0.01mJ n=401
+TX seq=156 arm=2 e=-0.00mJ n=401
+TX seq=157 arm=2 e=0.00mJ n=401
+TX seq=158 arm=2 e=-0.00mJ n=401
+TX seq=159 arm=2 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-79
+UPD,t=16,arm=2,r=1.000000
+IDX,t=17,I=1.526554;1.526554;0.832513;1.588399,N=5;5;2;4,pilih=4
+TX seq=160 arm=4 e=0.04mJ n=519
+TX seq=161 arm=4 e=0.03mJ n=520
+TX seq=162 arm=4 e=0.03mJ n=520
+TX seq=163 arm=4 e=0.04mJ n=520
+TX seq=164 arm=4 e=0.03mJ n=519
+TX seq=165 arm=4 e=0.03mJ n=520
+TX seq=166 arm=4 e=0.03mJ n=519
+TX seq=167 arm=4 e=0.03mJ n=520
+TX seq=168 arm=4 e=0.03mJ n=520
+TX seq=169 arm=4 e=0.02mJ n=521
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-79
+UPD,t=17,arm=4,r=0.999666
+IDX,t=18,I=1.532279;1.532279;0.841566;1.531968,N=5;5;2;5,pilih=1
+TX seq=170 arm=1 e=0.00mJ n=401
+TX seq=171 arm=1 e=-0.02mJ n=401
+TX seq=172 arm=1 e=-0.01mJ n=401
+TX seq=173 arm=1 e=-0.01mJ n=401
+TX seq=174 arm=1 e=-0.01mJ n=401
+TX seq=175 arm=1 e=-0.02mJ n=401
+TX seq=176 arm=1 e=-0.01mJ n=401
+TX seq=177 arm=1 e=-0.02mJ n=401
+TX seq=178 arm=1 e=-0.01mJ n=401
+TX seq=179 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=18,arm=1,r=1.000000
+IDX,t=19,I=1.490779;1.537622;0.850013;1.537310,N=6;5;2;5,pilih=2
+TX seq=180 arm=2 e=-0.01mJ n=401
+TX seq=181 arm=2 e=-0.01mJ n=402
+TX seq=182 arm=2 e=0.00mJ n=401
+TX seq=183 arm=2 e=0.00mJ n=401
+TX seq=184 arm=2 e=-0.01mJ n=401
+TX seq=185 arm=2 e=-0.01mJ n=401
+TX seq=186 arm=2 e=-0.01mJ n=401
+TX seq=187 arm=2 e=-0.01mJ n=401
+TX seq=188 arm=2 e=0.01mJ n=401
+TX seq=189 arm=2 e=0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=19,arm=2,r=1.000000
+IDX,t=20,I=1.495348;1.495348;0.857927;1.542315,N=6;6;2;5,pilih=4
+TX seq=190 arm=4 e=0.02mJ n=521
+TX seq=191 arm=4 e=0.03mJ n=519
+TX seq=192 arm=4 e=0.03mJ n=520
+TX seq=193 arm=4 e=0.03mJ n=520
+TX seq=194 arm=4 e=0.02mJ n=520
+TX seq=195 arm=4 e=0.04mJ n=520
+TX seq=196 arm=4 e=0.02mJ n=521
+TX seq=197 arm=4 e=0.02mJ n=520
+TX seq=198 arm=4 e=0.03mJ n=521
+TX seq=199 arm=4 e=0.04mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=20,arm=4,r=0.999713
+IDX,t=21,I=1.499644;1.499644;0.865368;1.499337,N=6;6;2;6,pilih=1
+TX seq=200 arm=1 e=-0.02mJ n=401
+TX seq=201 arm=1 e=-0.02mJ n=402
+TX seq=202 arm=1 e=-0.01mJ n=401
+TX seq=203 arm=1 e=-0.01mJ n=401
+TX seq=204 arm=1 e=-0.01mJ n=401
+TX seq=205 arm=1 e=-0.02mJ n=402
+TX seq=206 arm=1 e=-0.01mJ n=401
+TX seq=207 arm=1 e=-0.02mJ n=401
+TX seq=208 arm=1 e=0.00mJ n=401
+TX seq=209 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=21,arm=1,r=1.000000
+IDX,t=22,I=1.466332;1.503697;0.872387;1.503389,N=7;6;2;6,pilih=2
+TX seq=210 arm=2 e=-0.00mJ n=401
+TX seq=211 arm=2 e=0.00mJ n=401
+TX seq=212 arm=2 e=-0.00mJ n=401
+TX seq=213 arm=2 e=-0.00mJ n=401
+TX seq=214 arm=2 e=-0.01mJ n=401
+TX seq=215 arm=2 e=-0.00mJ n=401
+TX seq=216 arm=2 e=-0.01mJ n=401
+TX seq=217 arm=2 e=-0.00mJ n=401
+TX seq=218 arm=2 e=-0.01mJ n=401
+TX seq=219 arm=2 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=22,arm=2,r=1.000000
+IDX,t=23,I=1.469882;1.469882;0.879027;1.507223,N=7;7;2;6,pilih=4
+TX seq=220 arm=4 e=0.03mJ n=520
+TX seq=221 arm=4 e=0.03mJ n=520
+TX seq=222 arm=4 e=0.02mJ n=519
+TX seq=223 arm=4 e=0.03mJ n=521
+TX seq=224 arm=4 e=0.03mJ n=520
+TX seq=225 arm=4 e=0.03mJ n=521
+TX seq=226 arm=4 e=0.04mJ n=520
+TX seq=227 arm=4 e=0.02mJ n=520
+TX seq=228 arm=4 e=0.04mJ n=521
+TX seq=229 arm=4 e=0.04mJ n=519
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=23,arm=4,r=0.999655
+IDX,t=24,I=1.473248;1.473248;0.885325;1.472935,N=7;7;2;7,pilih=1
+TX seq=230 arm=1 e=-0.00mJ n=401
+TX seq=231 arm=1 e=-0.00mJ n=401
+TX seq=232 arm=1 e=-0.01mJ n=401
+TX seq=233 arm=1 e=-0.01mJ n=401
+TX seq=234 arm=1 e=-0.02mJ n=401
+TX seq=235 arm=1 e=-0.01mJ n=401
+TX seq=236 arm=1 e=-0.01mJ n=402
+TX seq=237 arm=1 e=-0.01mJ n=401
+TX seq=238 arm=1 e=-0.01mJ n=401
+TX seq=239 arm=1 e=0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=24,arm=1,r=1.000000
+IDX,t=25,I=1.445677;1.476449;0.891314;1.476136,N=8;7;2;7,pilih=2
+TX seq=240 arm=2 e=-0.01mJ n=401
+TX seq=241 arm=2 e=-0.00mJ n=401
+TX seq=242 arm=2 e=0.00mJ n=401
+TX seq=243 arm=2 e=-0.00mJ n=401
+TX seq=244 arm=2 e=-0.01mJ n=401
+TX seq=245 arm=2 e=-0.00mJ n=401
+TX seq=246 arm=2 e=-0.01mJ n=402
+TX seq=247 arm=2 e=-0.01mJ n=401
+TX seq=248 arm=2 e=-0.00mJ n=401
+TX seq=249 arm=2 e=0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-74
+UPD,t=25,arm=2,r=1.000000
+IDX,t=26,I=1.448531;1.448531;0.897020;1.479187,N=8;8;2;7,pilih=4
+TX seq=250 arm=4 e=0.04mJ n=520
+TX seq=251 arm=4 e=0.03mJ n=520
+TX seq=252 arm=4 e=0.04mJ n=520
+TX seq=253 arm=4 e=0.03mJ n=520
+TX seq=254 arm=4 e=0.03mJ n=520
+TX seq=255 arm=4 e=0.04mJ n=520
+TX seq=256 arm=4 e=0.02mJ n=520
+TX seq=257 arm=4 e=0.05mJ n=520
+TX seq=258 arm=4 e=0.03mJ n=520
+TX seq=259 arm=4 e=0.02mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=26,arm=4,r=0.999651
+IDX,t=27,I=1.451255;1.451255;0.902469;1.450938,N=8;8;2;8,pilih=1
+TX seq=260 arm=1 e=-0.01mJ n=401
+TX seq=261 arm=1 e=-0.01mJ n=401
+TX seq=262 arm=1 e=-0.01mJ n=402
+TX seq=263 arm=1 e=0.00mJ n=401
+TX seq=264 arm=1 e=-0.01mJ n=401
+TX seq=265 arm=1 e=-0.01mJ n=401
+TX seq=266 arm=1 e=-0.01mJ n=401
+TX seq=267 arm=1 e=-0.00mJ n=401
+TX seq=268 arm=1 e=-0.01mJ n=401
+TX seq=269 arm=1 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=27,arm=1,r=1.000000
+IDX,t=28,I=1.427904;1.453861;0.907681;1.453544,N=9;8;2;8,pilih=2
+TX seq=270 arm=2 e=-0.02mJ n=401
+TX seq=271 arm=2 e=-0.02mJ n=401
+TX seq=272 arm=2 e=-0.01mJ n=401
+TX seq=273 arm=2 e=0.00mJ n=402
+TX seq=274 arm=2 e=-0.01mJ n=401
+TX seq=275 arm=2 e=-0.01mJ n=401
+TX seq=276 arm=2 e=0.01mJ n=402
+TX seq=277 arm=2 e=0.00mJ n=401
+TX seq=278 arm=2 e=-0.01mJ n=402
+TX seq=279 arm=2 e=0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-71
+UPD,t=28,arm=2,r=1.000000
+IDX,t=29,I=1.430259;1.430259;0.912675;1.456041,N=9;9;2;8,pilih=4
+TX seq=280 arm=4 e=0.04mJ n=520
+TX seq=281 arm=4 e=0.03mJ n=520
+TX seq=282 arm=4 e=0.02mJ n=520
+TX seq=283 arm=4 e=0.03mJ n=520
+TX seq=284 arm=4 e=0.03mJ n=520
+TX seq=285 arm=4 e=0.03mJ n=521
+TX seq=286 arm=4 e=0.03mJ n=520
+TX seq=287 arm=4 e=0.02mJ n=520
+TX seq=288 arm=4 e=0.03mJ n=520
+TX seq=289 arm=4 e=0.03mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-72
+UPD,t=29,arm=4,r=0.999693
+IDX,t=30,I=1.432518;1.432518;0.917468;1.432202,N=9;9;2;9,pilih=1
+TX seq=290 arm=1 e=-0.02mJ n=401
+TX seq=291 arm=1 e=-0.01mJ n=401
+TX seq=292 arm=1 e=-0.01mJ n=401
+TX seq=293 arm=1 e=-0.01mJ n=401
+TX seq=294 arm=1 e=-0.01mJ n=401
+TX seq=295 arm=1 e=-0.01mJ n=402
+TX seq=296 arm=1 e=-0.01mJ n=401
+TX seq=297 arm=1 e=-0.01mJ n=402
+TX seq=298 arm=1 e=0.00mJ n=402
+TX seq=299 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=30,arm=1,r=1.000000
+IDX,t=31,I=1.412383;1.434690;0.922075;1.434374,N=10;9;2;9,pilih=2
+TX seq=300 arm=2 e=-0.00mJ n=402
+TX seq=301 arm=2 e=-0.01mJ n=401
+TX seq=302 arm=2 e=-0.00mJ n=401
+TX seq=303 arm=2 e=-0.00mJ n=401
+TX seq=304 arm=2 e=0.00mJ n=401
+TX seq=305 arm=2 e=-0.01mJ n=401
+TX seq=306 arm=2 e=-0.00mJ n=401
+TX seq=307 arm=2 e=0.01mJ n=401
+TX seq=308 arm=2 e=0.00mJ n=401
+TX seq=309 arm=2 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=31,arm=2,r=1.000000
+IDX,t=32,I=1.414366;1.414366;0.926510;1.436464,N=10;10;2;9,pilih=4
+TX seq=310 arm=4 e=0.02mJ n=520
+TX seq=311 arm=4 e=0.02mJ n=521
+TX seq=312 arm=4 e=0.02mJ n=520
+TX seq=313 arm=4 e=0.02mJ n=520
+TX seq=314 arm=4 e=0.04mJ n=520
+TX seq=315 arm=4 e=0.03mJ n=520
+TX seq=316 arm=4 e=0.04mJ n=520
+TX seq=317 arm=4 e=0.04mJ n=520
+TX seq=318 arm=4 e=0.02mJ n=520
+TX seq=319 arm=4 e=0.04mJ n=521
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=32,arm=4,r=0.999678
+IDX,t=33,I=1.416277;1.416277;0.930783;1.415961,N=10;10;2;10,pilih=1
+TX seq=320 arm=1 e=-0.01mJ n=402
+TX seq=321 arm=1 e=-0.01mJ n=402
+TX seq=322 arm=1 e=-0.00mJ n=401
+TX seq=323 arm=1 e=-0.00mJ n=401
+TX seq=324 arm=1 e=-0.00mJ n=401
+TX seq=325 arm=1 e=-0.02mJ n=401
+TX seq=326 arm=1 e=-0.01mJ n=401
+TX seq=327 arm=1 e=-0.00mJ n=401
+TX seq=328 arm=1 e=-0.01mJ n=401
+TX seq=329 arm=1 e=-0.02mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=33,arm=1,r=1.000000
+IDX,t=34,I=1.398663;1.418121;0.934906;1.417804,N=11;10;2;10,pilih=2
+TX seq=330 arm=2 e=-0.00mJ n=401
+TX seq=331 arm=2 e=-0.00mJ n=401
+TX seq=332 arm=2 e=-0.00mJ n=401
+TX seq=333 arm=2 e=-0.01mJ n=401
+TX seq=334 arm=2 e=-0.00mJ n=402
+TX seq=335 arm=2 e=-0.01mJ n=401
+TX seq=336 arm=2 e=-0.01mJ n=401
+TX seq=337 arm=2 e=0.00mJ n=401
+TX seq=338 arm=2 e=-0.01mJ n=401
+TX seq=339 arm=2 e=0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=34,arm=2,r=1.000000
+IDX,t=35,I=1.400361;1.400361;0.938889;1.419586,N=11;11;2;10,pilih=4
+TX seq=340 arm=4 e=0.03mJ n=520
+TX seq=341 arm=4 e=0.03mJ n=520
+TX seq=342 arm=4 e=0.05mJ n=521
+TX seq=343 arm=4 e=0.02mJ n=520
+TX seq=344 arm=4 e=0.03mJ n=520
+TX seq=345 arm=4 e=0.03mJ n=521
+TX seq=346 arm=4 e=0.03mJ n=520
+TX seq=347 arm=4 e=0.03mJ n=520
+TX seq=348 arm=4 e=0.03mJ n=521
+TX seq=349 arm=4 e=0.04mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=35,arm=4,r=0.999673
+IDX,t=36,I=1.402003;1.402003;0.942740;1.401686,N=11;11;2;11,pilih=1
+TX seq=350 arm=1 e=-0.02mJ n=401
+TX seq=351 arm=1 e=-0.01mJ n=401
+TX seq=352 arm=1 e=-0.01mJ n=401
+TX seq=353 arm=1 e=-0.01mJ n=401
+TX seq=354 arm=1 e=-0.01mJ n=401
+TX seq=355 arm=1 e=-0.01mJ n=402
+TX seq=356 arm=1 e=-0.01mJ n=401
+TX seq=357 arm=1 e=-0.00mJ n=401
+TX seq=358 arm=1 e=-0.01mJ n=401
+TX seq=359 arm=1 e=-0.01mJ n=400
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-78
+UPD,t=36,arm=1,r=1.000000
+IDX,t=37,I=1.386411;1.403593;0.946468;1.403275,N=12;11;2;11,pilih=2
+TX seq=360 arm=2 e=0.00mJ n=401
+TX seq=361 arm=2 e=-0.00mJ n=402
+TX seq=362 arm=2 e=0.01mJ n=401
+TX seq=363 arm=2 e=0.00mJ n=401
+TX seq=364 arm=2 e=-0.00mJ n=401
+TX seq=365 arm=2 e=-0.00mJ n=402
+TX seq=366 arm=2 e=0.01mJ n=401
+TX seq=367 arm=2 e=0.00mJ n=402
+TX seq=368 arm=2 e=-0.01mJ n=401
+TX seq=369 arm=2 e=-0.02mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-76
+UPD,t=37,arm=2,r=1.000000
+IDX,t=38,I=1.387885;1.387885;0.950079;1.404815,N=12;12;2;11,pilih=4
+TX seq=370 arm=4 e=0.02mJ n=520
+TX seq=371 arm=4 e=0.04mJ n=520
+TX seq=372 arm=4 e=0.02mJ n=520
+TX seq=373 arm=4 e=0.03mJ n=520
+TX seq=374 arm=4 e=0.03mJ n=520
+TX seq=375 arm=4 e=0.02mJ n=520
+TX seq=376 arm=4 e=0.02mJ n=520
+TX seq=377 arm=4 e=0.03mJ n=521
+TX seq=378 arm=4 e=0.03mJ n=521
+TX seq=379 arm=4 e=0.02mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-77
+UPD,t=38,arm=4,r=0.999694
+IDX,t=39,I=1.389315;1.389315;0.953582;1.388998,N=12;12;2;12,pilih=1
+TX seq=380 arm=1 e=-0.00mJ n=401
+TX seq=381 arm=1 e=-0.01mJ n=401
+TX seq=382 arm=1 e=-0.01mJ n=401
+TX seq=383 arm=1 e=-0.02mJ n=402
+TX seq=384 arm=1 e=-0.01mJ n=401
+TX seq=385 arm=1 e=-0.00mJ n=401
+TX seq=386 arm=1 e=-0.01mJ n=401
+TX seq=387 arm=1 e=-0.00mJ n=401
+TX seq=388 arm=1 e=-0.02mJ n=401
+TX seq=389 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=39,arm=1,r=1.000000
+IDX,t=40,I=1.375375;1.390702;0.956980;1.390386,N=13;12;2;12,pilih=2
+TX seq=390 arm=2 e=-0.01mJ n=401
+TX seq=391 arm=2 e=0.01mJ n=401
+TX seq=392 arm=2 e=-0.01mJ n=402
+TX seq=393 arm=2 e=-0.01mJ n=401
+TX seq=394 arm=2 e=-0.01mJ n=401
+TX seq=395 arm=2 e=-0.00mJ n=401
+TX seq=396 arm=2 e=0.00mJ n=401
+TX seq=397 arm=2 e=-0.01mJ n=401
+TX seq=398 arm=2 e=0.01mJ n=401
+TX seq=399 arm=2 e=0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=40,arm=2,r=1.000000
+IDX,t=41,I=1.376670;1.376670;0.960281;1.391733,N=13;13;2;12,pilih=4
+TX seq=400 arm=4 e=0.02mJ n=520
+TX seq=401 arm=4 e=0.02mJ n=520
+TX seq=402 arm=4 e=0.03mJ n=520
+TX seq=403 arm=4 e=0.04mJ n=520
+TX seq=404 arm=4 e=0.02mJ n=521
+TX seq=405 arm=4 e=0.02mJ n=521
+TX seq=406 arm=4 e=0.03mJ n=520
+TX seq=407 arm=4 e=0.03mJ n=520
+TX seq=408 arm=4 e=0.03mJ n=521
+TX seq=409 arm=4 e=0.03mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=41,arm=4,r=0.999701
+IDX,t=42,I=1.377928;1.377928;0.963490;1.377613,N=13;13;2;13,pilih=1
+TX seq=410 arm=1 e=-0.01mJ n=402
+TX seq=411 arm=1 e=-0.02mJ n=401
+TX seq=412 arm=1 e=-0.02mJ n=401
+TX seq=413 arm=1 e=-0.01mJ n=402
+TX seq=414 arm=1 e=-0.01mJ n=402
+TX seq=415 arm=1 e=-0.01mJ n=401
+TX seq=416 arm=1 e=0.00mJ n=401
+TX seq=417 arm=1 e=-0.02mJ n=401
+TX seq=418 arm=1 e=0.00mJ n=401
+TX seq=419 arm=1 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=42,arm=1,r=1.000000
+IDX,t=43,I=1.365360;1.379152;0.966611;1.378837,N=14;13;2;13,pilih=2
+TX seq=420 arm=2 e=0.00mJ n=401
+TX seq=421 arm=2 e=-0.00mJ n=401
+TX seq=422 arm=2 e=-0.01mJ n=401
+TX seq=423 arm=2 e=-0.01mJ n=401
+TX seq=424 arm=2 e=-0.00mJ n=401
+TX seq=425 arm=2 e=0.01mJ n=402
+TX seq=426 arm=2 e=0.01mJ n=401
+TX seq=427 arm=2 e=-0.01mJ n=402
+TX seq=428 arm=2 e=-0.00mJ n=401
+TX seq=429 arm=2 e=0.00mJ n=402
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-73
+UPD,t=43,arm=2,r=1.000000
+IDX,t=44,I=1.366509;1.366509;0.969649;1.380028,N=14;14;2;13,pilih=4
+TX seq=430 arm=4 e=0.03mJ n=520
+TX seq=431 arm=4 e=0.04mJ n=520
+TX seq=432 arm=4 e=0.02mJ n=520
+TX seq=433 arm=4 e=0.03mJ n=521
+TX seq=434 arm=4 e=0.03mJ n=520
+TX seq=435 arm=4 e=0.03mJ n=520
+TX seq=436 arm=4 e=0.04mJ n=520
+TX seq=437 arm=4 e=0.04mJ n=520
+TX seq=438 arm=4 e=0.05mJ n=520
+TX seq=439 arm=4 e=0.02mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=44,arm=4,r=0.999641
+IDX,t=45,I=1.367627;1.367627;0.972608;1.367308,N=14;14;2;14,pilih=1
+TX seq=440 arm=1 e=0.00mJ n=401
+TX seq=441 arm=1 e=-0.01mJ n=401
+TX seq=442 arm=1 e=-0.00mJ n=401
+TX seq=443 arm=1 e=-0.01mJ n=401
+TX seq=444 arm=1 e=-0.00mJ n=401
+TX seq=445 arm=1 e=-0.01mJ n=401
+TX seq=446 arm=1 e=-0.01mJ n=401
+TX seq=447 arm=1 e=-0.00mJ n=402
+TX seq=448 arm=1 e=-0.02mJ n=401
+TX seq=449 arm=1 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-71
+UPD,t=45,arm=1,r=1.000000
+IDX,t=46,I=1.356215;1.368717;0.975492;1.368398,N=15;14;2;14,pilih=2
+TX seq=450 arm=2 e=0.00mJ n=401
+TX seq=451 arm=2 e=-0.00mJ n=401
+TX seq=452 arm=2 e=0.00mJ n=401
+TX seq=453 arm=2 e=-0.00mJ n=401
+TX seq=454 arm=2 e=-0.00mJ n=401
+TX seq=455 arm=2 e=-0.00mJ n=401
+TX seq=456 arm=2 e=-0.00mJ n=401
+TX seq=457 arm=2 e=-0.01mJ n=401
+TX seq=458 arm=2 e=-0.00mJ n=401
+TX seq=459 arm=2 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-70
+UPD,t=46,arm=2,r=1.000000
+IDX,t=47,I=1.357241;1.357241;0.978304;1.369461,N=15;15;2;14,pilih=4
+TX seq=460 arm=4 e=0.02mJ n=520
+TX seq=461 arm=4 e=0.02mJ n=520
+TX seq=462 arm=4 e=0.02mJ n=520
+TX seq=463 arm=4 e=0.03mJ n=520
+TX seq=464 arm=4 e=0.04mJ n=520
+TX seq=465 arm=4 e=0.03mJ n=520
+TX seq=466 arm=4 e=0.02mJ n=521
+TX seq=467 arm=4 e=0.01mJ n=521
+TX seq=468 arm=4 e=0.02mJ n=521
+TX seq=469 arm=4 e=0.04mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-69
+UPD,t=47,arm=4,r=0.999727
+IDX,t=48,I=1.358243;1.358243;0.981048;1.357928,N=15;15;2;15,pilih=1
+TX seq=470 arm=1 e=-0.01mJ n=401
+TX seq=471 arm=1 e=-0.01mJ n=401
+TX seq=472 arm=1 e=-0.01mJ n=401
+TX seq=473 arm=1 e=-0.03mJ n=401
+TX seq=474 arm=1 e=0.01mJ n=401
+TX seq=475 arm=1 e=0.00mJ n=401
+TX seq=476 arm=1 e=-0.01mJ n=401
+TX seq=477 arm=1 e=-0.01mJ n=401
+TX seq=478 arm=1 e=-0.01mJ n=401
+TX seq=479 arm=1 e=-0.01mJ n=401
+REWARD pdr=1.00 e_rata=-0.01mJ e_norm=0.000 r=1.000 rssi=-77
+UPD,t=48,arm=1,r=1.000000
+IDX,t=49,I=1.347815;1.359221;0.983727;1.358906,N=16;15;2;15,pilih=2
+TX seq=480 arm=2 e=0.00mJ n=401
+TX seq=481 arm=2 e=0.00mJ n=402
+TX seq=482 arm=2 e=-0.00mJ n=401
+TX seq=483 arm=2 e=0.01mJ n=402
+TX seq=484 arm=2 e=0.00mJ n=401
+TX seq=485 arm=2 e=-0.00mJ n=401
+TX seq=486 arm=2 e=-0.00mJ n=401
+TX seq=487 arm=2 e=-0.01mJ n=401
+TX seq=488 arm=2 e=0.00mJ n=402
+TX seq=489 arm=2 e=-0.00mJ n=401
+REWARD pdr=1.00 e_rata=-0.00mJ e_norm=0.000 r=1.000 rssi=-83
+UPD,t=49,arm=2,r=1.000000
+IDX,t=50,I=1.348740;1.348740;0.986344;1.359861,N=16;16;2;15,pilih=4
+TX seq=490 arm=4 e=0.04mJ n=520
+TX seq=491 arm=4 e=0.03mJ n=520
+TX seq=492 arm=4 e=0.02mJ n=520
+TX seq=493 arm=4 e=0.03mJ n=521
+TX seq=494 arm=4 e=0.03mJ n=521
+TX seq=495 arm=4 e=0.04mJ n=520
+TX seq=496 arm=4 e=0.04mJ n=520
+TX seq=497 arm=4 e=0.02mJ n=520
+TX seq=498 arm=4 e=0.03mJ n=520
+TX seq=499 arm=4 e=0.05mJ n=520
+REWARD pdr=1.00 e_rata=0.03mJ e_norm=0.000 r=1.000 rssi=-83
+UPD,t=50,arm=4,r=0.999656
+IDX,t=51,I=1.349644;1.349644;0.988900;1.349326,N=16;16;2;16,pilih=1
+TX seq=500 arm=1 e=-0.01mJ n=402
+TX seq=501 arm=1 e=-0.02mJ n=401
+CONTACT_WINDOW keluar: timeout_window
+COOLDOWN sisa 60s
+# rekam selesai 2026-11-01 22:53:40 baris=661

@@ -1,0 +1,25 @@
+Riwayat nilai shunt firmware dan perbandingan energi per transmisi (16 Nov 2026, analisis meja).
+
+Nilai INA219_SHUNT_OHM di node/src/config/pin_map.h (git):
+- sebelum 98184da (25 Okt 2026 17:23): nilai bawaan program (tidak ditetapkan di pin_map.h)
+- 98184da 25 Okt 17:23 "Perbaiki pengukuran energi node dan kalibrasi INA219 (Tahap 4.1)": 0,1104 ohm
+- 55af648 1 Nov 22:04 "... shunt INA219 cadangan": 0,1021 ohm (modul cadangan dipasang)
+
+Kalibrasi modul:
+- modul lama: 0,1104 (koreksi 23 Okt); 1 Nov gain 1,085 terhadap 0,1104 (uji resistor);
+  15 Nov 0,1185 (123-203 mA, Fluke seri). Kelebihan baca terhadap 0,1104: sekitar 7 %.
+- modul cadangan: 0,1009 (14 Nov) terhadap 0,1021 di firmware: kurang baca sekitar 1,2 %.
+
+Energi per transmisi (mJ), Arm 1 / 2 / 3 / 4:
+- Tahap 4.1 (23-25 Okt, modul lama):            46,7 / 52,8 / 67,8 / 93,1-93,7
+- 1 Nov, dikoreksi gain 1,085 (modul lama):      59,0 / 66,9 / 92,8 / 112,3
+- 16 Nov sapuan_arm_02 (modul cadangan, +1,2 %): 60,1 / 68,8 / 95,9 / 113,7
+  (dihitung dari arus rata-rata sisi sel x vbus terendah x lama transmisi per paket pada program
+   uji_sapuan_arm; BUKAN cara hitung firmware, jadi hanya petunjuk)
+
+Pengamatan: dua modul berbeda pada dua tanggal (1 Nov dan 16 Nov) memberi energi yang hampir sama;
+Tahap 4.1 lebih rendah 22-41 %. Penyimpangan modul lama (~7 %) tidak cukup menjelaskan selisih itu.
+Penyebab Tahap 4.1 lebih rendah BELUM diketahui. Kandidat yang belum diperiksa: rakitan sebelum
+pindah enclosure 1 Nov (antena, kabel, posisi), dan cara ukur energi firmware pada rekaman Tahap 4.1
+(perlu dicocokkan dengan commit firmware yang dipakai tiap rekaman 23-25 Okt).
+Angka resmi tetap dari sweep dingin pada rakitan akhir (butir 5 arahan 15 Nov).

@@ -1,0 +1,14 @@
+Sweep dingin pertama (butir 5), 20 Nov 2026 06:57:52-07:13:52. TIDAK DIPAKAI untuk E maksimum.
+Program node sweep_1234 (mode sweep, sha256 71999826..., verify_flash OK 06:3x; MAC node ac:67:b2:3c:84:24),
+gateway-1.4, node 30 cm, node mati sejak 19 Nov 00:45 kecuali sekitar 1 menit saat diprogram.
+Percobaan sebelumnya 06:47 batal: proteksi DW01 TP4056 aktif (keluaran mati) sesudah pengeleman; diaktifkan
+ulang dengan USB TP4056 (batal_proteksi_*).
+Hasil: 1375 DATA, 139 ACK, TOLAK 0, REINIT 0, GATEWAY_BOOT 0, 15,9 menit.
+Energi per TX (firmware, median, mJ): arm1 42,58 / arm2 46,31 / arm3 59,46 / arm4 80,45 (p10-p90 arm4 80,24-80,59).
+Alasan tidak dipakai: antena asli node dalam posisi DATAR (operator), sedangkan rakitan dibekukan dengan antena
+TEGAK. Dengan antena tegak (19 Nov malam, pigtail baru): arm4 86,0-86,9 mJ; dengan antena cadangan: 80,0 mJ.
+KOREKSI 21 Nov: dugaan bahwa posisi antena (datar/tegak) mengubah energi KELIRU. Sweep dingin 21 Nov dengan
+antena tegak juga memberi arm4 sekitar 80 mJ, dan uji nomor 4 (antena diputar 90 derajat) tidak mengubah arus.
+Perubahan sekitar 86 -> 80 mJ terjadi antara 20 Nov 00:44 (terakhir sekitar 86 mJ) dan 06:58; yang dikerjakan
+di antaranya: pengeleman u.FL node dan gateway 05:45 (operator). Kaitannya belum terbukti. Antena cadangan
+19 Nov juga memberi sekitar 80 mJ. Data sweep ini sah untuk rakitan beku kecuali posisi antena.

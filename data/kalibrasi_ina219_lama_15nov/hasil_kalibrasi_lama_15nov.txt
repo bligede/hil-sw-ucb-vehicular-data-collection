@@ -1,0 +1,36 @@
+Kalibrasi modul INA219 LAMA (dipakai sampai 1 Nov 2026), 15 Nov 2026 23:33-23:41.
+Arahan Pembimbing I 15 Nov 2026 butir 2 (rentang 130-220 mA).
+
+Cara: sama dengan kalibrasi modul cadangan 14 Nov (data/kalibrasi_ina219_14nov), putaran 1 saja.
+- Modul lama dipasang sementara di header INA219 node menggantikan modul cadangan.
+- Program node/uji/kalibrasi_ina219.cpp (env kalibrasi_ina219, shunt firmware 0,1021 ohm,
+  gain 320 mV, bus 16 V, 12 bit, rata-rata 200 cuplikan per baris).
+- Saklar node OFF, ESP32 dicatu USB. Sumber arus: SEL-B1 lewat TP4056 OUT+.
+- Jalur: TP4056 OUT+ -> Fluke 15B+ (rentang A, resolusi 1 mA) -> INA219 Vin+ -> shunt -> Vin- ->
+  bank resistor karbon 100 ohm (R1-R5 yang sama dengan 14 Nov, ditambah paralel satu per satu) -> GND.
+- Koreksi nol dihitung dari titik 0 (tanpa beban) di data, bukan dengan perintah Z.
+- Data mentah: ina219_lama_15nov.txt (bagian sesudah "# port COM11 terbuka 2026-11-15T23:33:37");
+  angka Fluke: titik_fluke.csv. Tiap titik = rata-rata 15 s terakhir sebelum angka Fluke dilaporkan.
+
+Kejadian sebelum data sah (tidak dipakai):
+- 22:25-22:41 vbus 0,384 V: ada kesalahan solder pada sambungan modul lama (diperbaiki operator).
+- 22:53-23:13 vshunt ~0 walau Fluke 40 mA: ujung atas bank tersambung ke Vin+, bukan Vin-, sehingga
+  arus tidak melewati shunt (diukur: Vin+ = Vin- = 4,068 V). Bank dipindah ke Vin-.
+- USB node dicabut operator setiap kali rangkaian diubah; perekam tersambung ulang otomatis.
+
+Hasil (I_ina sudah dikurangi nol -0,12 mA):
+ titik  vbus_V  vshunt_mV  I_ina_mA  I_fluke_mA  I_fluke/I_ina  shunt_efektif_ohm
+ 1R     4.075    4.906      48.12       41        0.8521         0.1198
+ 2R     4.050    9.754      95.64       82        0.8574         0.1191
+ 3R     4.025   14.528     142.37      123        0.8639         0.1182
+ 4R     4.000   19.278     188.82      162        0.8580         0.1190
+ 5R     3.976   23.973     234.97      203        0.8639         0.1182
+ regresi 5 titik: I_fluke = 0,8653 * I_ina - 0,66 mA -> shunt efektif 0,1180 ohm
+ rasio titik 3R-5R (123-203 mA): 0,8619 -> shunt efektif 0,1185 ohm
+
+Kesimpulan: shunt efektif modul lama 0,118-0,119 ohm. Dengan nilai firmware 0,1021 ohm, modul lama
+membaca arus sekitar 16 % terlalu tinggi. Sama dengan nilai 0,1198 ohm yang tercatat sebelumnya untuk
+modul ini. Modul cadangan (terpasang): 0,1009 ohm (14 Nov).
+Kaitannya dengan selisih energi Tahap 4.1 BELUM diperiksa: perlu dicocokkan dengan nilai shunt yang
+aktif di firmware pada tiap rekaman.
+Ketelitian Fluke 15B+ rentang A harus dikutip dari manual sebelum masuk laporan.

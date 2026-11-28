@@ -1,0 +1,2 @@
+# rekam mulai 2026-11-19 21:53:24 port=COM11
+# rekam selesai 2026-11-19 21:56:24 baris=0

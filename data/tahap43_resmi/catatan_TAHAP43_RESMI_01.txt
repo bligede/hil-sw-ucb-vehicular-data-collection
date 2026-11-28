@@ -1,0 +1,33 @@
+Rekaman resmi Tahap 4.3: TAHAP43_RESMI_01, 21 Nov 2026 18:14:21-18:29:52. STATUS: DITERIMA (semua kriteria lulus).
+
+Firmware (butir 10; log verify_flash di folder ini):
+- node: node-1.2-swucb, xi 0,05, E_MAKS_mJ 80,5 (commit 9a0b987), sha256 e775aedbdda262f3818fa83c3452eba3d2806ec2f062f1bdd8aa3062d41fc68e,
+  MAC ac:67:b2:3c:84:24, verify_flash OK 21 Nov (flash_verify_node12_emaks805_21nov.txt)
+- gateway: gateway-1.4, sha256 1c68c229b4bb6fa3..., MAC 28:05:a5:0f:f9:38, verify_flash OK 21 Nov (flash_verify_gateway14_21nov.txt)
+Rakitan: rakitan beku 20 Nov 2026 (data/butir4_pembekuan/rakitan_beku_20nov.txt), susunan meja seperti foto
+susunan-meja.jpeg; node dari baterai SEL-B1 (vbatt 3,73-3,74 V), kabel USB node tidak tersambung ke apa pun.
+Catu gateway: charger VCA7JACH BZ6 + kabel 1 m. Log (butir 9): CP2102 GATEWAY (COM25, USB-A) RXD-TX0 + GND;
+CP2102 NODE (COM11, USB-C) RXD-TX0 node + GND; tidak ada program lain yang membuka port gateway.
+Perekam: tools/rekam.py --gateway COM25 --node COM11 --detik 930; pemantau tools/pantau_macet.py: tidak ada macet.
+
+Sebelum rekaman (perintah_sebelum_rekam_01.txt): S dan W TAHAP43_RESMI_01 lewat CP2102 TXD-200 ohm-RX0 pukul
+18:12:29; ID berlaku. Lalu operator MEMATIKAN gateway dan modul CP2102 untuk melepas kabel TXD dengan aman, sehingga
+gateway menyala ulang sebelum rekaman dimulai (sekitar 18:14) dan ID window kembali BELUM-DISET. Tidak ada baris boot
+di dalam rekaman. Perbaikan prosedur: kabel TXD dicabut di sisi modul CP2102 tanpa mematikan gateway.
+
+Hasil terhadap kriteria (arahan 15 Nov butir 9-11 dan 19 Nov butir c):
+- GATEWAY_BOOT 0, rst 0, FATAL 0 (gateway); POWERON 1 (boot dingin node di awal), brownout 0 (node)
+- TOLAK 0, RADIO_REINIT 0
+- ACK dini: 0 (lampiran 2 Nov rekonstruksi.py: 129 benar, 3 timeout_window = batas contact window 240 s sesuai
+  rancangan, semua paket siklus itu diterima 7/7)
+- replay indeks (tools/replay_indeks.py): 132 dari 132 cocok, selisih indeks terbesar 8,11e-07, reset agen 1
+- ACK gateway 132 = keputusan node (IDX) 132
+- log utuh: kedua log 18:14:21-18:29:52; log node sejak POWERON_RESET dan RESET AGEN; ts_ms gateway tidak turun;
+  seq 0-1310, 0 paket hilang (1311 DATA); celah hanya 2 x 60 s (cooldown sesudah window 240 s)
+- RSSI dan SNR di awal (10 paket pertama): RSSI -66 sampai -69 dBm, SNR 9,5-12,0 dB; median seluruh rekaman
+  RSSI -65 dBm, SNR 11,5 dB
+Pilihan arm agen: arm 1 84, arm 2 36, arm 3 9, arm 4 3 keputusan. Durasi DATA 14,06 menit (node dinyalakan
+sekitar 40 s sesudah perekaman dimulai).
+
+Posisi (dilaporkan operator 25 Nov 2026, tidak dicatat saat rekaman): node 50 cm dari gateway, sejajar,
+tinggi antena sama, kedua antena tegak; susunan seperti foto butir4_pembekuan/susunan-meja.jpeg.

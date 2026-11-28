@@ -1,0 +1,2028 @@
+# rekam mulai 2026-11-21 20:41:39 port=COM11
+CK_TERIMA n=7 penanda=40
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=5,arm=1,r=0.700000
+IDX,t=6,I=1.05058TX seq=51 arm=2 e=-0.02mJ n=385 k=1
+ets Jun  8 2016 00:22:57
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+
+=====================================================
+  Node sensor  node-1.3-swucb
+=====================================================
+  mode=SW-UCB (Persamaan 2.5-2.6: window bersama W keputusan, xi di dalam akar)
+  W=50  xi=0.05  alpha=1.00  beta=1.00
+  E_maks=80.5 mJ  (terukur sweep dingin butir 5, 21 Nov 2026)
+  RSSI detect=-100 exit=-105  (DEFAULT - belum dikalibrasi)
+  scan=1200ms sleep=3s jeda_paket=500ms
+  timeout_window=240000ms cooldown=60000ms
+  ADXL345 offset OFS x=0 y=0 z=-114 (15,6 mg/LSB)
+  cuplik_saat_tx=1  ack_tiap=10 paket
+  Arm 1: TP=5 dBm CR=4/5
+  Arm 2: TP=10 dBm CR=4/5
+  Arm 3: TP=14 dBm CR=4/7
+  Arm 4: TP=20 dBm CR=4/8
+  PERINGATAN: threshold RSSI belum dikalibrasi (Tahap 4.5).
+  PERINGATAN: UJI_HILANG aktif. Node sengaja melewatkan paket per pola
+              {}, {5}, {4,5}, {8,9}, {7,8,9}, {0}. Bukan firmware penelitian.
+=====================================================
+RESET AGEN sebab="RTC RAM kosong atau rusak": t, N, isi window, seq, penghitung ACK = 0
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=0 vbatt=3.95V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=0 vbatt=3.95V
+CONTACT_WINDOW masuk rssi=-23 t=0
+IDX,t=1,I=inf;inf;inf;inf,N=0;0;0;0,pilih=1
+UJI_HILANG kasus=0 lewati={}
+TX seq=0 arm=1 e=-0.02mJ n=384 k=0
+TX seq=1 arm=1 e=-0.03mJ n=385 k=1
+TX seq=2 arm=1 e=-0.02mJ n=385 k=2
+TX seq=3 arm=1 e=-0.00mJ n=385 k=3
+TX seq=4 arm=1 e=-0.03mJ n=385 k=4
+TX seq=5 arm=1 e=-0.01mJ n=385 k=5
+TX seq=6 arm=1 e=-0.02mJ n=385 k=6
+TX seq=7 arm=1 e=-0.01mJ n=385 k=7
+TX seq=8 arm=1 e=-0.02mJ n=385 k=8
+TX seq=9 arm=1 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=0
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-35
+UPD,t=1,arm=1,r=0.900000
+IDX,t=2,I=0.900000;inf;inf;inf,N=1;0;0;0,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=10 arm=2 e=-0.04mJ n=385 k=0
+TX seq=11 arm=2 e=-0.03mJ n=385 k=1
+TX seq=12 arm=2 e=-0.03mJ n=385 k=2
+TX seq=13 arm=2 e=-0.03mJ n=385 k=3
+TX seq=14 arm=2 e=-0.02mJ n=385 k=4
+LEWATI seq=15 indeks=5
+TX seq=16 arm=2 e=-0.03mJ n=385 k=6
+TX seq=17 arm=2 e=-0.03mJ n=385 k=7
+TX seq=18 arm=2 e=-0.02mJ n=385 k=8
+TX seq=19 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=10
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=2,arm=2,r=0.900000
+IDX,t=3,I=1.086165;1.086165;inf;inf,N=1;1;0;0,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=20 arm=3 e=-0.04mJ n=461 k=0
+TX seq=21 arm=3 e=-0.03mJ n=461 k=1
+TX seq=22 arm=3 e=-0.03mJ n=461 k=2
+TX seq=23 arm=3 e=-0.03mJ n=461 k=3
+LEWATI seq=24 indeks=4
+LEWATI seq=25 indeks=5
+TX seq=26 arm=3 e=-0.04mJ n=461 k=6
+TX seq=27 arm=3 e=-0.04mJ n=461 k=7
+TX seq=28 arm=3 e=-0.04mJ n=461 k=8
+TX seq=29 arm=3 e=-0.02mJ n=461 k=9
+ACK_TERIMA n=8 penanda=20
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-54
+UPD,t=3,arm=3,r=0.800000
+IDX,t=4,I=1.134373;1.134373;1.034373;inf,N=1;1;1;0,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=30 arm=4 e=-0.05mJ n=499 k=0
+TX seq=31 arm=4 e=-0.06mJ n=499 k=1
+TX seq=32 arm=4 e=-0.05mJ n=499 k=2
+TX seq=33 arm=4 e=-0.05mJ n=499 k=3
+TX seq=34 arm=4 e=-0.05mJ n=499 k=4
+TX seq=35 arm=4 e=-0.06mJ n=499 k=5
+TX seq=36 arm=4 e=-0.05mJ n=499 k=6
+TX seq=37 arm=4 e=-0.05mJ n=499 k=7
+LEWATI seq=38 indeks=8
+LEWATI seq=39 indeks=9
+ACK_TERIMA n=8 penanda=30
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=4,arm=4,r=0.800000
+IDX,t=5,I=1.163277;1.163277;1.063277;1.063277,N=1;1;1;1,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=40 arm=1 e=-0.03mJ n=385 k=0
+TX seq=41 arm=1 e=-0.03mJ n=385 k=1
+TX seq=42 arm=1 e=-0.03mJ n=385 k=2
+TX seq=43 arm=1 e=-0.03mJ n=385 k=3
+TX seq=44 arm=1 e=-0.03mJ n=385 k=4
+TX seq=45 arm=1 e=-0.03mJ n=385 k=5
+TX seq=46 arm=1 e=-0.01mJ n=385 k=6
+LEWATI seq=47 indeks=7
+LEWATI seq=48 indeks=8
+LEWATI seq=49 indeks=9
+ACK_TERIMA n=7 penanda=40
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=5,arm=1,r=0.700000
+IDX,t=6,I=1.000589;1.183676;1.083676;1.083676,N=2;1;1;1,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=50 indeks=0
+TX seq=51 arm=2 e=-0.03mJ n=385 k=1
+TX seq=52 arm=2 e=-0.03mJ n=385 k=2
+TX seq=53 arm=2 e=-0.03mJ n=385 k=3
+TX seq=54 arm=2 e=-0.04mJ n=385 k=4
+TX seq=55 arm=2 e=-0.02mJ n=385 k=5
+TX seq=56 arm=2 e=-0.02mJ n=385 k=6
+TX seq=57 arm=2 e=-0.02mJ n=385 k=7
+TX seq=58 arm=2 e=-0.02mJ n=385 k=8
+TX seq=59 arm=2 e=-0.01mJ n=385 k=9
+ACK_TERIMA n=9 penanda=50
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=6,arm=2,r=0.900000
+IDX,t=7,I=1.011646;1.111646;1.099313;1.099313,N=2;2;1;1,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=60 arm=2 e=-0.03mJ n=385 k=0
+TX seq=61 arm=2 e=-0.03mJ n=385 k=1
+TX seq=62 arm=2 e=-0.02mJ n=385 k=2
+TX seq=63 arm=2 e=-0.04mJ n=385 k=3
+TX seq=64 arm=2 e=-0.03mJ n=385 k=4
+TX seq=65 arm=2 e=-0.01mJ n=385 k=5
+TX seq=66 arm=2 e=-0.03mJ n=385 k=6
+TX seq=67 arm=2 e=-0.02mJ n=385 k=7
+TX seq=68 arm=2 e=-0.03mJ n=385 k=8
+TX seq=69 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=10 penanda=60
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=7,arm=2,r=1.000000
+IDX,t=8,I=1.020562;1.113422;1.111922;1.111922,N=2;3;1;1,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=70 arm=2 e=-0.02mJ n=385 k=0
+TX seq=71 arm=2 e=-0.03mJ n=385 k=1
+TX seq=72 arm=2 e=-0.02mJ n=385 k=2
+TX seq=73 arm=2 e=-0.03mJ n=385 k=3
+TX seq=74 arm=2 e=-0.04mJ n=385 k=4
+LEWATI seq=75 indeks=5
+TX seq=76 arm=2 e=-0.03mJ n=385 k=6
+TX seq=77 arm=2 e=-0.03mJ n=385 k=7
+TX seq=78 arm=2 e=-0.01mJ n=385 k=8
+TX seq=79 arm=2 e=-0.01mJ n=385 k=9
+ACK_TERIMA n=9 penanda=70
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=8,arm=2,r=0.900000
+IDX,t=9,I=1.028004;1.086223;1.122447;1.122447,N=2;4;1;1,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=80 arm=3 e=-0.04mJ n=461 k=0
+TX seq=81 arm=3 e=-0.05mJ n=461 k=1
+TX seq=82 arm=3 e=-0.04mJ n=461 k=2
+TX seq=83 arm=3 e=-0.04mJ n=461 k=3
+LEWATI seq=84 indeks=4
+LEWATI seq=85 indeks=5
+TX seq=86 arm=3 e=-0.04mJ n=461 k=6
+TX seq=87 arm=3 e=-0.03mJ n=461 k=7
+TX seq=88 arm=3 e=-0.03mJ n=461 k=8
+TX seq=89 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=8 penanda=80
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-55
+UPD,t=9,arm=3,r=0.800000
+IDX,t=10,I=1.034373;1.090727;1.034373;1.131453,N=2;4;2;1,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=90 arm=4 e=-0.08mJ n=499 k=0
+TX seq=91 arm=4 e=-0.05mJ n=499 k=1
+TX seq=92 arm=4 e=-0.05mJ n=499 k=2
+TX seq=93 arm=4 e=-0.06mJ n=499 k=3
+TX seq=94 arm=4 e=-0.05mJ n=499 k=4
+TX seq=95 arm=4 e=-0.05mJ n=499 k=5
+TX seq=96 arm=4 e=-0.05mJ n=499 k=6
+TX seq=97 arm=4 e=-0.05mJ n=499 k=7
+LEWATI seq=98 indeks=8
+LEWATI seq=99 indeks=9
+ACK_TERIMA n=8 penanda=90
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=10,arm=4,r=0.800000
+IDX,t=11,I=1.039926;1.094653;1.039926;1.039926,N=2;4;2;2,pilih=2
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=100 arm=2 e=-0.03mJ n=385 k=0
+TX seq=101 arm=2 e=-0.02mJ n=385 k=1
+TX seq=102 arm=2 e=-0.02mJ n=385 k=2
+TX seq=103 arm=2 e=-0.01mJ n=385 k=3
+TX seq=104 arm=2 e=-0.02mJ n=385 k=4
+TX seq=105 arm=2 e=-0.03mJ n=385 k=5
+TX seq=106 arm=2 e=-0.03mJ n=385 k=6
+LEWATI seq=107 indeks=7
+LEWATI seq=108 indeks=8
+LEWATI seq=109 indeks=9
+ACK_TERIMA n=7 penanda=100
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=11,arm=2,r=0.700000
+IDX,t=12,I=1.044842;1.034851;1.044842;1.044842,N=2;5;2;2,pilih=1
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=110 indeks=0
+TX seq=111 arm=1 e=-0.03mJ n=385 k=1
+TX seq=112 arm=1 e=-0.03mJ n=385 k=2
+TX seq=113 arm=1 e=-0.03mJ n=385 k=3
+TX seq=114 arm=1 e=-0.02mJ n=385 k=4
+TX seq=115 arm=1 e=-0.01mJ n=385 k=5
+TX seq=116 arm=1 e=-0.03mJ n=385 k=6
+TX seq=117 arm=1 e=-0.02mJ n=385 k=7
+TX seq=118 arm=1 e=-0.03mJ n=385 k=8
+TX seq=119 arm=1 e=-0.01mJ n=384 k=9
+ACK_TERIMA n=9 penanda=110
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=12,arm=1,r=0.900000
+IDX,t=13,I=1.036840;1.037636;1.049244;1.049244,N=3;5;2;2,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=120 arm=3 e=-0.04mJ n=461 k=0
+TX seq=121 arm=3 e=-0.03mJ n=461 k=1
+TX seq=122 arm=3 e=-0.02mJ n=461 k=2
+TX seq=123 arm=3 e=-0.03mJ n=461 k=3
+TX seq=124 arm=3 e=-0.02mJ n=461 k=4
+TX seq=125 arm=3 e=-0.03mJ n=461 k=5
+TX seq=126 arm=3 e=-0.02mJ n=461 k=6
+TX seq=127 arm=3 e=-0.03mJ n=461 k=7
+TX seq=128 arm=3 e=-0.04mJ n=461 k=8
+TX seq=129 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=10 penanda=120
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=13,arm=3,r=1.000000
+IDX,t=14,I=1.040092;1.040155;1.073425;1.053227,N=3;5;3;2,pilih=3
+UJI_HILANG kasus=1 lewati={5}
+TX seq=130 arm=3 e=-0.03mJ n=461 k=0
+TX seq=131 arm=3 e=-0.02mJ n=461 k=1
+TX seq=132 arm=3 e=-0.03mJ n=461 k=2
+TX seq=133 arm=3 e=-0.03mJ n=461 k=3
+TX seq=134 arm=3 e=-0.04mJ n=461 k=4
+LEWATI seq=135 indeks=5
+TX seq=136 arm=3 e=-0.03mJ n=461 k=6
+TX seq=137 arm=3 e=-0.03mJ n=461 k=7
+TX seq=138 arm=3 e=-0.02mJ n=461 k=8
+TX seq=139 arm=3 e=-0.02mJ n=461 k=9
+ACK_TERIMA n=9 penanda=130
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=14,arm=3,r=0.900000
+IDX,t=15,I=1.043058;1.042452;1.056627;1.056859,N=3;5;4;2,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=140 arm=4 e=-0.06mJ n=499 k=0
+TX seq=141 arm=4 e=-0.05mJ n=499 k=1
+TX seq=142 arm=4 e=-0.06mJ n=499 k=2
+TX seq=143 arm=4 e=-0.04mJ n=499 k=3
+LEWATI seq=144 indeks=4
+LEWATI seq=145 indeks=5
+TX seq=146 arm=4 e=-0.05mJ n=499 k=6
+TX seq=147 arm=4 e=-0.05mJ n=499 k=7
+TX seq=148 arm=4 e=-0.05mJ n=499 k=8
+TX seq=149 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=8 penanda=140
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=15,arm=4,r=0.800000
+IDX,t=16,I=1.045781;1.044562;1.058985;1.012448,N=3;5;4;3,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=150 arm=3 e=-0.02mJ n=461 k=0
+TX seq=151 arm=3 e=-0.04mJ n=461 k=1
+TX seq=152 arm=3 e=-0.03mJ n=461 k=2
+TX seq=153 arm=3 e=-0.04mJ n=461 k=3
+TX seq=154 arm=3 e=-0.04mJ n=461 k=4
+TX seq=155 arm=3 e=-0.03mJ n=461 k=5
+TX seq=156 arm=3 e=-0.02mJ n=461 k=6
+TX seq=157 arm=3 e=-0.03mJ n=461 k=7
+LEWATI seq=158 indeks=8
+LEWATI seq=159 indeks=9
+ACK_TERIMA n=8 penanda=150
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=16,arm=3,r=0.800000
+IDX,t=17,I=1.048298;1.046511;1.026511;1.014965,N=3;5;5;3,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=160 arm=1 e=-0.03mJ n=385 k=0
+TX seq=161 arm=1 e=-0.03mJ n=385 k=1
+TX seq=162 arm=1 e=-0.03mJ n=385 k=2
+TX seq=163 arm=1 e=-0.01mJ n=385 k=3
+TX seq=164 arm=1 e=-0.02mJ n=385 k=4
+TX seq=165 arm=1 e=-0.03mJ n=385 k=5
+TX seq=166 arm=1 e=-0.01mJ n=385 k=6
+LEWATI seq=167 indeks=7
+LEWATI seq=168 indeks=8
+LEWATI seq=169 indeks=9
+ACK_TERIMA n=7 penanda=160
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-55
+UPD,t=17,arm=1,r=0.700000
+IDX,t=18,I=0.988189;1.048321;1.028322;1.017302,N=4;5;5;3,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=170 indeks=0
+TX seq=171 arm=2 e=-0.03mJ n=385 k=1
+TX seq=172 arm=2 e=-0.02mJ n=385 k=2
+TX seq=173 arm=2 e=-0.02mJ n=385 k=3
+TX seq=174 arm=2 e=-0.01mJ n=385 k=4
+TX seq=175 arm=2 e=-0.02mJ n=385 k=5
+TX seq=176 arm=2 e=-0.02mJ n=385 k=6
+TX seq=177 arm=2 e=-0.02mJ n=385 k=7
+TX seq=178 arm=2 e=-0.04mJ n=385 k=8
+TX seq=179 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=170
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=18,arm=2,r=0.900000
+IDX,t=19,I=0.990078;1.038531;1.030011;1.019483,N=4;6;5;3,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=180 arm=2 e=-0.02mJ n=385 k=0
+TX seq=181 arm=2 e=-0.01mJ n=385 k=1
+TX seq=182 arm=2 e=-0.03mJ n=385 k=2
+TX seq=183 arm=2 e=-0.01mJ n=385 k=3
+TX seq=184 arm=2 e=-0.02mJ n=385 k=4
+TX seq=185 arm=2 e=-0.03mJ n=385 k=5
+TX seq=186 arm=2 e=-0.03mJ n=385 k=6
+TX seq=187 arm=2 e=-0.02mJ n=385 k=7
+TX seq=188 arm=2 e=-0.01mJ n=385 k=8
+TX seq=189 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=10 penanda=180
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=19,arm=2,r=1.000000
+IDX,t=20,I=0.991848;1.045023;1.031594;1.021526,N=4;7;5;3,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=190 arm=2 e=-0.02mJ n=385 k=0
+TX seq=191 arm=2 e=-0.02mJ n=385 k=1
+TX seq=192 arm=2 e=-0.02mJ n=385 k=2
+TX seq=193 arm=2 e=-0.02mJ n=385 k=3
+TX seq=194 arm=2 e=-0.03mJ n=384 k=4
+LEWATI seq=195 indeks=5
+TX seq=196 arm=2 e=-0.02mJ n=385 k=6
+TX seq=197 arm=2 e=-0.02mJ n=385 k=7
+TX seq=198 arm=2 e=-0.03mJ n=385 k=8
+TX seq=199 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=190
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=20,arm=2,r=0.900000
+IDX,t=21,I=0.993511;1.036833;1.033082;1.023448,N=4;8;5;3,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=200 arm=2 e=-0.02mJ n=385 k=0
+TX seq=201 arm=2 e=-0.03mJ n=385 k=1
+TX seq=202 arm=2 e=-0.02mJ n=385 k=2
+TX seq=203 arm=2 e=-0.02mJ n=385 k=3
+LEWATI seq=204 indeks=4
+LEWATI seq=205 indeks=5
+TX seq=206 arm=2 e=-0.01mJ n=385 k=6
+TX seq=207 arm=2 e=-0.02mJ n=385 k=7
+TX seq=208 arm=2 e=-0.01mJ n=385 k=8
+TX seq=209 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=200
+REWARD pdr=0.80 e_rata=-0.01mJ e_norm=0.000 r=0.800 rssi=-56
+UPD,t=21,arm=2,r=0.800000
+IDX,t=22,I=0.995081;1.018943;1.034486;1.025260,N=4;9;5;3,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=210 arm=3 e=-0.03mJ n=461 k=0
+TX seq=211 arm=3 e=-0.04mJ n=461 k=1
+TX seq=212 arm=3 e=-0.02mJ n=461 k=2
+TX seq=213 arm=3 e=-0.04mJ n=461 k=3
+TX seq=214 arm=3 e=-0.04mJ n=461 k=4
+TX seq=215 arm=3 e=-0.04mJ n=461 k=5
+TX seq=216 arm=3 e=-0.04mJ n=461 k=6
+TX seq=217 arm=3 e=-0.02mJ n=461 k=7
+LEWATI seq=218 indeks=8
+LEWATI seq=219 indeks=9
+ACK_TERIMA n=8 penanda=210
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=22,arm=3,r=0.800000
+IDX,t=23,I=0.996566;1.019933;1.010495;1.026974,N=4;9;6;3,pilih=4
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=220 arm=4 e=-0.05mJ n=499 k=0
+TX seq=221 arm=4 e=-0.06mJ n=499 k=1
+TX seq=222 arm=4 e=-0.05mJ n=499 k=2
+TX seq=223 arm=4 e=-0.06mJ n=499 k=3
+TX seq=224 arm=4 e=-0.05mJ n=499 k=4
+TX seq=225 arm=4 e=-0.05mJ n=499 k=5
+TX seq=226 arm=4 e=-0.05mJ n=499 k=6
+LEWATI seq=227 indeks=7
+LEWATI seq=228 indeks=8
+LEWATI seq=229 indeks=9
+ACK_TERIMA n=7 penanda=220
+REWARD pdr=0.70 e_rata=-0.04mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=23,arm=4,r=0.700000
+IDX,t=24,I=0.997974;1.020872;1.011645;0.972974,N=4;9;6;4,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=230 indeks=0
+TX seq=231 arm=2 e=-0.02mJ n=385 k=1
+TX seq=232 arm=2 e=-0.03mJ n=385 k=2
+TX seq=233 arm=2 e=-0.03mJ n=385 k=3
+TX seq=234 arm=2 e=-0.04mJ n=385 k=4
+TX seq=235 arm=2 e=-0.02mJ n=385 k=5
+TX seq=236 arm=2 e=-0.01mJ n=385 k=6
+TX seq=237 arm=2 e=-0.02mJ n=385 k=7
+TX seq=238 arm=2 e=-0.02mJ n=385 k=8
+TX seq=239 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=230
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=24,arm=2,r=0.900000
+IDX,t=25,I=0.999313;1.016057;1.012738;0.974313,N=4;10;6;4,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=240 arm=2 e=-0.02mJ n=385 k=0
+TX seq=241 arm=2 e=-0.02mJ n=385 k=1
+TX seq=242 arm=2 e=-0.02mJ n=385 k=2
+TX seq=243 arm=2 e=-0.03mJ n=385 k=3
+TX seq=244 arm=2 e=-0.03mJ n=385 k=4
+TX seq=245 arm=2 e=-0.03mJ n=385 k=5
+TX seq=246 arm=2 e=-0.02mJ n=385 k=6
+TX seq=247 arm=2 e=-0.02mJ n=385 k=7
+TX seq=248 arm=2 e=-0.02mJ n=385 k=8
+TX seq=249 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=10 penanda=240
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=25,arm=2,r=1.000000
+IDX,t=26,I=1.000589;1.020960;1.013780;0.975589,N=4;11;6;4,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=250 arm=2 e=-0.03mJ n=385 k=0
+TX seq=251 arm=2 e=-0.02mJ n=385 k=1
+TX seq=252 arm=2 e=-0.02mJ n=385 k=2
+TX seq=253 arm=2 e=-0.02mJ n=385 k=3
+TX seq=254 arm=2 e=-0.02mJ n=385 k=4
+LEWATI seq=255 indeks=5
+TX seq=256 arm=2 e=-0.03mJ n=385 k=6
+TX seq=257 arm=2 e=-0.02mJ n=385 k=7
+TX seq=258 arm=2 e=-0.03mJ n=385 k=8
+TX seq=259 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=250
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=26,arm=2,r=0.900000
+IDX,t=27,I=1.001807;1.016513;1.014775;0.976807,N=4;12;6;4,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=260 arm=2 e=-0.03mJ n=385 k=0
+TX seq=261 arm=2 e=-0.03mJ n=385 k=1
+TX seq=262 arm=2 e=-0.03mJ n=385 k=2
+TX seq=263 arm=2 e=-0.02mJ n=385 k=3
+LEWATI seq=264 indeks=4
+LEWATI seq=265 indeks=5
+TX seq=266 arm=2 e=-0.03mJ n=385 k=6
+TX seq=267 arm=2 e=-0.02mJ n=385 k=7
+TX seq=268 arm=2 e=-0.03mJ n=385 k=8
+TX seq=269 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=8 penanda=260
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=27,arm=2,r=0.800000
+IDX,t=28,I=1.002973;1.004897;1.015727;0.977973,N=4;13;6;4,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=270 arm=3 e=-0.03mJ n=461 k=0
+TX seq=271 arm=3 e=-0.03mJ n=461 k=1
+TX seq=272 arm=3 e=-0.05mJ n=461 k=2
+TX seq=273 arm=3 e=-0.04mJ n=461 k=3
+TX seq=274 arm=3 e=-0.02mJ n=461 k=4
+TX seq=275 arm=3 e=-0.03mJ n=461 k=5
+TX seq=276 arm=3 e=-0.05mJ n=461 k=6
+TX seq=277 arm=3 e=-0.03mJ n=461 k=7
+LEWATI seq=278 indeks=8
+LEWATI seq=279 indeks=9
+ACK_TERIMA n=8 penanda=270
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=28,arm=3,r=0.800000
+IDX,t=29,I=1.004090;1.005516;0.997134;0.979090,N=4;13;7;4,pilih=2
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=280 arm=2 e=-0.03mJ n=385 k=0
+TX seq=281 arm=2 e=-0.02mJ n=385 k=1
+TX seq=282 arm=2 e=-0.02mJ n=385 k=2
+TX seq=283 arm=2 e=-0.02mJ n=385 k=3
+TX seq=284 arm=2 e=-0.02mJ n=385 k=4
+TX seq=285 arm=2 e=-0.01mJ n=385 k=5
+TX seq=286 arm=2 e=-0.01mJ n=385 k=6
+LEWATI seq=287 indeks=7
+LEWATI seq=288 indeks=8
+LEWATI seq=289 indeks=9
+ACK_TERIMA n=7 penanda=280
+REWARD pdr=0.70 e_rata=-0.01mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=29,arm=2,r=0.700000
+IDX,t=30,I=1.005161;0.988235;0.997945;0.980161,N=4;14;7;4,pilih=1
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=290 indeks=0
+TX seq=291 arm=1 e=-0.03mJ n=385 k=1
+TX seq=292 arm=1 e=-0.03mJ n=385 k=2
+TX seq=293 arm=1 e=-0.02mJ n=385 k=3
+TX seq=294 arm=1 e=-0.02mJ n=385 k=4
+TX seq=295 arm=1 e=-0.03mJ n=385 k=5
+TX seq=296 arm=1 e=-0.02mJ n=385 k=6
+TX seq=297 arm=1 e=-0.03mJ n=385 k=7
+TX seq=298 arm=1 e=-0.01mJ n=385 k=8
+TX seq=299 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=290
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=30,arm=1,r=0.900000
+IDX,t=31,I=1.004423;0.988785;0.998723;0.981192,N=5;14;7;4,pilih=1
+UJI_HILANG kasus=0 lewati={}
+TX seq=300 arm=1 e=-0.01mJ n=385 k=0
+TX seq=301 arm=1 e=-0.02mJ n=385 k=1
+TX seq=302 arm=1 e=-0.01mJ n=385 k=2
+TX seq=303 arm=1 e=-0.02mJ n=385 k=3
+TX seq=304 arm=1 e=-0.02mJ n=385 k=4
+TX seq=305 arm=1 e=-0.02mJ n=385 k=5
+TX seq=306 arm=1 e=-0.01mJ n=385 k=6
+TX seq=307 arm=1 e=-0.02mJ n=385 k=7
+TX seq=308 arm=1 e=-0.01mJ n=385 k=8
+TX seq=309 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=10 penanda=300
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=31,arm=1,r=1.000000
+IDX,t=32,I=1.019164;0.989315;0.999473;0.982183,N=6;14;7;4,pilih=1
+UJI_HILANG kasus=1 lewati={5}
+TX seq=310 arm=1 e=-0.04mJ n=385 k=0
+TX seq=311 arm=1 e=-0.02mJ n=385 k=1
+TX seq=312 arm=1 e=-0.02mJ n=385 k=2
+TX seq=313 arm=1 e=-0.03mJ n=385 k=3
+TX seq=314 arm=1 e=-0.03mJ n=385 k=4
+LEWATI seq=315 indeks=5
+TX seq=316 arm=1 e=-0.03mJ n=385 k=6
+TX seq=317 arm=1 e=-0.02mJ n=385 k=7
+TX seq=318 arm=1 e=-0.03mJ n=385 k=8
+TX seq=319 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=310
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=32,arm=1,r=0.900000
+IDX,t=33,I=1.014481;0.989826;1.000195;0.983139,N=7;14;7;4,pilih=1
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=320 arm=1 e=-0.02mJ n=385 k=0
+TX seq=321 arm=1 e=-0.01mJ n=385 k=1
+TX seq=322 arm=1 e=-0.02mJ n=385 k=2
+TX seq=323 arm=1 e=-0.02mJ n=385 k=3
+LEWATI seq=324 indeks=4
+LEWATI seq=325 indeks=5
+TX seq=326 arm=1 e=-0.02mJ n=385 k=6
+TX seq=327 arm=1 e=-0.03mJ n=385 k=7
+TX seq=328 arm=1 e=-0.03mJ n=385 k=8
+TX seq=329 arm=1 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=8 penanda=320
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=33,arm=1,r=0.800000
+IDX,t=34,I=0.997828;0.990319;1.000892;0.984061,N=8;14;7;4,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=330 arm=3 e=-0.03mJ n=461 k=0
+TX seq=331 arm=3 e=-0.03mJ n=461 k=1
+TX seq=332 arm=3 e=-0.03mJ n=461 k=2
+TX seq=333 arm=3 e=-0.04mJ n=461 k=3
+TX seq=334 arm=3 e=-0.03mJ n=461 k=4
+TX seq=335 arm=3 e=-0.05mJ n=461 k=5
+TX seq=336 arm=3 e=-0.05mJ n=461 k=6
+TX seq=337 arm=3 e=-0.03mJ n=461 k=7
+LEWATI seq=338 indeks=8
+LEWATI seq=339 indeks=9
+ACK_TERIMA n=8 penanda=330
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=34,arm=3,r=0.800000
+IDX,t=35,I=0.998458;0.990795;0.985958;0.984951,N=8;14;8;4,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=340 arm=1 e=-0.03mJ n=385 k=0
+TX seq=341 arm=1 e=-0.03mJ n=385 k=1
+TX seq=342 arm=1 e=-0.03mJ n=385 k=2
+TX seq=343 arm=1 e=-0.03mJ n=385 k=3
+TX seq=344 arm=1 e=-0.02mJ n=385 k=4
+TX seq=345 arm=1 e=-0.02mJ n=385 k=5
+TX seq=346 arm=1 e=-0.02mJ n=385 k=6
+LEWATI seq=347 indeks=7
+LEWATI seq=348 indeks=8
+LEWATI seq=349 indeks=9
+ACK_TERIMA n=7 penanda=340
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=35,arm=1,r=0.700000
+IDX,t=36,I=0.973875;0.991255;0.986567;0.985812,N=9;14;8;4,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=350 indeks=0
+TX seq=351 arm=2 e=-0.02mJ n=385 k=1
+TX seq=352 arm=2 e=-0.03mJ n=385 k=2
+TX seq=353 arm=2 e=-0.03mJ n=385 k=3
+TX seq=354 arm=2 e=-0.03mJ n=385 k=4
+TX seq=355 arm=2 e=-0.04mJ n=385 k=5
+TX seq=356 arm=2 e=-0.02mJ n=385 k=6
+TX seq=357 arm=2 e=-0.01mJ n=385 k=7
+TX seq=358 arm=2 e=-0.03mJ n=385 k=8
+TX seq=359 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=350
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=36,arm=2,r=0.900000
+IDX,t=37,I=0.974431;0.989293;0.987156;0.986646,N=9;15;8;4,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=360 arm=2 e=-0.03mJ n=385 k=0
+TX seq=361 arm=2 e=-0.02mJ n=385 k=1
+TX seq=362 arm=2 e=-0.02mJ n=385 k=2
+TX seq=363 arm=2 e=-0.04mJ n=385 k=3
+TX seq=364 arm=2 e=-0.03mJ n=385 k=4
+TX seq=365 arm=2 e=-0.04mJ n=385 k=5
+TX seq=366 arm=2 e=-0.02mJ n=385 k=6
+TX seq=367 arm=2 e=-0.03mJ n=385 k=7
+TX seq=368 arm=2 e=-0.02mJ n=385 k=8
+TX seq=369 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=10 penanda=360
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=37,arm=2,r=1.000000
+IDX,t=38,I=0.974969;0.993727;0.987727;0.987454,N=9;16;8;4,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=370 arm=2 e=-0.02mJ n=385 k=0
+TX seq=371 arm=2 e=-0.02mJ n=385 k=1
+TX seq=372 arm=2 e=-0.03mJ n=385 k=2
+TX seq=373 arm=2 e=-0.02mJ n=385 k=3
+TX seq=374 arm=2 e=-0.03mJ n=385 k=4
+LEWATI seq=375 indeks=5
+TX seq=376 arm=2 e=-0.03mJ n=385 k=6
+TX seq=377 arm=2 e=-0.03mJ n=385 k=7
+TX seq=378 arm=2 e=-0.02mJ n=385 k=8
+TX seq=379 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=370
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=38,arm=2,r=0.900000
+IDX,t=39,I=0.975491;0.991670;0.988281;0.988237,N=9;17;8;4,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=380 arm=2 e=-0.03mJ n=385 k=0
+TX seq=381 arm=2 e=-0.03mJ n=385 k=1
+TX seq=382 arm=2 e=-0.04mJ n=385 k=2
+TX seq=383 arm=2 e=-0.04mJ n=385 k=3
+LEWATI seq=384 indeks=4
+LEWATI seq=385 indeks=5
+TX seq=386 arm=2 e=-0.02mJ n=385 k=6
+TX seq=387 arm=2 e=-0.03mJ n=385 k=7
+TX seq=388 arm=2 e=-0.02mJ n=385 k=8
+TX seq=389 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=8 penanda=380
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=39,arm=2,r=0.800000
+IDX,t=40,I=0.975998;0.984212;0.988819;0.988997,N=9;18;8;4,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=390 arm=4 e=-0.07mJ n=499 k=0
+TX seq=391 arm=4 e=-0.05mJ n=499 k=1
+TX seq=392 arm=4 e=-0.07mJ n=499 k=2
+TX seq=393 arm=4 e=-0.06mJ n=499 k=3
+TX seq=394 arm=4 e=-0.06mJ n=499 k=4
+TX seq=395 arm=4 e=-0.05mJ n=499 k=5
+TX seq=396 arm=4 e=-0.05mJ n=499 k=6
+TX seq=397 arm=4 e=-0.06mJ n=499 k=7
+LEWATI seq=398 indeks=8
+LEWATI seq=399 indeks=9
+ACK_TERIMA n=8 penanda=390
+REWARD pdr=0.80 e_rata=-0.05mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=40,arm=4,r=0.800000
+IDX,t=41,I=0.976490;0.984560;0.989340;0.972065,N=9;18;8;5,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=400 arm=3 e=-0.03mJ n=461 k=0
+TX seq=401 arm=3 e=-0.03mJ n=461 k=1
+TX seq=402 arm=3 e=-0.02mJ n=461 k=2
+TX seq=403 arm=3 e=-0.03mJ n=461 k=3
+TX seq=404 arm=3 e=-0.03mJ n=461 k=4
+TX seq=405 arm=3 e=-0.03mJ n=461 k=5
+TX seq=406 arm=3 e=-0.03mJ n=461 k=6
+LEWATI seq=407 indeks=7
+LEWATI seq=408 indeks=8
+LEWATI seq=409 indeks=9
+ACK_TERIMA n=7 penanda=400
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=41,arm=3,r=0.700000
+IDX,t=42,I=0.976968;0.984898;0.965857;0.972706,N=9;18;9;5,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=410 indeks=0
+TX seq=411 arm=2 e=-0.02mJ n=385 k=1
+TX seq=412 arm=2 e=-0.02mJ n=385 k=2
+TX seq=413 arm=2 e=-0.03mJ n=385 k=3
+TX seq=414 arm=2 e=-0.02mJ n=385 k=4
+TX seq=415 arm=2 e=-0.03mJ n=385 k=5
+TX seq=416 arm=2 e=-0.03mJ n=385 k=6
+TX seq=417 arm=2 e=-0.03mJ n=385 k=7
+TX seq=418 arm=2 e=-0.04mJ n=385 k=8
+TX seq=419 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=410
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=42,arm=2,r=0.900000
+IDX,t=43,I=0.977433;0.983387;0.966322;0.973331,N=9;19;9;5,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=420 arm=2 e=-0.03mJ n=385 k=0
+TX seq=421 arm=2 e=-0.03mJ n=385 k=1
+TX seq=422 arm=2 e=-0.03mJ n=385 k=2
+TX seq=423 arm=2 e=-0.02mJ n=384 k=3
+TX seq=424 arm=2 e=-0.03mJ n=385 k=4
+TX seq=425 arm=2 e=-0.02mJ n=385 k=5
+TX seq=426 arm=2 e=-0.02mJ n=385 k=6
+TX seq=427 arm=2 e=-0.02mJ n=385 k=7
+TX seq=428 arm=2 e=-0.02mJ n=385 k=8
+TX seq=429 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=10 penanda=420
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=43,arm=2,r=1.000000
+IDX,t=44,I=0.977886;0.986969;0.966775;0.973938,N=9;20;9;5,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=430 arm=2 e=-0.02mJ n=385 k=0
+CONTACT_WINDOW keluar: timeout_window
+COOLDOWN sisa 60s
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=44 seq=431 vbatt=3.95V
+CONTACT_WINDOW masuk rssi=-23 t=44
+IDX,t=45,I=0.978327;0.987265;0.967216;0.974530,N=9;20;9;5,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=431 arm=2 e=-0.03mJ n=385 k=0
+TX seq=432 arm=2 e=-0.03mJ n=385 k=1
+TX seq=433 arm=2 e=-0.04mJ n=385 k=2
+TX seq=434 arm=2 e=-0.03mJ n=385 k=3
+LEWATI seq=435 indeks=4
+LEWATI seq=436 indeks=5
+TX seq=437 arm=2 e=-0.03mJ n=385 k=6
+TX seq=438 arm=2 e=-0.03mJ n=385 k=7
+TX seq=439 arm=2 e=-0.03mJ n=385 k=8
+TX seq=440 arm=2 e=-0.04mJ n=385 k=9
+ACK_TERIMA n=8 penanda=431
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=45,arm=2,r=0.800000
+IDX,t=46,I=0.978757;0.980917;0.967646;0.975107,N=9;21;9;5,pilih=2
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=441 arm=2 e=-0.03mJ n=385 k=0
+TX seq=442 arm=2 e=-0.02mJ n=385 k=1
+TX seq=443 arm=2 e=-0.03mJ n=385 k=2
+TX seq=444 arm=2 e=-0.03mJ n=385 k=3
+TX seq=445 arm=2 e=-0.02mJ n=385 k=4
+TX seq=446 arm=2 e=-0.02mJ n=385 k=5
+TX seq=447 arm=2 e=-0.03mJ n=385 k=6
+TX seq=448 arm=2 e=-0.02mJ n=385 k=7
+LEWATI seq=449 indeks=8
+LEWATI seq=450 indeks=9
+ACK_TERIMA n=8 penanda=441
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=46,arm=2,r=0.800000
+IDX,t=47,I=0.979177;0.975100;0.968066;0.975669,N=9;22;9;5,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=451 arm=1 e=-0.02mJ n=385 k=0
+TX seq=452 arm=1 e=-0.02mJ n=385 k=1
+TX seq=453 arm=1 e=-0.02mJ n=385 k=2
+TX seq=454 arm=1 e=-0.01mJ n=385 k=3
+TX seq=455 arm=1 e=-0.03mJ n=385 k=4
+TX seq=456 arm=1 e=-0.02mJ n=385 k=5
+TX seq=457 arm=1 e=-0.03mJ n=385 k=6
+LEWATI seq=458 indeks=7
+LEWATI seq=459 indeks=8
+LEWATI seq=460 indeks=9
+ACK_TERIMA n=7 penanda=451
+REWARD pdr=0.70 e_rata=-0.01mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=47,arm=1,r=0.700000
+IDX,t=48,I=0.958747;0.975361;0.968475;0.976218,N=10;22;9;5,pilih=4
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=461 indeks=0
+TX seq=462 arm=4 e=-0.06mJ n=499 k=1
+TX seq=463 arm=4 e=-0.05mJ n=499 k=2
+TX seq=464 arm=4 e=-0.06mJ n=499 k=3
+TX seq=465 arm=4 e=-0.06mJ n=499 k=4
+TX seq=466 arm=4 e=-0.04mJ n=499 k=5
+TX seq=467 arm=4 e=-0.05mJ n=499 k=6
+TX seq=468 arm=4 e=-0.05mJ n=499 k=7
+TX seq=469 arm=4 e=-0.06mJ n=499 k=8
+TX seq=470 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=9 penanda=461
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=48,arm=4,r=0.900000
+IDX,t=49,I=0.959126;0.975617;0.968874;0.979611,N=10;22;9;6,pilih=4
+UJI_HILANG kasus=0 lewati={}
+TX seq=471 arm=4 e=-0.05mJ n=499 k=0
+TX seq=472 arm=4 e=-0.06mJ n=499 k=1
+TX seq=473 arm=4 e=-0.06mJ n=499 k=2
+TX seq=474 arm=4 e=-0.06mJ n=499 k=3
+TX seq=475 arm=4 e=-0.06mJ n=499 k=4
+TX seq=476 arm=4 e=-0.05mJ n=499 k=5
+TX seq=477 arm=4 e=-0.06mJ n=499 k=6
+TX seq=478 arm=4 e=-0.06mJ n=499 k=7
+TX seq=479 arm=4 e=-0.05mJ n=499 k=8
+TX seq=480 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=10 penanda=471
+REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=49,arm=4,r=1.000000
+IDX,t=50,I=0.959496;0.975866;0.969264;0.995301,N=10;22;9;7,pilih=4
+UJI_HILANG kasus=1 lewati={5}
+TX seq=481 arm=4 e=-0.05mJ n=499 k=0
+TX seq=482 arm=4 e=-0.05mJ n=499 k=1
+TX seq=483 arm=4 e=-0.05mJ n=499 k=2
+TX seq=484 arm=4 e=-0.05mJ n=499 k=3
+TX seq=485 arm=4 e=-0.05mJ n=499 k=4
+LEWATI seq=486 indeks=5
+TX seq=487 arm=4 e=-0.06mJ n=499 k=6
+TX seq=488 arm=4 e=-0.05mJ n=499 k=7
+TX seq=489 arm=4 e=-0.05mJ n=499 k=8
+TX seq=490 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=9 penanda=481
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=50,arm=4,r=0.900000
+IDX,t=51,I=0.959857;0.976110;0.969645;0.993865,N=10;22;9;8,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=491 arm=4 e=-0.05mJ n=499 k=0
+TX seq=492 arm=4 e=-0.05mJ n=499 k=1
+TX seq=493 arm=4 e=-0.05mJ n=499 k=2
+TX seq=494 arm=4 e=-0.04mJ n=499 k=3
+LEWATI seq=495 indeks=4
+LEWATI seq=496 indeks=5
+TX seq=497 arm=4 e=-0.05mJ n=499 k=6
+TX seq=498 arm=4 e=-0.04mJ n=499 k=7
+TX seq=499 arm=4 e=-0.05mJ n=499 k=8
+TX seq=500 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=8 penanda=491
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=51,arm=4,r=0.800000
+IDX,t=52,I=0.958534;0.976110;0.969645;0.980756,N=9;22;9;9,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=501 arm=4 e=-0.04mJ n=499 k=0
+TX seq=502 arm=4 e=-0.05mJ n=499 k=1
+TX seq=503 arm=4 e=-0.05mJ n=499 k=2
+TX seq=504 arm=4 e=-0.04mJ n=499 k=3
+TX seq=505 arm=4 e=-0.05mJ n=499 k=4
+TX seq=506 arm=4 e=-0.06mJ n=499 k=5
+TX seq=507 arm=4 e=-0.05mJ n=499 k=6
+TX seq=508 arm=4 e=-0.04mJ n=499 k=7
+LEWATI seq=509 indeks=8
+LEWATI seq=510 indeks=9
+ACK_TERIMA n=8 penanda=501
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=52,arm=4,r=0.800000
+IDX,t=53,I=0.958534;0.977463;0.969645;0.969858,N=9;21;9;10,pilih=2
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=511 arm=2 e=-0.02mJ n=385 k=0
+TX seq=512 arm=2 e=-0.03mJ n=385 k=1
+TX seq=513 arm=2 e=-0.01mJ n=385 k=2
+TX seq=514 arm=2 e=-0.02mJ n=385 k=3
+TX seq=515 arm=2 e=-0.03mJ n=385 k=4
+TX seq=516 arm=2 e=-0.02mJ n=385 k=5
+TX seq=517 arm=2 e=-0.03mJ n=385 k=6
+LEWATI seq=518 indeks=7
+LEWATI seq=519 indeks=8
+LEWATI seq=520 indeks=9
+ACK_TERIMA n=7 penanda=511
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=53,arm=2,r=0.700000
+IDX,t=54,I=0.958534;0.967019;0.981365;0.969858,N=9;22;8;10,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=521 indeks=0
+TX seq=522 arm=3 e=-0.03mJ n=461 k=1
+TX seq=523 arm=3 e=-0.02mJ n=461 k=2
+TX seq=524 arm=3 e=-0.04mJ n=461 k=3
+TX seq=525 arm=3 e=-0.04mJ n=461 k=4
+TX seq=526 arm=3 e=-0.02mJ n=461 k=5
+TX seq=527 arm=3 e=-0.03mJ n=461 k=6
+TX seq=528 arm=3 e=-0.02mJ n=461 k=7
+TX seq=529 arm=3 e=-0.03mJ n=461 k=8
+TX seq=530 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=521
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=54,arm=3,r=0.900000
+IDX,t=55,I=0.958534;0.967019;0.980756;0.980756,N=9;22;9;9,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=531 arm=3 e=-0.03mJ n=461 k=0
+TX seq=532 arm=3 e=-0.03mJ n=461 k=1
+TX seq=533 arm=3 e=-0.03mJ n=461 k=2
+TX seq=534 arm=3 e=-0.03mJ n=461 k=3
+TX seq=535 arm=3 e=-0.03mJ n=461 k=4
+TX seq=536 arm=3 e=-0.03mJ n=461 k=5
+TX seq=537 arm=3 e=-0.03mJ n=461 k=6
+TX seq=538 arm=3 e=-0.04mJ n=461 k=7
+TX seq=539 arm=3 e=-0.02mJ n=461 k=8
+TX seq=540 arm=3 e=-0.02mJ n=461 k=9
+ACK_TERIMA n=10 penanda=531
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=55,arm=3,r=1.000000
+IDX,t=56,I=0.981365;0.967019;0.989858;0.980756,N=8;22;10;9,pilih=3
+UJI_HILANG kasus=1 lewati={5}
+TX seq=541 arm=3 e=-0.02mJ n=461 k=0
+TX seq=542 arm=3 e=-0.03mJ n=461 k=1
+TX seq=543 arm=3 e=-0.04mJ n=461 k=2
+TX seq=544 arm=3 e=-0.04mJ n=461 k=3
+TX seq=545 arm=3 e=-0.04mJ n=461 k=4
+LEWATI seq=546 indeks=5
+TX seq=547 arm=3 e=-0.02mJ n=461 k=6
+TX seq=548 arm=3 e=-0.04mJ n=461 k=7
+TX seq=549 arm=3 e=-0.05mJ n=461 k=8
+TX seq=550 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=541
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=56,arm=3,r=0.900000
+IDX,t=57,I=0.981365;0.967939;0.987894;0.980756,N=8;21;11;9,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=551 arm=3 e=-0.03mJ n=461 k=0
+TX seq=552 arm=3 e=-0.05mJ n=461 k=1
+TX seq=553 arm=3 e=-0.03mJ n=461 k=2
+TX seq=554 arm=3 e=-0.04mJ n=461 k=3
+LEWATI seq=555 indeks=4
+LEWATI seq=556 indeks=5
+TX seq=557 arm=3 e=-0.04mJ n=461 k=6
+TX seq=558 arm=3 e=-0.03mJ n=461 k=7
+TX seq=559 arm=3 e=-0.03mJ n=461 k=8
+TX seq=560 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=8 penanda=551
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=57,arm=3,r=0.800000
+IDX,t=58,I=0.981365;0.963894;0.977672;0.980756,N=8;20;12;9,pilih=1
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=561 arm=1 e=-0.01mJ n=385 k=0
+TX seq=562 arm=1 e=-0.01mJ n=385 k=1
+TX seq=563 arm=1 e=-0.02mJ n=385 k=2
+TX seq=564 arm=1 e=-0.03mJ n=385 k=3
+TX seq=565 arm=1 e=-0.03mJ n=385 k=4
+TX seq=566 arm=1 e=-0.03mJ n=385 k=5
+TX seq=567 arm=1 e=-0.02mJ n=385 k=6
+TX seq=568 arm=1 e=-0.02mJ n=385 k=7
+LEWATI seq=569 indeks=8
+LEWATI seq=570 indeks=9
+ACK_TERIMA n=8 penanda=561
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=58,arm=1,r=0.800000
+IDX,t=59,I=0.969645;0.964621;0.977672;0.980756,N=9;19;12;9,pilih=4
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=571 arm=4 e=-0.06mJ n=499 k=0
+TX seq=572 arm=4 e=-0.04mJ n=499 k=1
+TX seq=573 arm=4 e=-0.05mJ n=499 k=2
+TX seq=574 arm=4 e=-0.05mJ n=499 k=3
+TX seq=575 arm=4 e=-0.05mJ n=499 k=4
+TX seq=576 arm=4 e=-0.04mJ n=499 k=5
+TX seq=577 arm=4 e=-0.04mJ n=499 k=6
+LEWATI seq=578 indeks=7
+LEWATI seq=579 indeks=8
+LEWATI seq=580 indeks=9
+ACK_TERIMA n=7 penanda=571
+REWARD pdr=0.70 e_rata=-0.03mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=59,arm=4,r=0.700000
+IDX,t=60,I=0.969645;0.964621;0.987894;0.959857,N=9;19;11;10,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=581 indeks=0
+TX seq=582 arm=3 e=-0.02mJ n=461 k=1
+TX seq=583 arm=3 e=-0.04mJ n=461 k=2
+TX seq=584 arm=3 e=-0.02mJ n=461 k=3
+TX seq=585 arm=3 e=-0.04mJ n=461 k=4
+TX seq=586 arm=3 e=-0.03mJ n=461 k=5
+TX seq=587 arm=3 e=-0.03mJ n=461 k=6
+TX seq=588 arm=3 e=-0.05mJ n=461 k=7
+TX seq=589 arm=3 e=-0.04mJ n=461 k=8
+TX seq=590 arm=3 e=-0.04mJ n=461 k=9
+ACK_TERIMA n=9 penanda=581
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=60,arm=3,r=0.900000
+IDX,t=61,I=0.969645;0.964621;0.986005;0.969645,N=9;19;12;9,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=591 arm=3 e=-0.03mJ n=461 k=0
+TX seq=592 arm=3 e=-0.03mJ n=461 k=1
+TX seq=593 arm=3 e=-0.03mJ n=461 k=2
+TX seq=594 arm=3 e=-0.03mJ n=461 k=3
+TX seq=595 arm=3 e=-0.04mJ n=461 k=4
+TX seq=596 arm=3 e=-0.03mJ n=461 k=5
+TX seq=597 arm=3 e=-0.04mJ n=461 k=6
+TX seq=598 arm=3 e=-0.04mJ n=461 k=7
+TX seq=599 arm=3 e=-0.03mJ n=461 k=8
+TX seq=600 arm=3 e=-0.04mJ n=461 k=9
+ACK_TERIMA n=10 penanda=591
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=61,arm=3,r=1.000000
+IDX,t=62,I=0.969645;0.976466;0.991894;0.969645,N=9;18;13;9,pilih=3
+UJI_HILANG kasus=1 lewati={5}
+TX seq=601 arm=3 e=-0.04mJ n=461 k=0
+TX seq=602 arm=3 e=-0.03mJ n=461 k=1
+TX seq=603 arm=3 e=-0.04mJ n=461 k=2
+TX seq=604 arm=3 e=-0.03mJ n=461 k=3
+TX seq=605 arm=3 e=-0.03mJ n=461 k=4
+LEWATI seq=606 indeks=5
+TX seq=607 arm=3 e=-0.02mJ n=461 k=6
+TX seq=608 arm=3 e=-0.03mJ n=461 k=7
+TX seq=609 arm=3 e=-0.04mJ n=461 k=8
+TX seq=610 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=601
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=62,arm=3,r=0.900000
+IDX,t=63,I=0.968865;0.976466;0.989630;0.969645,N=8;18;14;9,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=611 arm=3 e=-0.04mJ n=461 k=0
+TX seq=612 arm=3 e=-0.03mJ n=461 k=1
+TX seq=613 arm=3 e=-0.03mJ n=461 k=2
+TX seq=614 arm=3 e=-0.04mJ n=461 k=3
+LEWATI seq=615 indeks=4
+LEWATI seq=616 indeks=5
+TX seq=617 arm=3 e=-0.03mJ n=461 k=6
+TX seq=618 arm=3 e=-0.03mJ n=461 k=7
+TX seq=619 arm=3 e=-0.03mJ n=461 k=8
+TX seq=620 arm=3 e=-0.02mJ n=461 k=9
+ACK_TERIMA n=8 penanda=611
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=63,arm=3,r=0.800000
+IDX,t=64,I=0.968865;0.976466;0.975344;0.969645,N=8;18;14;9,pilih=2
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=621 arm=2 e=-0.01mJ n=385 k=0
+TX seq=622 arm=2 e=-0.02mJ n=385 k=1
+TX seq=623 arm=2 e=-0.03mJ n=385 k=2
+TX seq=624 arm=2 e=-0.02mJ n=385 k=3
+TX seq=625 arm=2 e=-0.01mJ n=385 k=4
+TX seq=626 arm=2 e=-0.02mJ n=385 k=5
+TX seq=627 arm=2 e=-0.02mJ n=385 k=6
+TX seq=628 arm=2 e=-0.03mJ n=385 k=7
+LEWATI seq=629 indeks=8
+LEWATI seq=630 indeks=9
+ACK_TERIMA n=8 penanda=621
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=64,arm=2,r=0.800000
+IDX,t=65,I=0.968865;0.969884;0.976509;0.969645,N=8;19;13;9,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=631 arm=3 e=-0.03mJ n=461 k=0
+TX seq=632 arm=3 e=-0.03mJ n=461 k=1
+TX seq=633 arm=3 e=-0.04mJ n=461 k=2
+TX seq=634 arm=3 e=-0.03mJ n=461 k=3
+TX seq=635 arm=3 e=-0.03mJ n=461 k=4
+TX seq=636 arm=3 e=-0.03mJ n=461 k=5
+TX seq=637 arm=3 e=-0.03mJ n=461 k=6
+LEWATI seq=638 indeks=7
+LEWATI seq=639 indeks=8
+LEWATI seq=640 indeks=9
+ACK_TERIMA n=7 penanda=631
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=65,arm=3,r=0.700000
+IDX,t=66,I=0.968865;0.969884;0.961058;0.981365,N=8;19;14;8,pilih=4
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=641 indeks=0
+TX seq=642 arm=4 e=-0.04mJ n=499 k=1
+TX seq=643 arm=4 e=-0.06mJ n=499 k=2
+TX seq=644 arm=4 e=-0.05mJ n=499 k=3
+TX seq=645 arm=4 e=-0.05mJ n=499 k=4
+TX seq=646 arm=4 e=-0.06mJ n=499 k=5
+TX seq=647 arm=4 e=-0.04mJ n=499 k=6
+TX seq=648 arm=4 e=-0.06mJ n=499 k=7
+TX seq=649 arm=4 e=-0.05mJ n=499 k=8
+TX seq=650 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=9 penanda=641
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=66,arm=4,r=0.900000
+IDX,t=67,I=0.968865;0.969884;0.968817;0.980756,N=8;19;13;9,pilih=4
+UJI_HILANG kasus=0 lewati={}
+TX seq=651 arm=4 e=-0.05mJ n=499 k=0
+TX seq=652 arm=4 e=-0.06mJ n=499 k=1
+TX seq=653 arm=4 e=-0.05mJ n=499 k=2
+TX seq=654 arm=4 e=-0.04mJ n=499 k=3
+TX seq=655 arm=4 e=-0.05mJ n=499 k=4
+TX seq=656 arm=4 e=-0.07mJ n=499 k=5
+TX seq=657 arm=4 e=-0.05mJ n=499 k=6
+TX seq=658 arm=4 e=-0.05mJ n=499 k=7
+TX seq=659 arm=4 e=-0.05mJ n=499 k=8
+TX seq=660 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=10 penanda=651
+REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=67,arm=4,r=1.000000
+IDX,t=68,I=0.995733;0.969884;0.968817;0.989857,N=7;19;13;10,pilih=1
+UJI_HILANG kasus=1 lewati={5}
+TX seq=661 arm=1 e=-0.03mJ n=385 k=0
+TX seq=662 arm=1 e=-0.02mJ n=385 k=1
+TX seq=663 arm=1 e=-0.01mJ n=385 k=2
+TX seq=664 arm=1 e=-0.03mJ n=385 k=3
+TX seq=665 arm=1 e=-0.02mJ n=384 k=4
+LEWATI seq=666 indeks=5
+TX seq=667 arm=1 e=-0.03mJ n=385 k=6
+TX seq=668 arm=1 e=-0.02mJ n=385 k=7
+TX seq=669 arm=1 e=-0.02mJ n=385 k=8
+TX seq=670 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=661
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=68,arm=1,r=0.900000
+IDX,t=69,I=0.993865;0.970910;0.968817;0.989857,N=8;18;13;10,pilih=1
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=671 arm=1 e=-0.03mJ n=385 k=0
+TX seq=672 arm=1 e=-0.02mJ n=385 k=1
+TX seq=673 arm=1 e=-0.02mJ n=385 k=2
+TX seq=674 arm=1 e=-0.02mJ n=385 k=3
+LEWATI seq=675 indeks=4
+LEWATI seq=676 indeks=5
+TX seq=677 arm=1 e=-0.02mJ n=385 k=6
+TX seq=678 arm=1 e=-0.01mJ n=385 k=7
+TX seq=679 arm=1 e=-0.03mJ n=385 k=8
+TX seq=680 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=671
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=69,arm=1,r=0.800000
+IDX,t=70,I=0.980756;0.966089;0.968817;0.989857,N=9;17;13;10,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=681 arm=4 e=-0.05mJ n=499 k=0
+TX seq=682 arm=4 e=-0.05mJ n=499 k=1
+TX seq=683 arm=4 e=-0.05mJ n=499 k=2
+TX seq=684 arm=4 e=-0.04mJ n=499 k=3
+TX seq=685 arm=4 e=-0.07mJ n=499 k=4
+TX seq=686 arm=4 e=-0.05mJ n=499 k=5
+TX seq=687 arm=4 e=-0.07mJ n=499 k=6
+TX seq=688 arm=4 e=-0.04mJ n=499 k=7
+LEWATI seq=689 indeks=8
+LEWATI seq=690 indeks=9
+ACK_TERIMA n=8 penanda=681
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=70,arm=4,r=0.800000
+IDX,t=71,I=0.980756;0.966817;0.968817;0.978803,N=9;16;13;11,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=691 arm=1 e=-0.02mJ n=385 k=0
+TX seq=692 arm=1 e=-0.02mJ n=385 k=1
+TX seq=693 arm=1 e=-0.02mJ n=385 k=2
+TX seq=694 arm=1 e=-0.02mJ n=385 k=3
+TX seq=695 arm=1 e=-0.03mJ n=385 k=4
+TX seq=696 arm=1 e=-0.02mJ n=385 k=5
+TX seq=697 arm=1 e=-0.02mJ n=385 k=6
+LEWATI seq=698 indeks=7
+LEWATI seq=699 indeks=8
+LEWATI seq=700 indeks=9
+ACK_TERIMA n=7 penanda=691
+REWARD pdr=0.70 e_rata=-0.01mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=71,arm=1,r=0.700000
+IDX,t=72,I=0.959857;0.974193;0.968817;0.978803,N=10;15;13;11,pilih=4
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=701 indeks=0
+TX seq=702 arm=4 e=-0.04mJ n=499 k=1
+TX seq=703 arm=4 e=-0.05mJ n=499 k=2
+TX seq=704 arm=4 e=-0.05mJ n=499 k=3
+TX seq=705 arm=4 e=-0.06mJ n=499 k=4
+TX seq=706 arm=4 e=-0.05mJ n=499 k=5
+TX seq=707 arm=4 e=-0.05mJ n=499 k=6
+TX seq=708 arm=4 e=-0.05mJ n=499 k=7
+TX seq=709 arm=4 e=-0.05mJ n=499 k=8
+TX seq=710 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=9 penanda=701
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=72,arm=4,r=0.900000
+IDX,t=73,I=0.959857;0.974193;0.977672;0.977672,N=10;15;12;12,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=711 arm=3 e=-0.02mJ n=461 k=0
+TX seq=712 arm=3 e=-0.01mJ n=461 k=1
+TX seq=713 arm=3 e=-0.03mJ n=461 k=2
+TX seq=714 arm=3 e=-0.03mJ n=461 k=3
+TX seq=715 arm=3 e=-0.03mJ n=460 k=4
+TX seq=716 arm=3 e=-0.03mJ n=461 k=5
+TX seq=717 arm=3 e=-0.03mJ n=461 k=6
+TX seq=718 arm=3 e=-0.04mJ n=461 k=7
+TX seq=719 arm=3 e=-0.04mJ n=461 k=8
+TX seq=720 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=10 penanda=711
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=73,arm=3,r=1.000000
+IDX,t=74,I=0.959857;0.974193;0.984202;0.996985,N=10;15;13;11,pilih=4
+UJI_HILANG kasus=1 lewati={5}
+TX seq=721 arm=4 e=-0.04mJ n=499 k=0
+TX seq=722 arm=4 e=-0.05mJ n=499 k=1
+TX seq=723 arm=4 e=-0.06mJ n=499 k=2
+TX seq=724 arm=4 e=-0.05mJ n=499 k=3
+TX seq=725 arm=4 e=-0.04mJ n=499 k=4
+LEWATI seq=726 indeks=5
+TX seq=727 arm=4 e=-0.06mJ n=499 k=6
+TX seq=728 arm=4 e=-0.05mJ n=499 k=7
+TX seq=729 arm=4 e=-0.03mJ n=499 k=8
+TX seq=730 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=9 penanda=721
+REWARD pdr=0.90 e_rata=-0.04mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=74,arm=4,r=0.900000
+IDX,t=75,I=0.959857;0.975344;0.984202;0.994339,N=10;14;13;12,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=731 arm=4 e=-0.05mJ n=499 k=0
+TX seq=732 arm=4 e=-0.05mJ n=499 k=1
+TX seq=733 arm=4 e=-0.05mJ n=499 k=2
+TX seq=734 arm=4 e=-0.04mJ n=499 k=3
+LEWATI seq=735 indeks=4
+LEWATI seq=736 indeks=5
+TX seq=737 arm=4 e=-0.05mJ n=499 k=6
+TX seq=738 arm=4 e=-0.06mJ n=499 k=7
+TX seq=739 arm=4 e=-0.05mJ n=499 k=8
+TX seq=740 arm=4 e=-0.04mJ n=499 k=9
+ACK_TERIMA n=8 penanda=731
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=75,arm=4,r=0.800000
+IDX,t=76,I=0.959857;0.968817;0.984202;0.984202,N=10;13;13;13,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=741 arm=4 e=-0.04mJ n=499 k=0
+TX seq=742 arm=4 e=-0.05mJ n=499 k=1
+TX seq=743 arm=4 e=-0.05mJ n=499 k=2
+TX seq=744 arm=4 e=-0.05mJ n=499 k=3
+TX seq=745 arm=4 e=-0.04mJ n=499 k=4
+TX seq=746 arm=4 e=-0.04mJ n=499 k=5
+TX seq=747 arm=4 e=-0.03mJ n=499 k=6
+TX seq=748 arm=4 e=-0.05mJ n=499 k=7
+LEWATI seq=749 indeks=8
+LEWATI seq=750 indeks=9
+ACK_TERIMA n=8 penanda=741
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=76,arm=4,r=0.800000
+IDX,t=77,I=0.959857;0.969339;0.984202;0.975344,N=10;12;13;14,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=751 arm=3 e=-0.04mJ n=461 k=0
+TX seq=752 arm=3 e=-0.04mJ n=461 k=1
+TX seq=753 arm=3 e=-0.04mJ n=461 k=2
+TX seq=754 arm=3 e=-0.03mJ n=461 k=3
+TX seq=755 arm=3 e=-0.04mJ n=461 k=4
+TX seq=756 arm=3 e=-0.03mJ n=461 k=5
+TX seq=757 arm=3 e=-0.04mJ n=461 k=6
+LEWATI seq=758 indeks=7
+LEWATI seq=759 indeks=8
+LEWATI seq=760 indeks=9
+ACK_TERIMA n=7 penanda=751
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=77,arm=3,r=0.700000
+IDX,t=78,I=0.959857;0.978803;0.968201;0.975344,N=10;11;14;14,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=761 indeks=0
+TX seq=762 arm=2 e=-0.03mJ n=385 k=1
+TX seq=763 arm=2 e=-0.02mJ n=385 k=2
+TX seq=764 arm=2 e=-0.02mJ n=385 k=3
+TX seq=765 arm=2 e=-0.02mJ n=385 k=4
+TX seq=766 arm=2 e=-0.02mJ n=385 k=5
+TX seq=767 arm=2 e=-0.02mJ n=385 k=6
+TX seq=768 arm=2 e=-0.03mJ n=385 k=7
+TX seq=769 arm=2 e=-0.02mJ n=385 k=8
+TX seq=770 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=761
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=78,arm=2,r=0.900000
+IDX,t=79,I=0.959857;0.977672;0.976509;0.975344,N=10;12;13;14,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=771 arm=2 e=-0.02mJ n=385 k=0
+TX seq=772 arm=2 e=-0.03mJ n=385 k=1
+TX seq=773 arm=2 e=-0.02mJ n=385 k=2
+TX seq=774 arm=2 e=-0.01mJ n=385 k=3
+TX seq=775 arm=2 e=-0.03mJ n=385 k=4
+TX seq=776 arm=2 e=-0.02mJ n=385 k=5
+TX seq=777 arm=2 e=-0.02mJ n=385 k=6
+TX seq=778 arm=2 e=-0.01mJ n=385 k=7
+TX seq=779 arm=2 e=-0.03mJ n=385 k=8
+TX seq=780 arm=2 e=-0.01mJ n=385 k=9
+ACK_TERIMA n=10 penanda=771
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=79,arm=2,r=1.000000
+IDX,t=80,I=0.959857;1.002672;0.976509;0.975344,N=10;12;13;14,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=781 arm=2 e=-0.03mJ n=385 k=0
+TX seq=782 arm=2 e=-0.02mJ n=385 k=1
+TX seq=783 arm=2 e=-0.02mJ n=385 k=2
+TX seq=784 arm=2 e=-0.03mJ n=385 k=3
+TX seq=785 arm=2 e=-0.02mJ n=385 k=4
+LEWATI seq=786 indeks=5
+TX seq=787 arm=2 e=-0.01mJ n=385 k=6
+TX seq=788 arm=2 e=-0.03mJ n=385 k=7
+TX seq=789 arm=2 e=-0.02mJ n=385 k=8
+TX seq=790 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=781
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=80,arm=2,r=0.900000
+IDX,t=81,I=0.958534;0.999586;0.976509;0.975344,N=9;13;13;14,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=791 arm=2 e=-0.02mJ n=385 k=0
+TX seq=792 arm=2 e=-0.02mJ n=385 k=1
+TX seq=793 arm=2 e=-0.02mJ n=385 k=2
+TX seq=794 arm=2 e=-0.03mJ n=385 k=3
+LEWATI seq=795 indeks=4
+LEWATI seq=796 indeks=5
+TX seq=797 arm=2 e=-0.02mJ n=385 k=6
+TX seq=798 arm=2 e=-0.02mJ n=385 k=7
+TX seq=799 arm=2 e=-0.01mJ n=385 k=8
+TX seq=800 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=791
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=81,arm=2,r=0.800000
+IDX,t=82,I=0.943865;0.989630;0.976509;0.975344,N=8;14;13;14,pilih=2
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=801 arm=2 e=-0.02mJ n=385 k=0
+TX seq=802 arm=2 e=-0.03mJ n=385 k=1
+TX seq=803 arm=2 e=-0.02mJ n=385 k=2
+TX seq=804 arm=2 e=-0.02mJ n=385 k=3
+TX seq=805 arm=2 e=-0.02mJ n=385 k=4
+TX seq=806 arm=2 e=-0.02mJ n=385 k=5
+TX seq=807 arm=2 e=-0.02mJ n=385 k=6
+TX seq=808 arm=2 e=-0.02mJ n=385 k=7
+LEWATI seq=809 indeks=8
+LEWATI seq=810 indeks=9
+ACK_TERIMA n=8 penanda=801
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=82,arm=2,r=0.800000
+IDX,t=83,I=0.938590;0.980860;0.976509;0.975344,N=7;15;13;14,pilih=2
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=811 arm=2 e=-0.01mJ n=385 k=0
+TX seq=812 arm=2 e=-0.02mJ n=385 k=1
+TX seq=813 arm=2 e=-0.03mJ n=385 k=2
+TX seq=814 arm=2 e=-0.02mJ n=385 k=3
+TX seq=815 arm=2 e=-0.01mJ n=385 k=4
+TX seq=816 arm=2 e=-0.03mJ n=385 k=5
+TX seq=817 arm=2 e=-0.03mJ n=385 k=6
+LEWATI seq=818 indeks=7
+LEWATI seq=819 indeks=8
+LEWATI seq=820 indeks=9
+ACK_TERIMA n=7 penanda=811
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=83,arm=2,r=0.700000
+IDX,t=84,I=0.947222;0.966817;0.976509;0.975344,N=6;16;13;14,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=821 indeks=0
+TX seq=822 arm=3 e=-0.03mJ n=461 k=1
+TX seq=823 arm=3 e=-0.02mJ n=461 k=2
+TX seq=824 arm=3 e=-0.03mJ n=461 k=3
+TX seq=825 arm=3 e=-0.04mJ n=461 k=4
+TX seq=826 arm=3 e=-0.04mJ n=461 k=5
+TX seq=827 arm=3 e=-0.03mJ n=461 k=6
+TX seq=828 arm=3 e=-0.02mJ n=461 k=7
+TX seq=829 arm=3 e=-0.03mJ n=461 k=8
+TX seq=830 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=821
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=84,arm=3,r=0.900000
+IDX,t=85,I=0.947222;0.966817;0.984201;0.975344,N=6;16;13;14,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=831 arm=3 e=-0.01mJ n=461 k=0
+TX seq=832 arm=3 e=-0.02mJ n=461 k=1
+TX seq=833 arm=3 e=-0.03mJ n=461 k=2
+TX seq=834 arm=3 e=-0.03mJ n=461 k=3
+TX seq=835 arm=3 e=-0.02mJ n=461 k=4
+TX seq=836 arm=3 e=-0.03mJ n=460 k=5
+TX seq=837 arm=3 e=-0.03mJ n=461 k=6
+TX seq=838 arm=3 e=-0.02mJ n=461 k=7
+TX seq=839 arm=3 e=-0.04mJ n=461 k=8
+TX seq=840 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=10 penanda=831
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=85,arm=3,r=1.000000
+IDX,t=86,I=0.977788;0.966817;0.989630;0.975344,N=5;16;14;14,pilih=3
+UJI_HILANG kasus=1 lewati={5}
+TX seq=841 arm=3 e=-0.02mJ n=461 k=0
+TX seq=842 arm=3 e=-0.03mJ n=461 k=1
+TX seq=843 arm=3 e=-0.02mJ n=461 k=2
+TX seq=844 arm=3 e=-0.03mJ n=461 k=3
+TX seq=845 arm=3 e=-0.02mJ n=461 k=4
+LEWATI seq=846 indeks=5
+TX seq=847 arm=3 e=-0.03mJ n=461 k=6
+TX seq=848 arm=3 e=-0.03mJ n=461 k=7
+TX seq=849 arm=3 e=-0.03mJ n=461 k=8
+TX seq=850 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=841
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=86,arm=3,r=0.900000
+IDX,t=87,I=0.977788;0.967526;0.987526;0.975344,N=5;15;15;14,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=851 arm=3 e=-0.02mJ n=461 k=0
+TX seq=852 arm=3 e=-0.04mJ n=461 k=1
+TX seq=853 arm=3 e=-0.03mJ n=461 k=2
+TX seq=854 arm=3 e=-0.03mJ n=461 k=3
+LEWATI seq=855 indeks=4
+CONTACT_WINDOW keluar: timeout_window
+COOLDOWN sisa 60s
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=87 seq=856 vbatt=3.95V
+CONTACT_WINDOW masuk rssi=-23 t=87
+IDX,t=88,I=0.977788;0.961058;0.987526;0.975344,N=5;14;15;14,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=856 arm=3 e=-0.05mJ n=461 k=0
+TX seq=857 arm=3 e=-0.02mJ n=461 k=1
+TX seq=858 arm=3 e=-0.02mJ n=461 k=2
+TX seq=859 arm=3 e=-0.05mJ n=461 k=3
+TX seq=860 arm=3 e=-0.03mJ n=461 k=4
+TX seq=861 arm=3 e=-0.04mJ n=461 k=5
+TX seq=862 arm=3 e=-0.03mJ n=461 k=6
+TX seq=863 arm=3 e=-0.03mJ n=461 k=7
+LEWATI seq=864 indeks=8
+LEWATI seq=865 indeks=9
+ACK_TERIMA n=8 penanda=856
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=88,arm=3,r=0.800000
+IDX,t=89,I=0.977788;0.961125;0.979317;0.975344,N=5;13;16;14,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=866 arm=3 e=-0.05mJ n=461 k=0
+TX seq=867 arm=3 e=-0.03mJ n=461 k=1
+TX seq=868 arm=3 e=-0.04mJ n=461 k=2
+TX seq=869 arm=3 e=-0.04mJ n=461 k=3
+TX seq=870 arm=3 e=-0.03mJ n=461 k=4
+TX seq=871 arm=3 e=-0.04mJ n=461 k=5
+TX seq=872 arm=3 e=-0.03mJ n=461 k=6
+LEWATI seq=873 indeks=7
+LEWATI seq=874 indeks=8
+LEWATI seq=875 indeks=9
+ACK_TERIMA n=7 penanda=866
+REWARD pdr=0.70 e_rata=-0.03mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=89,arm=3,r=0.700000
+IDX,t=90,I=0.977788;0.969339;0.966089;0.975344,N=5;12;17;14,pilih=1
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=876 indeks=0
+TX seq=877 arm=1 e=-0.01mJ n=385 k=1
+TX seq=878 arm=1 e=-0.03mJ n=385 k=2
+TX seq=879 arm=1 e=-0.02mJ n=385 k=3
+TX seq=880 arm=1 e=-0.03mJ n=385 k=4
+TX seq=881 arm=1 e=-0.02mJ n=385 k=5
+TX seq=882 arm=1 e=-0.02mJ n=385 k=6
+TX seq=883 arm=1 e=-0.02mJ n=385 k=7
+TX seq=884 arm=1 e=-0.03mJ n=385 k=8
+TX seq=885 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=876
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=90,arm=1,r=0.900000
+IDX,t=91,I=0.980555;0.969339;0.966089;0.984202,N=6;12;17;13,pilih=4
+UJI_HILANG kasus=0 lewati={}
+TX seq=886 arm=4 e=-0.05mJ n=499 k=0
+TX seq=887 arm=4 e=-0.06mJ n=499 k=1
+TX seq=888 arm=4 e=-0.05mJ n=499 k=2
+TX seq=889 arm=4 e=-0.05mJ n=499 k=3
+TX seq=890 arm=4 e=-0.06mJ n=499 k=4
+TX seq=891 arm=4 e=-0.05mJ n=499 k=5
+TX seq=892 arm=4 e=-0.05mJ n=499 k=6
+TX seq=893 arm=4 e=-0.05mJ n=499 k=7
+TX seq=894 arm=4 e=-0.05mJ n=499 k=8
+TX seq=895 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=10 penanda=886
+REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=91,arm=4,r=1.000000
+IDX,t=92,I=0.980555;0.969339;0.979317;0.989630,N=6;12;16;14,pilih=4
+UJI_HILANG kasus=1 lewati={5}
+TX seq=896 arm=4 e=-0.06mJ n=499 k=0
+TX seq=897 arm=4 e=-0.05mJ n=499 k=1
+TX seq=898 arm=4 e=-0.05mJ n=499 k=2
+TX seq=899 arm=4 e=-0.05mJ n=499 k=3
+TX seq=900 arm=4 e=-0.07mJ n=499 k=4
+LEWATI seq=901 indeks=5
+TX seq=902 arm=4 e=-0.06mJ n=499 k=6
+TX seq=903 arm=4 e=-0.05mJ n=499 k=7
+TX seq=904 arm=4 e=-0.05mJ n=499 k=8
+TX seq=905 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=9 penanda=896
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=92,arm=4,r=0.900000
+IDX,t=93,I=0.980555;0.969713;0.979317;0.987526,N=6;11;16;15,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=906 arm=4 e=-0.04mJ n=499 k=0
+TX seq=907 arm=4 e=-0.04mJ n=499 k=1
+TX seq=908 arm=4 e=-0.07mJ n=499 k=2
+TX seq=909 arm=4 e=-0.07mJ n=499 k=3
+LEWATI seq=910 indeks=4
+LEWATI seq=911 indeks=5
+TX seq=912 arm=4 e=-0.06mJ n=499 k=6
+TX seq=913 arm=4 e=-0.05mJ n=499 k=7
+TX seq=914 arm=4 e=-0.06mJ n=499 k=8
+TX seq=915 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=8 penanda=906
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-58
+UPD,t=93,arm=4,r=0.800000
+IDX,t=94,I=0.980555;0.959858;0.979317;0.979317,N=6;10;16;16,pilih=1
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=916 arm=1 e=-0.02mJ n=385 k=0
+TX seq=917 arm=1 e=-0.01mJ n=385 k=1
+TX seq=918 arm=1 e=-0.02mJ n=385 k=2
+TX seq=919 arm=1 e=-0.02mJ n=385 k=3
+TX seq=920 arm=1 e=-0.02mJ n=385 k=4
+TX seq=921 arm=1 e=-0.02mJ n=385 k=5
+TX seq=922 arm=1 e=-0.03mJ n=385 k=6
+TX seq=923 arm=1 e=-0.03mJ n=385 k=7
+LEWATI seq=924 indeks=8
+LEWATI seq=925 indeks=9
+ACK_TERIMA n=8 penanda=916
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=94,arm=1,r=0.800000
+IDX,t=95,I=0.967162;0.959858;0.979317;0.979317,N=7;10;16;16,pilih=4
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=926 arm=4 e=-0.04mJ n=499 k=0
+TX seq=927 arm=4 e=-0.04mJ n=499 k=1
+TX seq=928 arm=4 e=-0.04mJ n=499 k=2
+TX seq=929 arm=4 e=-0.06mJ n=499 k=3
+TX seq=930 arm=4 e=-0.25mJ n=499 k=4
+TX seq=931 arm=4 e=-0.06mJ n=499 k=5
+TX seq=932 arm=4 e=-0.04mJ n=499 k=6
+LEWATI seq=933 indeks=7
+LEWATI seq=934 indeks=8
+LEWATI seq=935 indeks=9
+ACK_TERIMA n=7 penanda=926
+REWARD pdr=0.70 e_rata=-0.05mJ e_norm=0.000 r=0.700 rssi=-58
+UPD,t=95,arm=4,r=0.700000
+IDX,t=96,I=0.967162;0.969645;0.979317;0.966089,N=7;9;16;17,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=936 indeks=0
+TX seq=937 arm=3 e=-0.04mJ n=461 k=1
+TX seq=938 arm=3 e=-0.03mJ n=461 k=2
+TX seq=939 arm=3 e=-0.03mJ n=461 k=3
+TX seq=940 arm=3 e=-0.03mJ n=461 k=4
+TX seq=941 arm=3 e=-0.04mJ n=461 k=5
+TX seq=942 arm=3 e=-0.04mJ n=461 k=6
+TX seq=943 arm=3 e=-0.04mJ n=461 k=7
+TX seq=944 arm=3 e=-0.05mJ n=461 k=8
+TX seq=945 arm=3 e=-0.04mJ n=461 k=9
+ACK_TERIMA n=9 penanda=936
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-59
+UPD,t=96,arm=3,r=0.900000
+IDX,t=97,I=0.967162;0.981365;0.977854;0.966089,N=7;8;17;17,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=946 arm=2 e=-0.02mJ n=385 k=0
+TX seq=947 arm=2 e=-0.03mJ n=385 k=1
+TX seq=948 arm=2 e=-0.03mJ n=385 k=2
+TX seq=949 arm=2 e=-0.02mJ n=385 k=3
+TX seq=950 arm=2 e=-0.02mJ n=385 k=4
+TX seq=951 arm=2 e=-0.03mJ n=385 k=5
+TX seq=952 arm=2 e=-0.04mJ n=385 k=6
+TX seq=953 arm=2 e=-0.02mJ n=385 k=7
+TX seq=954 arm=2 e=-0.03mJ n=385 k=8
+TX seq=955 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=10 penanda=946
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=97,arm=2,r=1.000000
+IDX,t=98,I=0.997222;0.991867;0.977854;0.966089,N=6;9;17;17,pilih=1
+UJI_HILANG kasus=1 lewati={5}
+TX seq=956 arm=1 e=-0.02mJ n=385 k=0
+TX seq=957 arm=1 e=-0.03mJ n=385 k=1
+TX seq=958 arm=1 e=-0.01mJ n=385 k=2
+TX seq=959 arm=1 e=-0.03mJ n=385 k=3
+TX seq=960 arm=1 e=-0.03mJ n=385 k=4
+LEWATI seq=961 indeks=5
+TX seq=962 arm=1 e=-0.01mJ n=385 k=6
+TX seq=963 arm=1 e=-0.03mJ n=385 k=7
+TX seq=964 arm=1 e=-0.01mJ n=385 k=8
+TX seq=965 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=956
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=98,arm=1,r=0.900000
+IDX,t=99,I=0.995733;0.991867;0.977854;0.966817,N=7;9;17;16,pilih=1
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=966 arm=1 e=-0.03mJ n=385 k=0
+TX seq=967 arm=1 e=-0.02mJ n=385 k=1
+TX seq=968 arm=1 e=-0.02mJ n=385 k=2
+TX seq=969 arm=1 e=-0.02mJ n=385 k=3
+LEWATI seq=970 indeks=4
+LEWATI seq=971 indeks=5
+TX seq=972 arm=1 e=-0.01mJ n=385 k=6
+TX seq=973 arm=1 e=-0.02mJ n=385 k=7
+TX seq=974 arm=1 e=-0.01mJ n=385 k=8
+TX seq=975 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=966
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=99,arm=1,r=0.800000
+IDX,t=100,I=0.981365;0.991867;0.977854;0.960860,N=8;9;17;15,pilih=2
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=976 arm=2 e=-0.02mJ n=385 k=0
+TX seq=977 arm=2 e=-0.03mJ n=385 k=1
+TX seq=978 arm=2 e=-0.02mJ n=385 k=2
+TX seq=979 arm=2 e=-0.03mJ n=385 k=3
+TX seq=980 arm=2 e=-0.03mJ n=385 k=4
+TX seq=981 arm=2 e=-0.02mJ n=385 k=5
+TX seq=982 arm=2 e=-0.02mJ n=385 k=6
+TX seq=983 arm=2 e=-0.02mJ n=385 k=7
+LEWATI seq=984 indeks=8
+LEWATI seq=985 indeks=9
+ACK_TERIMA n=8 penanda=976
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=100,arm=2,r=0.800000
+IDX,t=101,I=0.981365;0.979858;0.977854;0.961058,N=8;10;17;14,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=986 arm=1 e=-0.02mJ n=385 k=0
+TX seq=987 arm=1 e=-0.03mJ n=385 k=1
+TX seq=988 arm=1 e=-0.03mJ n=385 k=2
+TX seq=989 arm=1 e=-0.03mJ n=385 k=3
+TX seq=990 arm=1 e=-0.02mJ n=385 k=4
+TX seq=991 arm=1 e=-0.02mJ n=385 k=5
+TX seq=992 arm=1 e=-0.02mJ n=385 k=6
+LEWATI seq=993 indeks=7
+LEWATI seq=994 indeks=8
+LEWATI seq=995 indeks=9
+ACK_TERIMA n=7 penanda=986
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=101,arm=1,r=0.700000
+IDX,t=102,I=0.958534;0.979858;0.977854;0.968817,N=9;10;17;13,pilih=2
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=996 indeks=0
+TX seq=997 arm=2 e=-0.02mJ n=385 k=1
+TX seq=998 arm=2 e=-0.01mJ n=385 k=2
+TX seq=999 arm=2 e=-0.02mJ n=385 k=3
+TX seq=1000 arm=2 e=-0.04mJ n=385 k=4
+TX seq=1001 arm=2 e=-0.03mJ n=385 k=5
+TX seq=1002 arm=2 e=-0.03mJ n=385 k=6
+TX seq=1003 arm=2 e=-0.02mJ n=385 k=7
+TX seq=1004 arm=2 e=-0.03mJ n=385 k=8
+TX seq=1005 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=996
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=102,arm=2,r=0.900000
+IDX,t=103,I=0.958534;0.978803;0.977854;0.977672,N=9;11;17;12,pilih=2
+UJI_HILANG kasus=0 lewati={}
+TX seq=1006 arm=2 e=-0.03mJ n=385 k=0
+TX seq=1007 arm=2 e=-0.02mJ n=385 k=1
+TX seq=1008 arm=2 e=-0.01mJ n=385 k=2
+TX seq=1009 arm=2 e=-0.02mJ n=385 k=3
+TX seq=1010 arm=2 e=-0.03mJ n=385 k=4
+TX seq=1011 arm=2 e=-0.02mJ n=385 k=5
+TX seq=1012 arm=2 e=-0.03mJ n=385 k=6
+TX seq=1013 arm=2 e=-0.02mJ n=385 k=7
+TX seq=1014 arm=2 e=-0.02mJ n=385 k=8
+TX seq=1015 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=10 penanda=1006
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=103,arm=2,r=1.000000
+IDX,t=104,I=0.958534;1.006076;0.977854;0.977672,N=9;11;17;12,pilih=2
+UJI_HILANG kasus=1 lewati={5}
+TX seq=1016 arm=2 e=-0.03mJ n=385 k=0
+TX seq=1017 arm=2 e=-0.02mJ n=385 k=1
+TX seq=1018 arm=2 e=-0.03mJ n=385 k=2
+TX seq=1019 arm=2 e=-0.02mJ n=385 k=3
+TX seq=1020 arm=2 e=-0.02mJ n=385 k=4
+LEWATI seq=1021 indeks=5
+TX seq=1022 arm=2 e=-0.02mJ n=385 k=6
+TX seq=1023 arm=2 e=-0.03mJ n=385 k=7
+TX seq=1024 arm=2 e=-0.02mJ n=385 k=8
+TX seq=1025 arm=2 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=1016
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=104,arm=2,r=0.900000
+IDX,t=105,I=0.958534;1.002672;0.979317;0.977672,N=9;12;16;12,pilih=2
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=1026 arm=2 e=-0.03mJ n=385 k=0
+TX seq=1027 arm=2 e=-0.03mJ n=385 k=1
+TX seq=1028 arm=2 e=-0.02mJ n=385 k=2
+TX seq=1029 arm=2 e=-0.02mJ n=385 k=3
+LEWATI seq=1030 indeks=4
+LEWATI seq=1031 indeks=5
+TX seq=1032 arm=2 e=-0.02mJ n=385 k=6
+TX seq=1033 arm=2 e=-0.03mJ n=385 k=7
+TX seq=1034 arm=2 e=-0.02mJ n=385 k=8
+TX seq=1035 arm=2 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=1026
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-55
+UPD,t=105,arm=2,r=0.800000
+IDX,t=106,I=0.958534;0.991894;0.974193;0.977672,N=9;13;15;12,pilih=2
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=1036 arm=2 e=-0.02mJ n=385 k=0
+TX seq=1037 arm=2 e=-0.03mJ n=385 k=1
+TX seq=1038 arm=2 e=-0.02mJ n=385 k=2
+TX seq=1039 arm=2 e=-0.02mJ n=385 k=3
+TX seq=1040 arm=2 e=-0.04mJ n=385 k=4
+TX seq=1041 arm=2 e=-0.03mJ n=385 k=5
+TX seq=1042 arm=2 e=-0.03mJ n=385 k=6
+TX seq=1043 arm=2 e=-0.02mJ n=385 k=7
+LEWATI seq=1044 indeks=8
+LEWATI seq=1045 indeks=9
+ACK_TERIMA n=8 penanda=1036
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=106,arm=2,r=0.800000
+IDX,t=107,I=0.958534;0.982487;0.975344;0.977672,N=9;14;14;12,pilih=2
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=1046 arm=2 e=-0.03mJ n=385 k=0
+TX seq=1047 arm=2 e=-0.04mJ n=385 k=1
+TX seq=1048 arm=2 e=-0.03mJ n=385 k=2
+TX seq=1049 arm=2 e=-0.03mJ n=385 k=3
+TX seq=1050 arm=2 e=-0.02mJ n=385 k=4
+TX seq=1051 arm=2 e=-0.02mJ n=385 k=5
+TX seq=1052 arm=2 e=-0.03mJ n=385 k=6
+LEWATI seq=1053 indeks=7
+LEWATI seq=1054 indeks=8
+LEWATI seq=1055 indeks=9
+ACK_TERIMA n=7 penanda=1046
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-56
+UPD,t=107,arm=2,r=0.700000
+IDX,t=108,I=0.958534;0.967526;0.984201;0.977672,N=9;15;13;12,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=1056 indeks=0
+TX seq=1057 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1058 arm=3 e=-0.02mJ n=461 k=2
+TX seq=1059 arm=3 e=-0.04mJ n=461 k=3
+TX seq=1060 arm=3 e=-0.03mJ n=461 k=4
+TX seq=1061 arm=3 e=-0.03mJ n=461 k=5
+TX seq=1062 arm=3 e=-0.03mJ n=461 k=6
+TX seq=1063 arm=3 e=-0.03mJ n=461 k=7
+TX seq=1064 arm=3 e=-0.03mJ n=461 k=8
+TX seq=1065 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=1056
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=108,arm=3,r=0.900000
+IDX,t=109,I=0.968866;0.967526;0.982487;0.977672,N=8;15;14;12,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=1066 arm=3 e=-0.04mJ n=461 k=0
+TX seq=1067 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1068 arm=3 e=-0.03mJ n=461 k=2
+TX seq=1069 arm=3 e=-0.04mJ n=461 k=3
+TX seq=1070 arm=3 e=-0.04mJ n=461 k=4
+TX seq=1071 arm=3 e=-0.03mJ n=461 k=5
+TX seq=1072 arm=3 e=-0.02mJ n=461 k=6
+TX seq=1073 arm=3 e=-0.03mJ n=461 k=7
+TX seq=1074 arm=3 e=-0.03mJ n=461 k=8
+TX seq=1075 arm=3 e=-0.04mJ n=461 k=9
+ACK_TERIMA n=10 penanda=1066
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-56
+UPD,t=109,arm=3,r=1.000000
+IDX,t=110,I=0.968866;0.967526;0.987526;0.996985,N=8;15;15;11,pilih=4
+UJI_HILANG kasus=1 lewati={5}
+TX seq=1076 arm=4 e=-0.06mJ n=499 k=0
+TX seq=1077 arm=4 e=-0.05mJ n=499 k=1
+TX seq=1078 arm=4 e=-0.05mJ n=499 k=2
+TX seq=1079 arm=4 e=-0.06mJ n=499 k=3
+TX seq=1080 arm=4 e=-0.06mJ n=499 k=4
+LEWATI seq=1081 indeks=5
+TX seq=1082 arm=4 e=-0.05mJ n=499 k=6
+TX seq=1083 arm=4 e=-0.05mJ n=499 k=7
+TX seq=1084 arm=4 e=-0.05mJ n=499 k=8
+TX seq=1085 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=9 penanda=1076
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=110,arm=4,r=0.900000
+IDX,t=111,I=0.968866;0.967526;0.989630;0.994338,N=8;15;14;12,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=1086 arm=4 e=-0.05mJ n=499 k=0
+TX seq=1087 arm=4 e=-0.06mJ n=499 k=1
+TX seq=1088 arm=4 e=-0.06mJ n=499 k=2
+TX seq=1089 arm=4 e=-0.05mJ n=499 k=3
+LEWATI seq=1090 indeks=4
+LEWATI seq=1091 indeks=5
+TX seq=1092 arm=4 e=-0.05mJ n=499 k=6
+TX seq=1093 arm=4 e=-0.06mJ n=499 k=7
+TX seq=1094 arm=4 e=-0.05mJ n=499 k=8
+TX seq=1095 arm=4 e=-0.05mJ n=499 k=9
+ACK_TERIMA n=8 penanda=1086
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=111,arm=4,r=0.800000
+IDX,t=112,I=0.968866;0.967526;0.984201;0.984202,N=8;15;13;13,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=1096 arm=4 e=-0.06mJ n=499 k=0
+TX seq=1097 arm=4 e=-0.05mJ n=499 k=1
+TX seq=1098 arm=4 e=-0.05mJ n=499 k=2
+TX seq=1099 arm=4 e=-0.05mJ n=499 k=3
+TX seq=1100 arm=4 e=-0.06mJ n=499 k=4
+TX seq=1101 arm=4 e=-0.05mJ n=499 k=5
+TX seq=1102 arm=4 e=-0.06mJ n=499 k=6
+TX seq=1103 arm=4 e=-0.06mJ n=499 k=7
+LEWATI seq=1104 indeks=8
+LEWATI seq=1105 indeks=9
+ACK_TERIMA n=8 penanda=1096
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=112,arm=4,r=0.800000
+IDX,t=113,I=0.968866;0.967526;0.986005;0.975344,N=8;15;12;14,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=1106 arm=3 e=-0.02mJ n=461 k=0
+TX seq=1107 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1108 arm=3 e=-0.04mJ n=461 k=2
+TX seq=1109 arm=3 e=-0.04mJ n=461 k=3
+TX seq=1110 arm=3 e=-0.03mJ n=461 k=4
+TX seq=1111 arm=3 e=-0.03mJ n=461 k=5
+TX seq=1112 arm=3 e=-0.03mJ n=461 k=6
+LEWATI seq=1113 indeks=7
+LEWATI seq=1114 indeks=8
+LEWATI seq=1115 indeks=9
+ACK_TERIMA n=7 penanda=1106
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=113,arm=3,r=0.700000
+IDX,t=114,I=0.968866;0.967526;0.977672;0.975344,N=8;15;12;14,pilih=3
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=1116 indeks=0
+TX seq=1117 arm=3 e=-0.02mJ n=461 k=1
+TX seq=1118 arm=3 e=-0.04mJ n=461 k=2
+TX seq=1119 arm=3 e=-0.03mJ n=461 k=3
+TX seq=1120 arm=3 e=-0.03mJ n=461 k=4
+TX seq=1121 arm=3 e=-0.03mJ n=461 k=5
+TX seq=1122 arm=3 e=-0.04mJ n=461 k=6
+TX seq=1123 arm=3 e=-0.03mJ n=461 k=7
+TX seq=1124 arm=3 e=-0.03mJ n=461 k=8
+TX seq=1125 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=9 penanda=1116
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=114,arm=3,r=0.900000
+IDX,t=115,I=0.968866;0.975344;0.976509;0.975344,N=8;14;13;14,pilih=3
+UJI_HILANG kasus=0 lewati={}
+TX seq=1126 arm=3 e=-0.04mJ n=461 k=0
+TX seq=1127 arm=3 e=-0.02mJ n=461 k=1
+TX seq=1128 arm=3 e=-0.03mJ n=461 k=2
+TX seq=1129 arm=3 e=-0.05mJ n=461 k=3
+TX seq=1130 arm=3 e=-0.04mJ n=461 k=4
+TX seq=1131 arm=3 e=-0.03mJ n=461 k=5
+TX seq=1132 arm=3 e=-0.02mJ n=461 k=6
+TX seq=1133 arm=3 e=-0.05mJ n=461 k=7
+TX seq=1134 arm=3 e=-0.02mJ n=461 k=8
+TX seq=1135 arm=3 e=-0.03mJ n=461 k=9
+ACK_TERIMA n=10 penanda=1126
+REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=115,arm=3,r=1.000000
+IDX,t=116,I=0.968866;0.975344;0.999586;0.975344,N=8;14;13;14,pilih=3
+UJI_HILANG kasus=1 lewati={5}
+TX seq=1136 arm=3 e=-0.04mJ n=461 k=0
+TX seq=1137 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1138 arm=3 e=-0.03mJ n=461 k=2
+TX seq=1139 arm=3 e=-0.03mJ n=461 k=3
+TX seq=1140 arm=3 e=-0.03mJ n=461 k=4
+LEWATI seq=1141 indeks=5
+TX seq=1142 arm=3 e=-0.03mJ n=461 k=6
+TX seq=1143 arm=3 e=-0.04mJ n=461 k=7
+TX seq=1144 arm=3 e=-0.04mJ n=461 k=8
+TX seq=1145 arm=3 e=-0.04mJ n=461 k=9
+ACK_TERIMA n=9 penanda=1136
+REWARD pdr=0.90 e_rata=-0.03mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=116,arm=3,r=0.900000
+IDX,t=117,I=0.968866;0.975344;0.996773;0.976509,N=8;14;14;13,pilih=3
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=1146 arm=3 e=-0.03mJ n=461 k=0
+TX seq=1147 arm=3 e=-0.02mJ n=461 k=1
+TX seq=1148 arm=3 e=-0.03mJ n=461 k=2
+TX seq=1149 arm=3 e=-0.03mJ n=461 k=3
+LEWATI seq=1150 indeks=4
+LEWATI seq=1151 indeks=5
+TX seq=1152 arm=3 e=-0.03mJ n=461 k=6
+TX seq=1153 arm=3 e=-0.04mJ n=461 k=7
+TX seq=1154 arm=3 e=-0.04mJ n=461 k=8
+TX seq=1155 arm=3 e=-0.02mJ n=461 k=9
+ACK_TERIMA n=8 penanda=1146
+REWARD pdr=0.80 e_rata=-0.03mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=117,arm=3,r=0.800000
+IDX,t=118,I=0.968866;0.975344;0.987526;0.969339,N=8;14;15;12,pilih=3
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=1156 arm=3 e=-0.03mJ n=461 k=0
+TX seq=1157 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1158 arm=3 e=-0.02mJ n=461 k=2
+TX seq=1159 arm=3 e=-0.03mJ n=461 k=3
+TX seq=1160 arm=3 e=-0.03mJ n=461 k=4
+TX seq=1161 arm=3 e=-0.04mJ n=461 k=5
+TX seq=1162 arm=3 e=-0.04mJ n=461 k=6
+TX seq=1163 arm=3 e=-0.02mJ n=461 k=7
+LEWATI seq=1164 indeks=8
+LEWATI seq=1165 indeks=9
+ACK_TERIMA n=8 penanda=1156
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-56
+UPD,t=118,arm=3,r=0.800000
+IDX,t=119,I=0.967162;0.975344;0.979317;0.969339,N=7;14;16;12,pilih=3
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=1166 arm=3 e=-0.03mJ n=461 k=0
+TX seq=1167 arm=3 e=-0.03mJ n=461 k=1
+TX seq=1168 arm=3 e=-0.03mJ n=461 k=2
+TX seq=1169 arm=3 e=-0.04mJ n=461 k=3
+TX seq=1170 arm=3 e=-0.04mJ n=461 k=4
+TX seq=1171 arm=3 e=-0.04mJ n=461 k=5
+TX seq=1172 arm=3 e=-0.03mJ n=461 k=6
+LEWATI seq=1173 indeks=7
+LEWATI seq=1174 indeks=8
+LEWATI seq=1175 indeks=9
+ACK_TERIMA n=7 penanda=1166
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=119,arm=3,r=0.700000
+IDX,t=120,I=0.980555;0.975344;0.966089;0.969339,N=6;14;17;12,pilih=1
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=1176 indeks=0
+TX seq=1177 arm=1 e=-0.03mJ n=385 k=1
+TX seq=1178 arm=1 e=-0.03mJ n=385 k=2
+TX seq=1179 arm=1 e=-0.02mJ n=385 k=3
+TX seq=1180 arm=1 e=-0.02mJ n=385 k=4
+TX seq=1181 arm=1 e=-0.02mJ n=385 k=5
+TX seq=1182 arm=1 e=-0.02mJ n=385 k=6
+TX seq=1183 arm=1 e=-0.03mJ n=385 k=7
+TX seq=1184 arm=1 e=-0.03mJ n=385 k=8
+TX seq=1185 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=9 penanda=1176
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-58
+UPD,t=120,arm=1,r=0.900000
+IDX,t=121,I=0.981447;0.975344;0.966089;0.978803,N=7;14;17;11,pilih=1
+UJI_HILANG kasus=0 lewati={}
+TX seq=1186 arm=1 e=-0.02mJ n=385 k=0
+TX seq=1187 arm=1 e=-0.01mJ n=385 k=1
+TX seq=1188 arm=1 e=-0.02mJ n=385 k=2
+TX seq=1189 arm=1 e=-0.02mJ n=385 k=3
+TX seq=1190 arm=1 e=-0.02mJ n=385 k=4
+TX seq=1191 arm=1 e=-0.03mJ n=385 k=5
+TX seq=1192 arm=1 e=-0.02mJ n=385 k=6
+TX seq=1193 arm=1 e=-0.02mJ n=385 k=7
+TX seq=1194 arm=1 e=-0.03mJ n=385 k=8
+TX seq=1195 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=10 penanda=1186
+REWARD pdr=1.00 e_rata=-0.02mJ e_norm=0.000 r=1.000 rssi=-58
+UPD,t=121,arm=1,r=1.000000
+IDX,t=122,I=1.024305;0.975344;0.966089;0.978803,N=7;14;17;11,pilih=1
+UJI_HILANG kasus=1 lewati={5}
+TX seq=1196 arm=1 e=-0.03mJ n=385 k=0
+TX seq=1197 arm=1 e=-0.03mJ n=385 k=1
+TX seq=1198 arm=1 e=-0.02mJ n=385 k=2
+TX seq=1199 arm=1 e=-0.02mJ n=385 k=3
+TX seq=1200 arm=1 e=-0.03mJ n=385 k=4
+LEWATI seq=1201 indeks=5
+TX seq=1202 arm=1 e=-0.02mJ n=385 k=6
+TX seq=1203 arm=1 e=-0.02mJ n=385 k=7
+TX seq=1204 arm=1 e=-0.04mJ n=385 k=8
+TX seq=1205 arm=1 e=-0.03mJ n=385 k=9
+ACK_TERIMA n=9 penanda=1196
+REWARD pdr=0.90 e_rata=-0.02mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=122,arm=1,r=0.900000
+IDX,t=123,I=1.018865;0.975344;0.966089;0.979858,N=8;14;17;10,pilih=1
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=1206 arm=1 e=-0.01mJ n=385 k=0
+TX seq=1207 arm=1 e=-0.02mJ n=385 k=1
+TX seq=1208 arm=1 e=-0.01mJ n=385 k=2
+TX seq=1209 arm=1 e=-0.02mJ n=385 k=3
+LEWATI seq=1210 indeks=4
+LEWATI seq=1211 indeks=5
+TX seq=1212 arm=1 e=-0.02mJ n=385 k=6
+TX seq=1213 arm=1 e=-0.02mJ n=385 k=7
+TX seq=1214 arm=1 e=-0.03mJ n=385 k=8
+TX seq=1215 arm=1 e=-0.02mJ n=385 k=9
+ACK_TERIMA n=8 penanda=1206
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=123,arm=1,r=0.800000
+IDX,t=124,I=1.002978;0.975344;0.960567;0.979858,N=9;14;16;10,pilih=1
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=1216 arm=1 e=-0.03mJ n=385 k=0
+TX seq=1217 arm=1 e=-0.03mJ n=385 k=1
+TX seq=1218 arm=1 e=-0.03mJ n=385 k=2
+TX seq=1219 arm=1 e=-0.03mJ n=385 k=3
+TX seq=1220 arm=1 e=-0.02mJ n=385 k=4
+TX seq=1221 arm=1 e=-0.02mJ n=385 k=5
+TX seq=1222 arm=1 e=-0.01mJ n=385 k=6
+TX seq=1223 arm=1 e=-0.02mJ n=385 k=7
+LEWATI seq=1224 indeks=8
+LEWATI seq=1225 indeks=9
+ACK_TERIMA n=8 penanda=1216
+REWARD pdr=0.80 e_rata=-0.02mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=124,arm=1,r=0.800000
+IDX,t=125,I=0.989858;0.975344;0.960567;0.980756,N=10;14;16;9,pilih=1
+UJI_HILANG kasus=4 lewati={7,8,9}
+TX seq=1226 arm=1 e=-0.03mJ n=385 k=0
+TX seq=1227 arm=1 e=-0.03mJ n=385 k=1
+TX seq=1228 arm=1 e=-0.02mJ n=385 k=2
+TX seq=1229 arm=1 e=-0.04mJ n=385 k=3
+TX seq=1230 arm=1 e=-0.03mJ n=385 k=4
+TX seq=1231 arm=1 e=-0.03mJ n=385 k=5
+TX seq=1232 arm=1 e=-0.02mJ n=385 k=6
+LEWATI seq=1233 indeks=7
+LEWATI seq=1234 indeks=8
+LEWATI seq=1235 indeks=9
+ACK_TERIMA n=7 penanda=1226
+REWARD pdr=0.70 e_rata=-0.02mJ e_norm=0.000 r=0.700 rssi=-57
+UPD,t=125,arm=1,r=0.700000
+IDX,t=126,I=0.969712;0.975344;0.960567;0.993865,N=11;14;16;8,pilih=4
+UJI_HILANG kasus=5 lewati={0}
+LEWATI seq=1236 indeks=0
+TX seq=1237 arm=4 e=-0.05mJ n=499 k=1
+TX seq=1238 arm=4 e=-0.04mJ n=499 k=2
+TX seq=1239 arm=4 e=-0.05mJ n=499 k=3
+TX seq=1240 arm=4 e=-0.05mJ n=499 k=4
+TX seq=1241 arm=4 e=-0.04mJ n=499 k=5
+TX seq=1242 arm=4 e=-0.06mJ n=499 k=6
+TX seq=1243 arm=4 e=-0.04mJ n=499 k=7
+TX seq=1244 arm=4 e=-0.05mJ n=499 k=8
+TX seq=1245 arm=4 e=-0.07mJ n=499 k=9
+ACK_TERIMA n=9 penanda=1236
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=126,arm=4,r=0.900000
+IDX,t=127,I=0.969712;0.975344;0.960567;1.006365,N=11;14;16;8,pilih=4
+UJI_HILANG kasus=0 lewati={}
+TX seq=1246 arm=4 e=-0.04mJ n=499 k=0
+TX seq=1247 arm=4 e=-0.06mJ n=499 k=1
+TX seq=1248 arm=4 e=-0.06mJ n=499 k=2
+TX seq=1249 arm=4 e=-0.07mJ n=499 k=3
+TX seq=1250 arm=4 e=-0.05mJ n=499 k=4
+TX seq=1251 arm=4 e=-0.06mJ n=499 k=5
+TX seq=1252 arm=4 e=-0.04mJ n=499 k=6
+TX seq=1253 arm=4 e=-0.05mJ n=499 k=7
+TX seq=1254 arm=4 e=-0.05mJ n=499 k=8
+TX seq=1255 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=10 penanda=1246
+REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-57
+UPD,t=127,arm=4,r=1.000000
+IDX,t=128,I=0.969712;0.975344;0.974193;1.014089,N=11;14;15;9,pilih=4
+UJI_HILANG kasus=1 lewati={5}
+TX seq=1256 arm=4 e=-0.05mJ n=499 k=0
+TX seq=1257 arm=4 e=-0.05mJ n=499 k=1
+TX seq=1258 arm=4 e=-0.05mJ n=499 k=2
+TX seq=1259 arm=4 e=-0.06mJ n=499 k=3
+TX seq=1260 arm=4 e=-0.04mJ n=499 k=4
+LEWATI seq=1261 indeks=5
+TX seq=1262 arm=4 e=-0.05mJ n=499 k=6
+TX seq=1263 arm=4 e=-0.05mJ n=499 k=7
+TX seq=1264 arm=4 e=-0.05mJ n=499 k=8
+TX seq=1265 arm=4 e=-0.06mJ n=499 k=9
+ACK_TERIMA n=9 penanda=1256
+REWARD pdr=0.90 e_rata=-0.05mJ e_norm=0.000 r=0.900 rssi=-57
+UPD,t=128,arm=4,r=0.900000
+IDX,t=129,I=0.969712;0.976509;0.974193;1.009858,N=11;13;15;10,pilih=4
+UJI_HILANG kasus=2 lewati={4,5}
+TX seq=1266 arm=4 e=-0.06mJ n=499 k=0
+TX seq=1267 arm=4 e=-0.03mJ n=499 k=1
+TX seq=1268 arm=4 e=-0.05mJ n=499 k=2
+TX seq=1269 arm=4 e=-0.04mJ n=499 k=3
+LEWATI seq=1270 indeks=4
+LEWATI seq=1271 indeks=5
+TX seq=1272 arm=4 e=-0.05mJ n=499 k=6
+TX seq=1273 arm=4 e=-0.05mJ n=499 k=7
+TX seq=1274 arm=4 e=-0.04mJ n=499 k=8
+TX seq=1275 arm=4 e=-0.04mJ n=499 k=9
+ACK_TERIMA n=8 penanda=1266
+REWARD pdr=0.80 e_rata=-0.04mJ e_norm=0.000 r=0.800 rssi=-57
+UPD,t=129,arm=4,r=0.800000
+IDX,t=130,I=0.969712;0.969338;0.974193;0.996985,N=11;12;15;11,pilih=4
+UJI_HILANG kasus=3 lewati={8,9}
+TX seq=1276 arm=4 e=-0.04mJ n=499 k=0
+TX seq=1277 arm=4 e=-0.06mJ n=499 k=1
+TX seq=1278 arm=4 e=-0.04mJ n=499 k=2
+TX seq=1279 arm=4 e=-0.05mJ n=499 k=3
+TX seq=1280 arm=4 e=-0.06mJ n=499 k=4
+TX seq=1281 arm=4 e=-0.04mJ n=499 k=5
+CONTACT_WINDOW keluar: timeout_window
+COOLDOWN sisa 60s
+# rekam selesai 2026-11-21 20:56:40 baris=2026

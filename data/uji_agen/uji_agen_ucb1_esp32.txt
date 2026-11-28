@@ -1,0 +1,3 @@
+# uji_agen, mode UCB1, xi=0.50
+LOLOS K7 UCB1 t=5, pilih Arm 2           t=6 I=1.034318;1.297061;1.197061;1.097061 pilih=2 (harap 2)
+# HASIL lolos=1 gagal=0

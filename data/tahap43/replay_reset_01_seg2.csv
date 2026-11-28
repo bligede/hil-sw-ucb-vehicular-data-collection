@@ -1,0 +1,10 @@
+siklus_node,seq_awal,jenis,arm_node,n_ack,pdr,e_rata_mJ,reward,arm_replay_per_paket,cocok_per_paket,margin_per_paket,arm_replay_per_siklus,cocok_per_siklus
+0,0,reward,1,10,1.0,47.4,0.4941,1,Ya,,1,Ya
+1,10,reward,2,10,1.0,52.34,0.4414,2,Ya,,2,Ya
+2,20,reward,3,10,1.0,67.27,0.2821,3,Ya,,3,Ya
+3,30,reward,4,10,1.0,92.85,0.0091,4,Ya,,4,Ya
+4,40,reward,1,10,1.0,47.08,0.4975,1,Ya,0.0527,1,Ya
+5,50,reward,2,10,1.0,52.36,0.4412,2,Ya,0.1593,2,Ya
+6,60,reward,1,10,1.0,47.08,0.4975,3,Tidak,0.0759,1,Ya
+7,70,reward,3,10,1.0,67.25,0.2823,3,Ya,0.1304,3,Ya
+8,80,akhir,2,,,52.3,,2,Ya,0.0732,2,Ya

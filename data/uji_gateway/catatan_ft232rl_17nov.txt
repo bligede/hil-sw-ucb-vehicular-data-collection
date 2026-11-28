@@ -1,0 +1,22 @@
+Pemeriksaan ulang adaptor FT232RL lama (dianggap mati 15 Nov 2026 malam), 17 Nov 2026 22:04.
+
+Riwayat: 15 Nov terdeteksi di USB-C lewat OTG (COM4, VID 0403:6001, seri A50285BIA); 15 Nov malam tidak
+terdeteksi di port dan kabel mana pun.
+17 Nov: dicolok lagi bersama CP2102, terdeteksi: "USB Serial Port (COM4)", USB\VID_0403&PID_6001\A50285BI,
+lokasi Port_#0001.Hub_#0002 (root hub 5&256bc450; CP2102 di Port_#0002 hub yang sama). Keduanya tampil
+bersamaan tanpa bentrok nomor COM (COM4 dan COM11).
+
+Uji loopback (jumper TX-RX, jumper tegangan 3,3 V; tidak ada pin lain tersambung), 20 blok acak 256 bait:
+  9600 20/20, 115200 20/20, 460800 20/20, 921600 20/20; baris teks kembali utuh.
+Kesimpulan: modul berfungsi saat ini. Sebab tidak terdeteksi pada 15 Nov malam belum diketahui
+(modul, kabel, atau port), jadi keandalannya untuk rekaman panjang belum terbukti.
+
+Usulan pemakaian: FT232RL untuk log node (RXD-TX0 node, GND-GND; VCC tidak disambung), CP2102 untuk
+gateway (catatan_uji_w_rx0_01.txt). Sebelum rekaman resmi, keduanya dijalankan bersamaan selama satu uji
+panjang untuk membuktikan keandalan.
+
+Tambahan 17 Nov sekitar 22:15: sesudah RXD dan GND FT232RL disambung ke node (saklar node mati), COM4 hilang.
+Windows tidak melihat perangkat sama sekali (bukan perangkat gagal/Code 43); CP2102 di COM11 tetap normal.
+Kabel ke node dilepas dan modul dicolok lagi: tetap tidak terdeteksi. Sambungan sudah diperiksa operator,
+tidak ada yang salah. Sama dengan kejadian 15 Nov malam.
+Kesimpulan: FT232RL ini (atau kabel mini-USB-nya) TIDAK ANDAL; tidak dipakai untuk rekaman resmi.

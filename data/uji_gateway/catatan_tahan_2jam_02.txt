@@ -1,0 +1,33 @@
+Uji tahan 2 jam gateway 1.4, ulangan (arahan Pembimbing I 15 Nov 2026 butir 8, pelengkap; sebab reset
+uji_node_macet_01 sudah dijelaskan di data/tahap43/catatan_reset_macet_01.txt). 17 Nov 2026 19:08:56-21:08:57.
+
+Mengapa diulang: ulangan pertama (catatan_tahan_2jam_01.txt) membuktikan gateway tidak reset (ID window di LCD),
+tetapi log serialnya hanya 77 s karena sambungan data USB gateway-laptop hilang.
+
+Susunan (berbeda dari ulangan 01):
+- gateway-1.4 (1c68c229, verify_flash OK 16 Nov 21:49), rangkaian lengkap, dicatu CHARGER HP lewat USB ESP32
+  (tidak tersambung ke laptop);
+- log gateway dibaca lewat modul CP2102 Ichibot (catatan_cp2102_17nov.txt) di port USB-A laptop, COM11:
+  RXD modul ke TX0 ESP32 gateway, GND ke GND; TXD, 3V3, +5V modul tidak disambung;
+- karena laptop tidak dapat mengirim perintah, ID window tidak diset (baris DATA bertanda BELUM-DISET);
+  siklus tetap diproses seperti biasa (ID window hanya memengaruhi lampu indikator);
+- node-1.2 (aa327ab7) dari baterai, sekitar 1,5 m; gateway dinyalakan sekitar 19:08.
+Perekam: tools/rekam.py --gateway COM11 --detik 7200 --awalan data/uji_gateway/tahan_2jam_02.
+Data: tahan_2jam_02_gateway.csv. Pemeriksaan tengah jalan 20:24 (hanya membaca berkas): lengkap.
+
+Hasil:
+- Log lengkap: ts_ms gateway 51900 sampai 7252090, tepat 120,00 menit, sama dengan lama perekaman.
+- ts_ms tidak pernah turun (0 dari 11484 baris).
+- GATEWAY_BOOT 0, rst 0, FATAL 0, TOLAK 0, RADIO_REINIT 0. Tidak ada baris rusak atau baris asing.
+- 10433 DATA, 1051 ACK. seq node 56 sampai 10492; 4 paket hilang (679, 9488, 9596, 9851), PDR 99,96 %.
+- ACK berisi 10 paket: 1023; berisi 9: 4 (cocok dengan 4 paket hilang); berisi 6-8: 24, masing-masing
+  tepat sebelum celah tidur node.
+- 24 celah 59,9-60,0 s, kira-kira tiap 5 menit: tidur node T_SLEEP_S = 60 s (nilai Panduan HIL 2.5),
+  bukan gangguan; seq bersambung sesudahnya.
+- vbatt node 4,00 V ke 3,93 V. Arm dipilih: 1 = 7905, 2 = 1707, 3 = 407, 4 = 414 paket.
+
+Kesimpulan: LULUS. Gateway 1.4 berjalan 2 jam dengan siklus aktif tanpa satu pun menyala ulang, dengan log
+serial lengkap. Modul CP2102 di port USB-A laptop merekam 2 jam tanpa putus.
+Dibandingkan dengan ulangan 01, sambungan yang berbeda adalah catu gateway (charger HP, bukan USB laptop) dan
+jalur log (CP2102 di USB-A, bukan USB papan gateway lewat OTG di USB-C). Mana yang menyebabkan putusnya
+ulangan 01 belum dapat dipastikan dari dua uji ini.

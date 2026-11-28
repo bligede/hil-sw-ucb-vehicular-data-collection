@@ -1,0 +1,2 @@
+id_window,skenario,kecepatan_kmj,jarak_m,metode,n_siklus,siklus_tanpa_ack,blok_hilang,arm_dominan,siklus_arm1,siklus_arm2,siklus_arm3,siklus_arm4,n_tx,n_ack,pdr,e_total_mJ,reward_rata,vbatt_awal,vbatt_min,vbatt_akhir,valid
+TAHAP43_5M_01,TAHAP43_5M_01,,,SW-UCB,49,1,0,1,36,10,1,2,490,467,0.9531,23852.3,0.4231,4.03,4.02,4.03,Ya

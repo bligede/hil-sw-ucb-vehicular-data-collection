@@ -1,0 +1,10 @@
+# uji_agen, mode SW-UCB, xi=0.05
+LOLOS K1a semua N=0, pilih Arm 1         t=1 I=inf;inf;inf;inf pilih=1 (harap 1)
+LOLOS K2 t=1 tanpa bonus, pilih Arm 2    t=2 I=0.500000;inf;inf;inf pilih=2 (harap 2)
+LOLOS K1b t=4, N=1 semua, pilih Arm 1    t=5 I=0.763277;0.663277;0.563277;0.463277 pilih=1 (harap 1)
+LOLOS K3 Arm 2 keluar window, N=0        t=7 I=0.626864;inf;inf;inf pilih=2 (harap 2)
+LOLOS K4 artefak -1 keluar window        t=8 I=0.783676;0.683676;0.500589;0.483676 pilih=1 (harap 1)
+LOLOS K5 siklus tanpa reward geser t     t=7 I=0.783676;0.683676;0.583676;0.483676 pilih=1 (harap 1)
+LOLOS K6a W=50, t=50, Arm 2 masih di window t=51 I=0.553181;0.000268;inf;inf pilih=3 (harap 3)
+LOLOS K6b W=50, t=51, Arm 2 keluar window t=52 I=0.552546;inf;inf;inf pilih=2 (harap 2)
+# HASIL lolos=8 gagal=0

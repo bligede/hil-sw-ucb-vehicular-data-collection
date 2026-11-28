@@ -1,0 +1,27 @@
+Uji tanpa-reset gateway 1.4 (arahan Pembimbing I 15 Nov 2026 butir 7 / A.2), 16 Nov 2026 21:56-21:58.
+
+Firmware:
+- gateway-1.4 (data/build/gateway-1.4_firmware.bin, sha256 1c68c229...) ditulis 21:49, verify_flash OK
+  (flash_verify_gateway14_16nov.txt). ESP32 di-flash sendirian, lalu dipasang ke rangkaian.
+- node-1.2-swucb_xi005 (data/build/node-1.2-swucb_xi005_firmware.bin, sha256 aa327ab7...) ditulis 21:51,
+  verify_flash OK (flash_verify_node12_16nov.txt).
+Susunan: gateway rangkaian lengkap dicatu USB laptop (USB-C lewat adaptor OTG, tanpa charger); node dari
+baterai, sekitar 1,5 m; siklus berjalan (jumlah paket di LCD naik) sebelum uji dimulai.
+Program: tools/uji_buka_port.py, port dibuka dengan buka_tanpa_reset (sama dengan rekam.py).
+Data: uji_port_01.csv.
+
+Urutan: buka 1 21:56:08 (kirim W TAHAP43_UJI_PORT_01) - tutup 21:56:16 - buka 2 21:56:21 - tutup 21:56:29 -
+buka 3 21:56:34 - tutup 21:56:42 - buka 4 21:56:47 - tutup 21:56:55 - buka 5 21:57:00 (90 s, lalu S) -
+tutup 21:58:34. Empat kali tutup-buka terjadi di tengah siklus.
+
+Hasil:
+- GATEWAY_BOOT atau baris rst: sesudah pembukaan pertama: 0
+- ts_ms gateway naik terus di 251 baris DATA/ACK (123154 ms sampai 268083 ms), tidak pernah turun
+- DATA per pembukaan: 15, 15, 15, 14, 169; ACK di setiap blok
+- seq node bersambung melintasi tiap tutup-buka (73->83, 97->107, 121->132, 145->155); paket saat port
+  tertutup diterima gateway tetapi tidak tercetak ke laptop
+- TOLAK 0, RADIO_REINIT 0
+Kesimpulan: LULUS. Membuka dan menutup port gateway 1.4 empat kali saat siklus berjalan tidak mereset gateway.
+
+Catatan: pengendali USB laptop tetap OK dengan gateway 1.4 (tanpa WiFi) di port laptop.
+Sesudah uji ini dimulai uji tahan 2 jam (tahan_2jam_01_gateway.csv, mulai 22:01:42).

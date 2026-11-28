@@ -1,0 +1,23 @@
+Penjelasan reset gateway pada rekaman uji_node_macet_01 (1 Nov 2026 ~22:48), arahan Pembimbing I
+15 Nov 2026 butir 8 (A.2). Analisis 16 Nov 2026.
+
+Kesimpulan: reset itu disengaja oleh skrip uji yang merekam rekaman tersebut, bukan gangguan catu atau SPI.
+
+Bukti:
+1. Skrip tools/uji_node_macet.py (diarsipkan ke repo 16 Nov, commit 5264aa3, isi sama dengan salinan kerja
+   yang dijalankan 1 Nov) membuka port gateway (COM11) dan node (COM5) tanpa reset, menunggu sampai
+   rekaman gateway memuat sedikitnya 15 baris DATA, lalu menjalankan g.rts = True (EN gateway rendah)
+   selama 30 s, g.rts = False, dan merekam 5 menit lagi. Tujuannya: memeriksa apakah node pulih
+   sesudah gateway mati di tengah window.
+2. Log gateway uji_node_macet_01_gateway.csv:
+   - 16 baris DATA sebelum reset (ambang skrip: 15), terakhir ts 1934454 ms, seq 62, arm 3;
+   - lalu "rst:0x1 (POWERON_RESET)" dan "# GATEWAY_BOOT sebab=1" (ESP32 mencatat reset lewat pin EN
+     sebagai POWERON);
+   - sesudah menyala: id_window BELUM-DISET (memori gateway hilang), 432 baris DATA.
+3. Log node uji_node_macet_01_node.txt: "ACK timeout -> penalti, keluar contact window", 6 kali bangun
+   dari deep sleep (~30 s), lalu "CONTACT_WINDOW masuk" lagi. Sesuai dengan gateway mati sekitar 30 s.
+4. Dokumen "Temuan Tambahan Pengujian 1 November 2026" (belum terkirim) menulis kejadian yang sama:
+   gateway ditahan reset 30 detik di tengah window, gateway menerima 432 paket dalam 5 menit sesudahnya.
+
+Catatan: kejadian ini tidak boleh dihitung sebagai kegagalan radio atau catu gateway. Kejadian lain yang
+tetap terbuka: gangguan radio gateway 1 Nov dan "LoRa gagal init" 14 Nov (sebelum RA-02 disolder ulang).

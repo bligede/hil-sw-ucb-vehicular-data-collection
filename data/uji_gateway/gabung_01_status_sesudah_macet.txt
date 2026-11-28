@@ -1,0 +1,5 @@
+# S dikirim 2026-11-18 20:47:31 sesudah siklus macet (perekaman dihentikan)
+# id_window=TAHAP43_UJI_GABUNG_01 total=252 jendela_berjalan=0 seq_awal=250 tolak=0 radio_reinit=0
+# unggah Sheets nonaktif (build tanpa -DUNGGAH_SHEETS)
+# lcd alamat=0x27
+# biled: LoRa=26/25 3k-GND [mati GPIO=0/0] Sheets=32/27 3k-GND [mati GPIO=0/0]

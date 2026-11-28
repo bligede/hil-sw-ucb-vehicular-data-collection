@@ -1,0 +1,1057 @@
+    0.3 | =====================================================
+    0.3 |   Node sensor  node-1.0-swucb
+    0.3 | =====================================================
+    0.3 |   mode=SW-UCB (jendela W, Persamaan 2.5-2.6)
+    0.3 |   W=50  xi=0.50  alpha=1.00  beta=1.00
+    0.3 |   E_maks=93.7 mJ  (terukur Tahap 4.1)
+    0.4 |   RSSI detect=-100 exit=-105  (DEFAULT - belum dikalibrasi)
+    0.4 |   scan=1200ms sleep=3s jeda_paket=500ms
+    0.4 |   timeout_window=240000ms cooldown=60000ms
+    0.4 |   ADXL345 offset OFS x=0 y=0 z=-114 (15,6 mg/LSB)
+    0.4 |   cuplik_saat_tx=1  ack_tiap=10 paket
+    0.4 |   Arm 1: TP=5 dBm CR=4/5
+    0.4 |   Arm 2: TP=10 dBm CR=4/5
+    0.4 |   Arm 3: TP=14 dBm CR=4/7
+    0.4 |   Arm 4: TP=20 dBm CR=4/8
+    0.4 |   PERINGATAN: threshold RSSI belum dikalibrasi (Tahap 4.5).
+    0.4 | =====================================================
+    0.4 | RTC RAM kosong atau rusak -> reset keadaan agen
+    4.6 | ets Jun  8 2016 00:22:57
+    4.6 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    4.6 | configsip: 0, SPIWP:0xee
+    4.6 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    4.6 | mode:DIO, clock div:2
+    4.6 | load:0x3fff0030,len:1184
+    4.6 | load:0x40078000,len:13232
+    4.6 | load:0x40080400,len:3028
+    4.6 | entry 0x400805e4
+    4.9 | Bangun: t=0 seq=0 vbatt=4.04V
+    9.1 | ets Jun  8 2016 00:22:57
+    9.1 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+    9.1 | configsip: 0, SPIWP:0xee
+    9.1 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+    9.1 | mode:DIO, clock div:2
+    9.1 | load:0x3fff0030,len:1184
+    9.1 | load:0x40078000,len:13232
+    9.1 | load:0x40080400,len:3028
+    9.1 | entry 0x400805e4
+    9.4 | Bangun: t=0 seq=0 vbatt=4.04V
+   13.6 | ets Jun  8 2016 00:22:57
+   13.6 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   13.6 | configsip: 0, SPIWP:0xee
+   13.6 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   13.6 | mode:DIO, clock div:2
+   13.6 | load:0x3fff0030,len:1184
+   13.6 | load:0x40078000,len:13232
+   13.6 | load:0x40080400,len:3028
+   13.6 | entry 0x400805e4
+   13.9 | Bangun: t=0 seq=0 vbatt=4.04V
+   18.1 | ets Jun  8 2016 00:22:57
+   18.1 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   18.1 | configsip: 0, SPIWP:0xee
+   18.1 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   18.1 | mode:DIO, clock div:2
+   18.1 | load:0x3fff0030,len:1184
+   18.1 | load:0x40078000,len:13232
+   18.1 | load:0x40080400,len:3028
+   18.1 | entry 0x400805e4
+   18.4 | Bangun: t=0 seq=0 vbatt=4.04V
+   22.6 | ets Jun  8 2016 00:22:57
+   22.6 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   22.6 | configsip: 0, SPIWP:0xee
+   22.6 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   22.6 | mode:DIO, clock div:2
+   22.6 | load:0x3fff0030,len:1184
+   22.6 | load:0x40078000,len:13232
+   22.6 | load:0x40080400,len:3028
+   22.6 | entry 0x400805e4
+   22.9 | Bangun: t=0 seq=0 vbatt=4.04V
+   27.1 | ets Jun  8 2016 00:22:57
+   27.1 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+   27.1 | configsip: 0, SPIWP:0xee
+   27.1 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+   27.1 | mode:DIO, clock div:2
+   27.2 | load:0x3fff0030,len:1184
+   27.2 | load:0x40078000,len:13232
+   27.2 | load:0x40080400,len:3028
+   27.2 | entry 0x400805e4
+   27.5 | Bangun: t=0 seq=0 vbatt=4.04V
+   28.7 | CONTACT_WINDOW masuk rssi=-19 t=0
+   28.7 | TX seq=0 arm=1 e=-0.05mJ n=401
+   29.3 | TX seq=1 arm=1 e=-0.04mJ n=401
+   29.9 | TX seq=2 arm=1 e=-0.05mJ n=401
+   30.5 | TX seq=3 arm=1 e=-0.03mJ n=401
+   31.1 | TX seq=4 arm=1 e=-0.03mJ n=401
+   31.7 | TX seq=5 arm=1 e=-0.05mJ n=401
+   32.3 | TX seq=6 arm=1 e=-0.05mJ n=401
+   32.8 | TX seq=7 arm=1 e=-0.03mJ n=401
+   33.4 | TX seq=8 arm=1 e=-0.05mJ n=401
+   34.0 | TX seq=9 arm=1 e=-0.06mJ n=401
+   34.1 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-29
+   34.2 | TX seq=10 arm=2 e=-0.05mJ n=401
+   34.8 | TX seq=11 arm=2 e=-0.06mJ n=401
+   35.4 | TX seq=12 arm=2 e=-0.06mJ n=401
+   36.0 | TX seq=13 arm=2 e=-0.05mJ n=401
+   36.5 | TX seq=14 arm=2 e=-0.06mJ n=401
+   37.1 | TX seq=15 arm=2 e=-0.04mJ n=401
+   37.7 | TX seq=16 arm=2 e=-0.05mJ n=401
+   38.3 | TX seq=17 arm=2 e=-0.05mJ n=401
+   38.9 | TX seq=18 arm=2 e=-0.06mJ n=401
+   39.5 | TX seq=19 arm=2 e=-0.03mJ n=401
+   39.6 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-32
+   39.7 | TX seq=20 arm=3 e=-0.08mJ n=480
+   40.3 | TX seq=21 arm=3 e=-0.09mJ n=480
+   40.9 | TX seq=22 arm=3 e=-0.10mJ n=480
+   41.5 | TX seq=23 arm=3 e=-0.10mJ n=480
+   42.1 | TX seq=24 arm=3 e=-0.11mJ n=480
+   42.7 | TX seq=25 arm=3 e=-0.08mJ n=480
+   43.3 | TX seq=26 arm=3 e=-0.13mJ n=480
+   43.9 | TX seq=27 arm=3 e=-0.09mJ n=480
+   44.5 | TX seq=28 arm=3 e=-0.11mJ n=480
+   45.1 | TX seq=29 arm=3 e=0.10mJ n=480
+   45.2 | REWARD pdr=1.00 e_rata=-0.08mJ e_norm=0.000 r=1.000 rssi=-58
+   45.3 | TX seq=30 arm=4 e=0.34mJ n=519
+   45.9 | TX seq=31 arm=4 e=0.31mJ n=519
+   46.5 | TX seq=32 arm=4 e=0.45mJ n=519
+   47.1 | TX seq=33 arm=4 e=0.47mJ n=519
+   47.8 | TX seq=34 arm=4 e=-0.00mJ n=519
+   48.4 | TX seq=35 arm=4 e=0.09mJ n=520
+   49.0 | TX seq=36 arm=4 e=0.58mJ n=519
+   49.6 | TX seq=37 arm=4 e=0.10mJ n=519
+   50.2 | TX seq=38 arm=4 e=0.04mJ n=520
+   50.8 | TX seq=39 arm=4 e=-0.08mJ n=519
+   50.9 | REWARD pdr=1.00 e_rata=0.23mJ e_norm=0.002 r=0.998 rssi=-64
+   51.0 | TX seq=40 arm=1 e=-0.04mJ n=401
+   51.6 | TX seq=41 arm=1 e=-0.04mJ n=401
+   52.2 | TX seq=42 arm=1 e=-0.02mJ n=401
+   52.8 | TX seq=43 arm=1 e=-0.02mJ n=401
+   53.3 | TX seq=44 arm=1 e=-0.05mJ n=401
+   53.9 | TX seq=45 arm=1 e=-0.04mJ n=401
+   54.5 | TX seq=46 arm=1 e=-0.05mJ n=401
+   55.1 | TX seq=47 arm=1 e=-0.05mJ n=401
+   55.7 | TX seq=48 arm=1 e=-0.04mJ n=401
+   56.3 | TX seq=49 arm=1 e=-0.03mJ n=401
+   56.4 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-66
+   56.5 | TX seq=50 arm=2 e=-0.06mJ n=401
+   57.1 | TX seq=51 arm=2 e=-0.06mJ n=401
+   57.6 | TX seq=52 arm=2 e=-0.04mJ n=401
+   58.2 | TX seq=53 arm=2 e=-0.03mJ n=401
+   58.8 | TX seq=54 arm=2 e=-0.06mJ n=401
+   59.4 | TX seq=55 arm=2 e=-0.07mJ n=401
+   60.0 | TX seq=56 arm=2 e=-0.05mJ n=401
+   60.6 | TX seq=57 arm=2 e=-0.06mJ n=401
+   61.1 | TX seq=58 arm=2 e=-0.04mJ n=400
+   61.7 | TX seq=59 arm=2 e=-0.05mJ n=401
+   61.9 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-65
+   61.9 | TX seq=60 arm=3 e=-0.07mJ n=480
+   62.5 | TX seq=61 arm=3 e=-0.08mJ n=480
+   63.2 | TX seq=62 arm=3 e=-0.08mJ n=480
+   63.8 | TX seq=63 arm=3 e=-0.09mJ n=480
+   64.4 | TX seq=64 arm=3 e=-0.08mJ n=480
+   65.0 | TX seq=65 arm=3 e=-0.08mJ n=480
+   65.6 | TX seq=66 arm=3 e=-0.09mJ n=480
+   66.2 | TX seq=67 arm=3 e=-0.08mJ n=480
+   66.8 | TX seq=68 arm=3 e=-0.06mJ n=480
+   67.4 | TX seq=69 arm=3 e=-0.06mJ n=480
+   67.5 | REWARD pdr=1.00 e_rata=-0.08mJ e_norm=0.000 r=1.000 rssi=-68
+   67.6 | TX seq=70 arm=4 e=-0.15mJ n=520
+   68.2 | TX seq=71 arm=4 e=-0.15mJ n=519
+   68.8 | TX seq=72 arm=4 e=-0.16mJ n=519
+   69.4 | TX seq=73 arm=4 e=-0.14mJ n=519
+   70.0 | TX seq=74 arm=4 e=-0.15mJ n=519
+   70.6 | TX seq=75 arm=4 e=-0.14mJ n=520
+   71.2 | TX seq=76 arm=4 e=-0.15mJ n=519
+   71.8 | TX seq=77 arm=4 e=-0.17mJ n=519
+   72.5 | TX seq=78 arm=4 e=-0.19mJ n=520
+   73.1 | TX seq=79 arm=4 e=-0.17mJ n=519
+   73.2 | REWARD pdr=1.00 e_rata=-0.16mJ e_norm=0.000 r=1.000 rssi=-34
+   73.3 | TX seq=80 arm=1 e=-0.04mJ n=401
+   73.8 | TX seq=81 arm=1 e=-0.04mJ n=400
+   74.4 | TX seq=82 arm=1 e=-0.04mJ n=401
+   75.0 | TX seq=83 arm=1 e=-0.04mJ n=401
+   75.6 | TX seq=84 arm=1 e=-0.02mJ n=401
+   76.2 | TX seq=85 arm=1 e=-0.04mJ n=401
+   76.8 | TX seq=86 arm=1 e=-0.03mJ n=401
+   77.4 | TX seq=87 arm=1 e=-0.05mJ n=401
+   77.9 | TX seq=88 arm=1 e=-0.03mJ n=401
+   78.5 | TX seq=89 arm=1 e=-0.05mJ n=401
+   78.6 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-60
+   78.7 | TX seq=90 arm=2 e=-0.05mJ n=401
+   79.3 | TX seq=91 arm=2 e=-0.05mJ n=401
+   79.9 | TX seq=92 arm=2 e=-0.04mJ n=401
+   80.5 | TX seq=93 arm=2 e=-0.05mJ n=401
+   81.1 | TX seq=94 arm=2 e=-0.02mJ n=401
+   81.7 | TX seq=95 arm=2 e=-0.04mJ n=401
+   82.2 | TX seq=96 arm=2 e=-0.05mJ n=401
+   82.8 | TX seq=97 arm=2 e=-0.03mJ n=401
+   83.4 | TX seq=98 arm=2 e=-0.03mJ n=401
+   84.0 | TX seq=99 arm=2 e=-0.03mJ n=401
+   84.1 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+   84.2 | TX seq=100 arm=3 e=-0.03mJ n=480
+   84.8 | TX seq=101 arm=3 e=-0.02mJ n=480
+   85.4 | TX seq=102 arm=3 e=-0.04mJ n=480
+   86.0 | TX seq=103 arm=3 e=-0.02mJ n=480
+   86.6 | TX seq=104 arm=3 e=-0.03mJ n=480
+   87.2 | TX seq=105 arm=3 e=-0.01mJ n=480
+   87.8 | TX seq=106 arm=3 e=-0.03mJ n=481
+   88.4 | TX seq=107 arm=3 e=-0.02mJ n=480
+   89.0 | TX seq=108 arm=3 e=-0.04mJ n=480
+   89.6 | TX seq=109 arm=3 e=-0.03mJ n=480
+   89.7 | REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-59
+   89.8 | TX seq=110 arm=4 e=0.01mJ n=520
+   90.5 | TX seq=111 arm=4 e=-0.00mJ n=519
+   91.1 | TX seq=112 arm=4 e=0.02mJ n=520
+   91.7 | TX seq=113 arm=4 e=0.01mJ n=520
+   92.3 | TX seq=114 arm=4 e=0.01mJ n=520
+   92.9 | TX seq=115 arm=4 e=-0.00mJ n=519
+   93.5 | TX seq=116 arm=4 e=-0.00mJ n=520
+   94.1 | TX seq=117 arm=4 e=-0.02mJ n=519
+   94.7 | TX seq=118 arm=4 e=-0.01mJ n=519
+   95.3 | TX seq=119 arm=4 e=0.00mJ n=520
+   95.4 | REWARD pdr=1.00 e_rata=0.00mJ e_norm=0.000 r=1.000 rssi=-59
+   95.5 | TX seq=120 arm=1 e=-0.03mJ n=401
+   96.1 | TX seq=121 arm=1 e=-0.03mJ n=401
+   96.7 | TX seq=122 arm=1 e=-0.02mJ n=401
+   97.3 | TX seq=123 arm=1 e=-0.03mJ n=401
+   97.9 | TX seq=124 arm=1 e=-0.04mJ n=401
+   98.5 | TX seq=125 arm=1 e=-0.03mJ n=401
+   99.0 | TX seq=126 arm=1 e=-0.02mJ n=401
+   99.6 | TX seq=127 arm=1 e=-0.02mJ n=401
+  100.2 | TX seq=128 arm=1 e=-0.02mJ n=401
+  100.8 | TX seq=129 arm=1 e=-0.02mJ n=400
+  100.9 | REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-60
+  101.0 | TX seq=130 arm=2 e=-0.01mJ n=401
+  101.6 | TX seq=131 arm=2 e=-0.04mJ n=402
+  102.2 | TX seq=132 arm=2 e=-0.03mJ n=401
+  102.7 | TX seq=133 arm=2 e=-0.03mJ n=401
+  103.3 | TX seq=134 arm=2 e=-0.03mJ n=401
+  103.9 | TX seq=135 arm=2 e=-0.03mJ n=401
+  104.5 | TX seq=136 arm=2 e=-0.03mJ n=400
+  105.1 | TX seq=137 arm=2 e=-0.04mJ n=401
+  105.7 | TX seq=138 arm=2 e=-0.02mJ n=401
+  106.3 | TX seq=139 arm=2 e=-0.05mJ n=401
+  106.4 | REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-59
+  106.5 | TX seq=140 arm=3 e=-0.03mJ n=480
+  107.1 | TX seq=141 arm=3 e=-0.04mJ n=480
+  107.7 | TX seq=142 arm=3 e=-0.03mJ n=480
+  108.3 | TX seq=143 arm=3 e=-0.03mJ n=480
+  108.9 | TX seq=144 arm=3 e=-0.03mJ n=480
+  109.5 | TX seq=145 arm=3 e=-0.03mJ n=480
+  110.1 | TX seq=146 arm=3 e=-0.04mJ n=480
+  110.7 | TX seq=147 arm=3 e=-0.03mJ n=480
+  111.3 | TX seq=148 arm=3 e=-0.04mJ n=480
+  111.9 | TX seq=149 arm=3 e=-0.03mJ n=480
+  112.0 | REWARD pdr=1.00 e_rata=-0.03mJ e_norm=0.000 r=1.000 rssi=-59
+  112.1 | TX seq=150 arm=4 e=-0.04mJ n=519
+  112.7 | TX seq=151 arm=4 e=-0.04mJ n=519
+  113.3 | TX seq=152 arm=4 e=-0.03mJ n=520
+  113.9 | TX seq=153 arm=4 e=-0.03mJ n=520
+  114.5 | TX seq=154 arm=4 e=-0.04mJ n=519
+  115.2 | TX seq=155 arm=4 e=-0.01mJ n=520
+  115.8 | TX seq=156 arm=4 e=-0.01mJ n=520
+  116.4 | TX seq=157 arm=4 e=-0.01mJ n=519
+  117.0 | TX seq=158 arm=4 e=-0.02mJ n=519
+  117.6 | TX seq=159 arm=4 e=-0.13mJ n=520
+  119.6 | ACK timeout -> penalti, keluar contact window
+  123.8 | ets Jun  8 2016 00:22:57
+  123.8 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  123.8 | configsip: 0, SPIWP:0xee
+  123.8 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  123.8 | mode:DIO, clock div:2
+  123.8 | load:0x3fff0030,len:1184
+  123.8 | load:0x40078000,len:13232
+  123.8 | load:0x40080400,len:3028
+  123.8 | entry 0x400805e4
+  124.1 | Bangun: t=160 seq=160 vbatt=4.04V
+  128.3 | ets Jun  8 2016 00:22:57
+  128.3 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  128.3 | configsip: 0, SPIWP:0xee
+  128.3 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  128.3 | mode:DIO, clock div:2
+  128.3 | load:0x3fff0030,len:1184
+  128.3 | load:0x40078000,len:13232
+  128.3 | load:0x40080400,len:3028
+  128.3 | entry 0x400805e4
+  128.6 | Bangun: t=160 seq=160 vbatt=4.04V
+  132.8 | ets Jun  8 2016 00:22:57
+  132.8 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  132.8 | configsip: 0, SPIWP:0xee
+  132.8 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  132.8 | mode:DIO, clock div:2
+  132.8 | load:0x3fff0030,len:1184
+  132.8 | load:0x40078000,len:13232
+  132.8 | load:0x40080400,len:3028
+  132.8 | entry 0x400805e4
+  133.1 | Bangun: t=160 seq=160 vbatt=4.04V
+  137.3 | ets Jun  8 2016 00:22:57
+  137.3 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  137.3 | configsip: 0, SPIWP:0xee
+  137.3 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  137.3 | mode:DIO, clock div:2
+  137.3 | load:0x3fff0030,len:1184
+  137.3 | load:0x40078000,len:13232
+  137.3 | load:0x40080400,len:3028
+  137.3 | entry 0x400805e4
+  137.6 | Bangun: t=160 seq=160 vbatt=4.04V
+  141.8 | ets Jun  8 2016 00:22:57
+  141.8 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  141.8 | configsip: 0, SPIWP:0xee
+  141.8 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  141.8 | mode:DIO, clock div:2
+  141.8 | load:0x3fff0030,len:1184
+  141.8 | load:0x40078000,len:13232
+  141.8 | load:0x40080400,len:3028
+  141.8 | entry 0x400805e4
+  142.1 | Bangun: t=160 seq=160 vbatt=4.04V
+  146.3 | ets Jun  8 2016 00:22:57
+  146.3 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  146.3 | configsip: 0, SPIWP:0xee
+  146.3 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  146.3 | mode:DIO, clock div:2
+  146.3 | load:0x3fff0030,len:1184
+  146.3 | load:0x40078000,len:13232
+  146.3 | load:0x40080400,len:3028
+  146.3 | entry 0x400805e4
+  146.6 | Bangun: t=160 seq=160 vbatt=4.04V
+  147.8 | CONTACT_WINDOW masuk rssi=-86 t=160
+  147.9 | TX seq=160 arm=1 e=-0.03mJ n=401
+  148.5 | TX seq=161 arm=1 e=-0.04mJ n=401
+  149.1 | TX seq=162 arm=1 e=-0.05mJ n=401
+  149.7 | TX seq=163 arm=1 e=-0.05mJ n=401
+  150.3 | TX seq=164 arm=1 e=-0.04mJ n=401
+  150.9 | TX seq=165 arm=1 e=-0.03mJ n=401
+  151.4 | TX seq=166 arm=1 e=-0.03mJ n=401
+  152.0 | TX seq=167 arm=1 e=-0.05mJ n=401
+  152.6 | TX seq=168 arm=1 e=-0.02mJ n=401
+  153.2 | TX seq=169 arm=1 e=-0.05mJ n=401
+  153.3 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-72
+  153.4 | TX seq=170 arm=2 e=-0.05mJ n=401
+  154.0 | TX seq=171 arm=2 e=-0.03mJ n=401
+  154.6 | TX seq=172 arm=2 e=-0.06mJ n=401
+  155.2 | TX seq=173 arm=2 e=-0.04mJ n=401
+  155.7 | TX seq=174 arm=2 e=-0.06mJ n=401
+  156.3 | TX seq=175 arm=2 e=-0.04mJ n=401
+  156.9 | TX seq=176 arm=2 e=-0.06mJ n=401
+  157.5 | TX seq=177 arm=2 e=-0.06mJ n=401
+  158.1 | TX seq=178 arm=2 e=-0.05mJ n=401
+  158.7 | TX seq=179 arm=2 e=-0.04mJ n=401
+  158.8 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-72
+  158.9 | TX seq=180 arm=3 e=-0.09mJ n=480
+  159.5 | TX seq=181 arm=3 e=-0.07mJ n=481
+  160.1 | TX seq=182 arm=3 e=-0.06mJ n=480
+  160.7 | TX seq=183 arm=3 e=-0.08mJ n=480
+  161.3 | TX seq=184 arm=3 e=-0.09mJ n=480
+  161.9 | TX seq=185 arm=3 e=-0.09mJ n=480
+  162.5 | TX seq=186 arm=3 e=-0.09mJ n=481
+  163.1 | TX seq=187 arm=3 e=-0.08mJ n=480
+  163.7 | TX seq=188 arm=3 e=-0.08mJ n=480
+  164.3 | TX seq=189 arm=3 e=-0.09mJ n=480
+  164.4 | REWARD pdr=1.00 e_rata=-0.08mJ e_norm=0.000 r=1.000 rssi=-71
+  164.5 | TX seq=190 arm=1 e=-0.03mJ n=401
+  165.1 | TX seq=191 arm=1 e=-0.04mJ n=401
+  165.7 | TX seq=192 arm=1 e=-0.05mJ n=401
+  166.2 | TX seq=193 arm=1 e=-0.04mJ n=401
+  166.8 | TX seq=194 arm=1 e=-0.04mJ n=401
+  167.4 | TX seq=195 arm=1 e=-0.05mJ n=401
+  168.0 | TX seq=196 arm=1 e=-0.05mJ n=401
+  168.6 | TX seq=197 arm=1 e=-0.05mJ n=401
+  169.2 | TX seq=198 arm=1 e=-0.04mJ n=401
+  169.8 | TX seq=199 arm=1 e=-0.04mJ n=401
+  169.9 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-69
+  170.0 | TX seq=200 arm=2 e=-0.04mJ n=401
+  170.5 | TX seq=201 arm=2 e=-0.04mJ n=401
+  171.1 | TX seq=202 arm=2 e=-0.05mJ n=401
+  171.7 | TX seq=203 arm=2 e=-0.04mJ n=401
+  172.3 | TX seq=204 arm=2 e=-0.06mJ n=401
+  172.9 | TX seq=205 arm=2 e=-0.04mJ n=401
+  173.5 | TX seq=206 arm=2 e=-0.06mJ n=401
+  174.0 | TX seq=207 arm=2 e=-0.06mJ n=400
+  174.6 | TX seq=208 arm=2 e=-0.06mJ n=401
+  175.2 | TX seq=209 arm=2 e=-0.05mJ n=401
+  175.3 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-66
+  175.4 | TX seq=210 arm=3 e=-0.08mJ n=480
+  176.0 | TX seq=211 arm=3 e=-0.06mJ n=480
+  176.6 | TX seq=212 arm=3 e=-0.06mJ n=480
+  177.2 | TX seq=213 arm=3 e=-0.08mJ n=480
+  177.8 | TX seq=214 arm=3 e=-0.06mJ n=480
+  178.4 | TX seq=215 arm=3 e=-0.08mJ n=480
+  179.0 | TX seq=216 arm=3 e=-0.09mJ n=480
+  179.6 | TX seq=217 arm=3 e=-0.09mJ n=480
+  180.2 | TX seq=218 arm=3 e=-0.08mJ n=480
+  180.8 | TX seq=219 arm=3 e=-0.09mJ n=481
+  181.0 | REWARD pdr=1.00 e_rata=-0.08mJ e_norm=0.000 r=1.000 rssi=-68
+  181.0 | TX seq=220 arm=1 e=-0.05mJ n=401
+  181.6 | TX seq=221 arm=1 e=-0.03mJ n=401
+  182.2 | TX seq=222 arm=1 e=-0.04mJ n=401
+  182.8 | TX seq=223 arm=1 e=-0.04mJ n=401
+  183.4 | TX seq=224 arm=1 e=-0.03mJ n=401
+  184.0 | TX seq=225 arm=1 e=-0.03mJ n=401
+  184.5 | TX seq=226 arm=1 e=-0.03mJ n=401
+  185.1 | TX seq=227 arm=1 e=-0.04mJ n=401
+  185.7 | TX seq=228 arm=1 e=-0.04mJ n=401
+  186.3 | TX seq=229 arm=1 e=-0.06mJ n=400
+  186.4 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-64
+  186.5 | TX seq=230 arm=2 e=-0.06mJ n=401
+  187.1 | TX seq=231 arm=2 e=-0.05mJ n=401
+  187.7 | TX seq=232 arm=2 e=-0.06mJ n=400
+  188.3 | TX seq=233 arm=2 e=-0.06mJ n=401
+  188.8 | TX seq=234 arm=2 e=-0.04mJ n=401
+  189.4 | TX seq=235 arm=2 e=-0.06mJ n=401
+  190.0 | TX seq=236 arm=2 e=-0.05mJ n=401
+  190.6 | TX seq=237 arm=2 e=-0.05mJ n=401
+  191.2 | TX seq=238 arm=2 e=-0.06mJ n=400
+  191.8 | TX seq=239 arm=2 e=-0.07mJ n=401
+  191.9 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-64
+  192.0 | TX seq=240 arm=3 e=-0.08mJ n=480
+  192.6 | TX seq=241 arm=3 e=-0.10mJ n=480
+  193.2 | TX seq=242 arm=3 e=-0.09mJ n=480
+  193.8 | TX seq=243 arm=3 e=-0.09mJ n=480
+  194.4 | TX seq=244 arm=3 e=-0.09mJ n=480
+  195.0 | TX seq=245 arm=3 e=-0.11mJ n=480
+  195.6 | TX seq=246 arm=3 e=-0.10mJ n=480
+  196.2 | TX seq=247 arm=3 e=-0.11mJ n=480
+  196.8 | TX seq=248 arm=3 e=-0.13mJ n=480
+  197.4 | TX seq=249 arm=3 e=-0.09mJ n=480
+  197.5 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-64
+  197.6 | TX seq=250 arm=1 e=-0.06mJ n=401
+  198.2 | TX seq=251 arm=1 e=-0.03mJ n=401
+  198.8 | TX seq=252 arm=1 e=-0.03mJ n=401
+  199.3 | TX seq=253 arm=1 e=-0.06mJ n=401
+  199.9 | TX seq=254 arm=1 e=-0.03mJ n=401
+  200.5 | TX seq=255 arm=1 e=-0.03mJ n=401
+  201.1 | TX seq=256 arm=1 e=-0.04mJ n=401
+  201.7 | TX seq=257 arm=1 e=-0.04mJ n=401
+  202.3 | TX seq=258 arm=1 e=-0.04mJ n=401
+  202.9 | TX seq=259 arm=1 e=-0.04mJ n=401
+  203.0 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-59
+  203.1 | TX seq=260 arm=2 e=-0.07mJ n=401
+  203.6 | TX seq=261 arm=2 e=-0.07mJ n=401
+  204.2 | TX seq=262 arm=2 e=-0.05mJ n=401
+  204.8 | TX seq=263 arm=2 e=-0.04mJ n=401
+  205.4 | TX seq=264 arm=2 e=-0.05mJ n=401
+  206.0 | TX seq=265 arm=2 e=-0.06mJ n=401
+  206.6 | TX seq=266 arm=2 e=-0.05mJ n=401
+  207.2 | TX seq=267 arm=2 e=-0.06mJ n=402
+  207.7 | TX seq=268 arm=2 e=-0.09mJ n=401
+  208.3 | TX seq=269 arm=2 e=-0.08mJ n=401
+  208.4 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-61
+  208.5 | TX seq=270 arm=3 e=-0.11mJ n=480
+  209.1 | TX seq=271 arm=3 e=-0.12mJ n=480
+  209.7 | TX seq=272 arm=3 e=-0.11mJ n=480
+  210.3 | TX seq=273 arm=3 e=-0.13mJ n=480
+  210.9 | TX seq=274 arm=3 e=-0.13mJ n=480
+  211.5 | TX seq=275 arm=3 e=-0.14mJ n=480
+  212.1 | TX seq=276 arm=3 e=-0.14mJ n=480
+  212.7 | TX seq=277 arm=3 e=-0.13mJ n=480
+  213.3 | TX seq=278 arm=3 e=-0.08mJ n=480
+  213.9 | TX seq=279 arm=3 e=-0.07mJ n=480
+  214.1 | REWARD pdr=1.00 e_rata=-0.11mJ e_norm=0.000 r=1.000 rssi=-61
+  214.1 | TX seq=280 arm=1 e=-0.05mJ n=401
+  214.7 | TX seq=281 arm=1 e=-0.04mJ n=401
+  215.3 | TX seq=282 arm=1 e=-0.03mJ n=401
+  215.9 | TX seq=283 arm=1 e=-0.03mJ n=401
+  216.5 | TX seq=284 arm=1 e=-0.05mJ n=401
+  217.1 | TX seq=285 arm=1 e=-0.03mJ n=401
+  217.7 | TX seq=286 arm=1 e=-0.05mJ n=401
+  218.2 | TX seq=287 arm=1 e=-0.04mJ n=401
+  218.8 | TX seq=288 arm=1 e=-0.03mJ n=401
+  219.4 | TX seq=289 arm=1 e=-0.04mJ n=401
+  219.5 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-59
+  219.6 | TX seq=290 arm=2 e=-0.06mJ n=401
+  220.2 | TX seq=291 arm=2 e=-0.06mJ n=401
+  220.8 | TX seq=292 arm=2 e=-0.06mJ n=401
+  221.4 | TX seq=293 arm=2 e=-0.05mJ n=401
+  222.0 | TX seq=294 arm=2 e=-0.04mJ n=401
+  222.5 | TX seq=295 arm=2 e=-0.05mJ n=401
+  223.1 | TX seq=296 arm=2 e=-0.05mJ n=400
+  223.7 | TX seq=297 arm=2 e=-0.04mJ n=401
+  224.3 | TX seq=298 arm=2 e=-0.04mJ n=401
+  224.9 | TX seq=299 arm=2 e=-0.06mJ n=401
+  225.0 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-59
+  225.1 | TX seq=300 arm=3 e=-0.07mJ n=480
+  225.7 | TX seq=301 arm=3 e=-0.08mJ n=480
+  226.3 | TX seq=302 arm=3 e=-0.08mJ n=480
+  226.9 | TX seq=303 arm=3 e=-0.06mJ n=480
+  227.5 | TX seq=304 arm=3 e=-0.07mJ n=480
+  228.1 | TX seq=305 arm=3 e=-0.08mJ n=480
+  228.7 | TX seq=306 arm=3 e=-0.08mJ n=480
+  229.3 | TX seq=307 arm=3 e=-0.07mJ n=480
+  229.9 | TX seq=308 arm=3 e=-0.08mJ n=480
+  230.5 | TX seq=309 arm=3 e=-0.08mJ n=480
+  230.6 | REWARD pdr=1.00 e_rata=-0.08mJ e_norm=0.000 r=1.000 rssi=-59
+  230.7 | TX seq=310 arm=1 e=-0.03mJ n=401
+  231.3 | TX seq=311 arm=1 e=-0.05mJ n=401
+  231.9 | TX seq=312 arm=1 e=-0.04mJ n=401
+  232.5 | TX seq=313 arm=1 e=-0.05mJ n=401
+  233.0 | TX seq=314 arm=1 e=-0.03mJ n=401
+  233.6 | TX seq=315 arm=1 e=-0.03mJ n=401
+  234.2 | TX seq=316 arm=1 e=-0.04mJ n=401
+  234.8 | TX seq=317 arm=1 e=-0.06mJ n=401
+  235.4 | TX seq=318 arm=1 e=-0.04mJ n=401
+  236.0 | TX seq=319 arm=1 e=-0.05mJ n=401
+  236.1 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-59
+  236.2 | TX seq=320 arm=2 e=-0.07mJ n=401
+  236.8 | TX seq=321 arm=2 e=-0.06mJ n=401
+  237.3 | TX seq=322 arm=2 e=-0.06mJ n=401
+  237.9 | TX seq=323 arm=2 e=-0.07mJ n=401
+  238.5 | TX seq=324 arm=2 e=-0.06mJ n=401
+  239.1 | TX seq=325 arm=2 e=-0.05mJ n=401
+  239.7 | TX seq=326 arm=2 e=-0.05mJ n=401
+  240.3 | TX seq=327 arm=2 e=-0.08mJ n=401
+  240.8 | TX seq=328 arm=2 e=-0.07mJ n=401
+  241.4 | TX seq=329 arm=2 e=-0.06mJ n=401
+  241.6 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-33
+  241.6 | TX seq=330 arm=3 e=-0.10mJ n=480
+  242.3 | TX seq=331 arm=3 e=-0.09mJ n=480
+  242.9 | TX seq=332 arm=3 e=-0.12mJ n=480
+  243.5 | TX seq=333 arm=3 e=-0.10mJ n=480
+  244.1 | TX seq=334 arm=3 e=-0.10mJ n=480
+  244.7 | TX seq=335 arm=3 e=-0.10mJ n=480
+  245.3 | TX seq=336 arm=3 e=-0.11mJ n=480
+  245.9 | TX seq=337 arm=3 e=-0.10mJ n=480
+  246.5 | TX seq=338 arm=3 e=-0.10mJ n=480
+  247.1 | TX seq=339 arm=3 e=-0.10mJ n=480
+  247.2 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-34
+  247.3 | TX seq=340 arm=1 e=-0.05mJ n=401
+  247.8 | TX seq=341 arm=1 e=-0.04mJ n=400
+  248.4 | TX seq=342 arm=1 e=-0.04mJ n=401
+  249.0 | TX seq=343 arm=1 e=-0.05mJ n=401
+  249.6 | TX seq=344 arm=1 e=-0.04mJ n=401
+  250.2 | TX seq=345 arm=1 e=-0.04mJ n=401
+  250.8 | TX seq=346 arm=1 e=-0.03mJ n=401
+  251.4 | TX seq=347 arm=1 e=-0.06mJ n=401
+  251.9 | TX seq=348 arm=1 e=-0.05mJ n=401
+  252.5 | TX seq=349 arm=1 e=-0.03mJ n=401
+  252.6 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-34
+  252.7 | TX seq=350 arm=2 e=-0.05mJ n=401
+  253.3 | TX seq=351 arm=2 e=-0.06mJ n=401
+  253.9 | TX seq=352 arm=2 e=-0.06mJ n=400
+  254.5 | TX seq=353 arm=2 e=-0.06mJ n=401
+  255.1 | TX seq=354 arm=2 e=-0.06mJ n=400
+  255.6 | TX seq=355 arm=2 e=-0.05mJ n=401
+  256.2 | TX seq=356 arm=2 e=-0.05mJ n=401
+  256.8 | TX seq=357 arm=2 e=-0.05mJ n=401
+  257.4 | TX seq=358 arm=2 e=-0.06mJ n=401
+  258.0 | TX seq=359 arm=2 e=-0.07mJ n=401
+  258.1 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-33
+  258.2 | TX seq=360 arm=3 e=-0.10mJ n=480
+  258.8 | TX seq=361 arm=3 e=-0.10mJ n=480
+  259.4 | TX seq=362 arm=3 e=-0.10mJ n=480
+  260.0 | TX seq=363 arm=3 e=-0.11mJ n=480
+  260.6 | TX seq=364 arm=3 e=-0.10mJ n=480
+  261.2 | TX seq=365 arm=3 e=-0.09mJ n=480
+  261.8 | TX seq=366 arm=3 e=-0.10mJ n=480
+  262.4 | TX seq=367 arm=3 e=-0.13mJ n=480
+  263.0 | TX seq=368 arm=3 e=-0.10mJ n=480
+  263.6 | TX seq=369 arm=3 e=-0.11mJ n=480
+  263.7 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-34
+  263.8 | TX seq=370 arm=1 e=-0.05mJ n=401
+  264.4 | TX seq=371 arm=1 e=-0.05mJ n=401
+  265.0 | TX seq=372 arm=1 e=-0.04mJ n=401
+  265.6 | TX seq=373 arm=1 e=-0.03mJ n=401
+  266.2 | TX seq=374 arm=1 e=-0.05mJ n=401
+  266.7 | TX seq=375 arm=1 e=-0.04mJ n=401
+  267.3 | TX seq=376 arm=1 e=-0.04mJ n=401
+  267.9 | TX seq=377 arm=1 e=-0.04mJ n=401
+  268.5 | TX seq=378 arm=1 e=-0.05mJ n=401
+  269.1 | TX seq=379 arm=1 e=-0.03mJ n=401
+  269.2 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-34
+  269.3 | TX seq=380 arm=2 e=-0.07mJ n=401
+  269.9 | TX seq=381 arm=2 e=-0.06mJ n=401
+  270.4 | TX seq=382 arm=2 e=-0.07mJ n=401
+  271.0 | TX seq=383 arm=2 e=-0.08mJ n=401
+  271.6 | TX seq=384 arm=2 e=-0.06mJ n=401
+  272.2 | TX seq=385 arm=2 e=-0.06mJ n=401
+  272.8 | TX seq=386 arm=2 e=-0.07mJ n=401
+  273.4 | TX seq=387 arm=2 e=-0.06mJ n=401
+  274.0 | TX seq=388 arm=2 e=-0.07mJ n=401
+  274.5 | TX seq=389 arm=2 e=-0.05mJ n=400
+  274.7 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-34
+  274.8 | TX seq=390 arm=3 e=-0.11mJ n=480
+  275.4 | TX seq=391 arm=3 e=-0.11mJ n=480
+  276.0 | TX seq=392 arm=3 e=-0.10mJ n=480
+  276.6 | TX seq=393 arm=3 e=-0.12mJ n=481
+  277.2 | TX seq=394 arm=3 e=-0.10mJ n=480
+  277.8 | TX seq=395 arm=3 e=-0.10mJ n=481
+  278.4 | TX seq=396 arm=3 e=-0.09mJ n=480
+  279.0 | TX seq=397 arm=3 e=-0.11mJ n=481
+  279.6 | TX seq=398 arm=3 e=-0.10mJ n=480
+  280.2 | TX seq=399 arm=3 e=-0.10mJ n=480
+  280.3 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-31
+  280.4 | TX seq=400 arm=1 e=-0.04mJ n=401
+  281.0 | TX seq=401 arm=1 e=-0.06mJ n=401
+  281.5 | TX seq=402 arm=1 e=-0.04mJ n=401
+  282.1 | TX seq=403 arm=1 e=-0.03mJ n=401
+  282.7 | TX seq=404 arm=1 e=-0.04mJ n=401
+  283.3 | TX seq=405 arm=1 e=-0.04mJ n=401
+  283.9 | TX seq=406 arm=1 e=-0.03mJ n=401
+  284.5 | TX seq=407 arm=1 e=-0.04mJ n=401
+  285.0 | TX seq=408 arm=1 e=-0.05mJ n=401
+  285.6 | TX seq=409 arm=1 e=-0.04mJ n=401
+  285.7 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-34
+  285.8 | TX seq=410 arm=2 e=-0.06mJ n=401
+  286.4 | TX seq=411 arm=2 e=-0.06mJ n=401
+  287.0 | TX seq=412 arm=2 e=-0.08mJ n=400
+  287.6 | TX seq=413 arm=2 e=-0.06mJ n=401
+  288.2 | TX seq=414 arm=2 e=-0.07mJ n=401
+  288.8 | TX seq=415 arm=2 e=-0.08mJ n=401
+  289.3 | TX seq=416 arm=2 e=-0.04mJ n=401
+  289.9 | TX seq=417 arm=2 e=-0.08mJ n=401
+  290.5 | TX seq=418 arm=2 e=-0.06mJ n=401
+  291.1 | TX seq=419 arm=2 e=-0.07mJ n=401
+  291.2 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-34
+  291.3 | TX seq=420 arm=3 e=-0.11mJ n=480
+  291.9 | TX seq=421 arm=3 e=-0.11mJ n=480
+  292.5 | TX seq=422 arm=3 e=-0.12mJ n=480
+  293.1 | TX seq=423 arm=3 e=-0.12mJ n=480
+  293.7 | TX seq=424 arm=3 e=-0.11mJ n=480
+  294.3 | TX seq=425 arm=3 e=-0.09mJ n=480
+  294.9 | TX seq=426 arm=3 e=-0.10mJ n=480
+  295.5 | TX seq=427 arm=3 e=-0.10mJ n=480
+  296.1 | TX seq=428 arm=3 e=-0.10mJ n=480
+  296.7 | TX seq=429 arm=3 e=-0.10mJ n=480
+  297.6 | REWARD pdr=0.20 e_rata=-0.11mJ e_norm=0.000 r=0.200 rssi=-33
+  297.7 | TX seq=430 arm=1 e=-0.04mJ n=401
+  298.3 | TX seq=431 arm=1 e=-0.04mJ n=401
+  298.9 | TX seq=432 arm=1 e=-0.05mJ n=401
+  299.5 | TX seq=433 arm=1 e=-0.03mJ n=401
+  300.1 | TX seq=434 arm=1 e=-0.04mJ n=401
+  300.6 | TX seq=435 arm=1 e=-0.03mJ n=402
+  301.2 | TX seq=436 arm=1 e=-0.05mJ n=400
+  301.8 | TX seq=437 arm=1 e=-0.05mJ n=401
+  302.4 | TX seq=438 arm=1 e=-0.05mJ n=401
+  303.0 | TX seq=439 arm=1 e=-0.04mJ n=401
+  303.1 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-33
+  303.2 | TX seq=440 arm=2 e=-0.06mJ n=400
+  303.8 | TX seq=441 arm=2 e=-0.05mJ n=401
+  304.4 | TX seq=442 arm=2 e=-0.07mJ n=401
+  304.9 | TX seq=443 arm=2 e=-0.06mJ n=401
+  305.5 | TX seq=444 arm=2 e=-0.07mJ n=401
+  306.1 | TX seq=445 arm=2 e=-0.06mJ n=401
+  306.7 | TX seq=446 arm=2 e=-0.05mJ n=401
+  307.3 | TX seq=447 arm=2 e=-0.07mJ n=401
+  307.9 | TX seq=448 arm=2 e=-0.07mJ n=401
+  308.4 | TX seq=449 arm=2 e=-0.07mJ n=401
+  308.6 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-33
+  308.6 | TX seq=450 arm=1 e=-0.04mJ n=401
+  309.2 | TX seq=451 arm=1 e=-0.05mJ n=401
+  309.8 | TX seq=452 arm=1 e=-0.04mJ n=401
+  310.4 | TX seq=453 arm=1 e=-0.03mJ n=401
+  311.0 | TX seq=454 arm=1 e=-0.06mJ n=401
+  311.6 | TX seq=455 arm=1 e=-0.05mJ n=401
+  312.2 | TX seq=456 arm=1 e=-0.05mJ n=401
+  312.7 | TX seq=457 arm=1 e=-0.04mJ n=401
+  313.3 | TX seq=458 arm=1 e=-0.04mJ n=400
+  313.9 | TX seq=459 arm=1 e=-0.05mJ n=401
+  314.0 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-34
+  314.1 | TX seq=460 arm=2 e=-0.06mJ n=401
+  314.7 | TX seq=461 arm=2 e=-0.07mJ n=401
+  315.3 | TX seq=462 arm=2 e=-0.05mJ n=401
+  315.9 | TX seq=463 arm=2 e=-0.07mJ n=401
+  316.4 | TX seq=464 arm=2 e=-0.07mJ n=401
+  317.0 | TX seq=465 arm=2 e=-0.07mJ n=400
+  317.6 | TX seq=466 arm=2 e=-0.08mJ n=401
+  318.2 | TX seq=467 arm=2 e=-0.06mJ n=401
+  318.8 | TX seq=468 arm=2 e=-0.07mJ n=401
+  319.4 | TX seq=469 arm=2 e=-0.06mJ n=401
+  319.5 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-31
+  319.6 | TX seq=470 arm=1 e=-0.04mJ n=401
+  320.2 | TX seq=471 arm=1 e=-0.04mJ n=401
+  320.7 | TX seq=472 arm=1 e=-0.03mJ n=400
+  321.3 | TX seq=473 arm=1 e=-0.05mJ n=401
+  321.9 | TX seq=474 arm=1 e=-0.03mJ n=401
+  322.5 | TX seq=475 arm=1 e=-0.05mJ n=401
+  323.1 | TX seq=476 arm=1 e=-0.03mJ n=401
+  323.7 | TX seq=477 arm=1 e=-0.03mJ n=401
+  324.3 | TX seq=478 arm=1 e=-0.03mJ n=401
+  324.8 | TX seq=479 arm=1 e=-0.06mJ n=401
+  325.0 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-33
+  325.0 | TX seq=480 arm=2 e=-0.07mJ n=401
+  325.6 | TX seq=481 arm=2 e=-0.06mJ n=401
+  326.2 | TX seq=482 arm=2 e=-0.08mJ n=401
+  326.8 | TX seq=483 arm=2 e=-0.05mJ n=401
+  327.4 | TX seq=484 arm=2 e=-0.07mJ n=401
+  328.0 | TX seq=485 arm=2 e=-0.07mJ n=400
+  328.5 | TX seq=486 arm=2 e=-0.07mJ n=401
+  329.1 | TX seq=487 arm=2 e=-0.07mJ n=401
+  329.7 | TX seq=488 arm=2 e=-0.05mJ n=401
+  330.3 | TX seq=489 arm=2 e=-0.06mJ n=400
+  330.4 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-33
+  330.5 | TX seq=490 arm=1 e=-0.04mJ n=401
+  331.1 | TX seq=491 arm=1 e=-0.04mJ n=401
+  331.7 | TX seq=492 arm=1 e=-0.04mJ n=401
+  332.3 | TX seq=493 arm=1 e=-0.03mJ n=401
+  332.8 | TX seq=494 arm=1 e=-0.05mJ n=401
+  333.4 | TX seq=495 arm=1 e=-0.05mJ n=401
+  334.0 | TX seq=496 arm=1 e=-0.04mJ n=401
+  334.6 | TX seq=497 arm=1 e=-0.03mJ n=401
+  335.2 | TX seq=498 arm=1 e=-0.04mJ n=401
+  335.8 | TX seq=499 arm=1 e=-0.04mJ n=401
+  335.9 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-32
+  336.0 | TX seq=500 arm=2 e=-0.05mJ n=401
+  336.6 | TX seq=501 arm=2 e=-0.06mJ n=401
+  337.1 | TX seq=502 arm=2 e=-0.06mJ n=401
+  337.7 | TX seq=503 arm=2 e=-0.07mJ n=401
+  338.3 | TX seq=504 arm=2 e=-0.07mJ n=401
+  338.9 | TX seq=505 arm=2 e=-0.06mJ n=401
+  339.5 | TX seq=506 arm=2 e=-0.06mJ n=401
+  340.1 | TX seq=507 arm=2 e=-0.07mJ n=401
+  340.6 | TX seq=508 arm=2 e=-0.06mJ n=401
+  341.2 | TX seq=509 arm=2 e=-0.07mJ n=401
+  341.3 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-34
+  341.4 | TX seq=510 arm=1 e=-0.04mJ n=401
+  342.0 | TX seq=511 arm=1 e=-0.04mJ n=401
+  342.6 | TX seq=512 arm=1 e=-0.04mJ n=401
+  343.2 | TX seq=513 arm=1 e=-0.04mJ n=401
+  343.8 | TX seq=514 arm=1 e=-0.05mJ n=401
+  344.4 | TX seq=515 arm=1 e=-0.04mJ n=401
+  344.9 | TX seq=516 arm=1 e=-0.05mJ n=401
+  345.5 | TX seq=517 arm=1 e=-0.03mJ n=401
+  346.1 | TX seq=518 arm=1 e=-0.05mJ n=401
+  346.7 | TX seq=519 arm=1 e=-0.05mJ n=401
+  346.8 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-35
+  346.9 | TX seq=520 arm=2 e=-0.05mJ n=401
+  347.5 | TX seq=521 arm=2 e=-0.05mJ n=401
+  348.1 | TX seq=522 arm=2 e=-0.06mJ n=401
+  348.7 | TX seq=523 arm=2 e=-0.07mJ n=401
+  349.2 | TX seq=524 arm=2 e=-0.06mJ n=401
+  349.8 | TX seq=525 arm=2 e=-0.08mJ n=401
+  350.4 | TX seq=526 arm=2 e=-0.06mJ n=401
+  351.0 | TX seq=527 arm=2 e=-0.06mJ n=400
+  351.6 | TX seq=528 arm=2 e=-0.07mJ n=401
+  352.2 | TX seq=529 arm=2 e=-0.07mJ n=401
+  352.3 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-34
+  352.4 | TX seq=530 arm=1 e=-0.03mJ n=401
+  352.9 | TX seq=531 arm=1 e=-0.05mJ n=401
+  353.5 | TX seq=532 arm=1 e=-0.05mJ n=401
+  354.1 | TX seq=533 arm=1 e=-0.05mJ n=401
+  354.7 | TX seq=534 arm=1 e=-0.03mJ n=401
+  355.3 | TX seq=535 arm=1 e=-0.05mJ n=401
+  355.9 | TX seq=536 arm=1 e=-0.05mJ n=401
+  356.5 | TX seq=537 arm=1 e=-0.05mJ n=401
+  357.0 | TX seq=538 arm=1 e=-0.04mJ n=400
+  357.6 | TX seq=539 arm=1 e=-0.04mJ n=401
+  357.7 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  357.8 | TX seq=540 arm=2 e=-0.05mJ n=401
+  358.4 | TX seq=541 arm=2 e=-0.08mJ n=401
+  359.0 | TX seq=542 arm=2 e=-0.06mJ n=401
+  359.6 | TX seq=543 arm=2 e=-0.07mJ n=401
+  360.2 | TX seq=544 arm=2 e=-0.06mJ n=402
+  360.7 | TX seq=545 arm=2 e=-0.06mJ n=401
+  361.3 | TX seq=546 arm=2 e=-0.06mJ n=401
+  361.9 | TX seq=547 arm=2 e=-0.06mJ n=401
+  362.5 | TX seq=548 arm=2 e=-0.06mJ n=401
+  363.1 | TX seq=549 arm=2 e=-0.06mJ n=401
+  363.2 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-58
+  363.3 | TX seq=550 arm=1 e=-0.04mJ n=401
+  363.9 | TX seq=551 arm=1 e=-0.06mJ n=401
+  364.5 | TX seq=552 arm=1 e=-0.04mJ n=401
+  365.0 | TX seq=553 arm=1 e=-0.05mJ n=401
+  365.6 | TX seq=554 arm=1 e=-0.05mJ n=401
+  366.2 | TX seq=555 arm=1 e=-0.05mJ n=401
+  366.8 | TX seq=556 arm=1 e=-0.05mJ n=401
+  367.4 | TX seq=557 arm=1 e=-0.04mJ n=401
+  368.0 | TX seq=558 arm=1 e=-0.04mJ n=401
+  368.5 | TX seq=559 arm=1 e=-0.04mJ n=401
+  368.7 | REWARD pdr=1.00 e_rata=-0.05mJ e_norm=0.000 r=1.000 rssi=-58
+  368.8 | TX seq=560 arm=2 e=-0.07mJ n=401
+  369.3 | TX seq=561 arm=2 e=-0.08mJ n=401
+  369.9 | TX seq=562 arm=2 e=-0.08mJ n=401
+  370.5 | TX seq=563 arm=2 e=-0.06mJ n=401
+  371.1 | TX seq=564 arm=2 e=-0.07mJ n=401
+  371.7 | TX seq=565 arm=2 e=-0.05mJ n=400
+  372.3 | TX seq=566 arm=2 e=-0.08mJ n=401
+  372.8 | TX seq=567 arm=2 e=-0.06mJ n=401
+  373.4 | TX seq=568 arm=2 e=-0.06mJ n=401
+  374.0 | TX seq=569 arm=2 e=-0.07mJ n=400
+  374.1 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-58
+  374.2 | TX seq=570 arm=1 e=-0.04mJ n=401
+  374.8 | TX seq=571 arm=1 e=-0.03mJ n=401
+  375.4 | TX seq=572 arm=1 e=-0.03mJ n=401
+  376.0 | TX seq=573 arm=1 e=-0.04mJ n=401
+  376.6 | TX seq=574 arm=1 e=-0.05mJ n=401
+  377.1 | TX seq=575 arm=1 e=-0.04mJ n=401
+  377.7 | TX seq=576 arm=1 e=-0.06mJ n=401
+  378.3 | TX seq=577 arm=1 e=-0.04mJ n=401
+  378.9 | TX seq=578 arm=1 e=-0.04mJ n=401
+  379.5 | TX seq=579 arm=1 e=-0.04mJ n=401
+  379.6 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-34
+  379.7 | TX seq=580 arm=2 e=-0.07mJ n=401
+  380.3 | TX seq=581 arm=2 e=-0.06mJ n=401
+  380.8 | TX seq=582 arm=2 e=-0.07mJ n=401
+  381.4 | TX seq=583 arm=2 e=-0.04mJ n=401
+  382.0 | TX seq=584 arm=2 e=-0.07mJ n=401
+  382.6 | TX seq=585 arm=2 e=-0.06mJ n=401
+  383.2 | TX seq=586 arm=2 e=-0.05mJ n=401
+  383.8 | TX seq=587 arm=2 e=-0.05mJ n=401
+  384.4 | TX seq=588 arm=2 e=-0.07mJ n=401
+  384.9 | TX seq=589 arm=2 e=-0.07mJ n=401
+  385.1 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-34
+  385.1 | TX seq=590 arm=1 e=-0.03mJ n=401
+  385.7 | TX seq=591 arm=1 e=-0.05mJ n=401
+  386.3 | TX seq=592 arm=1 e=-0.05mJ n=401
+  386.9 | TX seq=593 arm=1 e=-0.03mJ n=401
+  387.5 | TX seq=594 arm=1 e=-0.06mJ n=400
+  388.0 | CONTACT_WINDOW keluar: timeout_window
+  388.0 | COOLDOWN sisa 60s
+  447.8 | ets Jun  8 2016 00:22:57
+  447.8 | rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  447.8 | configsip: 0, SPIWP:0xee
+  447.8 | clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+  447.8 | mode:DIO, clock div:2
+  447.8 | load:0x3fff0030,len:1184
+  447.8 | load:0x40078000,len:13232
+  447.8 | load:0x40080400,len:3028
+  447.8 | entry 0x400805e4
+  448.1 | Bangun: t=595 seq=595 vbatt=4.04V
+  449.3 | CONTACT_WINDOW masuk rssi=-22 t=595
+  449.4 | TX seq=595 arm=1 e=-0.04mJ n=401
+  449.9 | TX seq=596 arm=1 e=-0.04mJ n=401
+  450.5 | TX seq=597 arm=1 e=-0.04mJ n=402
+  451.1 | TX seq=598 arm=1 e=-0.04mJ n=401
+  451.7 | TX seq=599 arm=1 e=-0.05mJ n=401
+  452.3 | TX seq=600 arm=1 e=-0.03mJ n=401
+  452.9 | TX seq=601 arm=1 e=-0.06mJ n=401
+  453.5 | TX seq=602 arm=1 e=-0.04mJ n=401
+  454.0 | TX seq=603 arm=1 e=-0.03mJ n=401
+  454.6 | TX seq=604 arm=1 e=-0.04mJ n=401
+  454.7 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-33
+  454.8 | TX seq=605 arm=2 e=-0.06mJ n=401
+  455.4 | TX seq=606 arm=2 e=-0.07mJ n=401
+  456.0 | TX seq=607 arm=2 e=-0.05mJ n=401
+  456.6 | TX seq=608 arm=2 e=-0.06mJ n=401
+  457.2 | TX seq=609 arm=2 e=-0.07mJ n=401
+  457.8 | TX seq=610 arm=2 e=-0.07mJ n=401
+  458.3 | TX seq=611 arm=2 e=-0.06mJ n=400
+  458.9 | TX seq=612 arm=2 e=-0.06mJ n=401
+  459.5 | TX seq=613 arm=2 e=-0.07mJ n=401
+  460.1 | TX seq=614 arm=2 e=-0.08mJ n=401
+  460.2 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-33
+  460.3 | TX seq=615 arm=3 e=-0.10mJ n=480
+  460.9 | TX seq=616 arm=3 e=-0.11mJ n=480
+  461.5 | TX seq=617 arm=3 e=-0.11mJ n=480
+  462.1 | TX seq=618 arm=3 e=-0.12mJ n=480
+  462.7 | TX seq=619 arm=3 e=-0.11mJ n=480
+  463.3 | TX seq=620 arm=3 e=-0.09mJ n=480
+  463.9 | TX seq=621 arm=3 e=-0.11mJ n=480
+  464.5 | TX seq=622 arm=3 e=-0.10mJ n=480
+  465.1 | TX seq=623 arm=3 e=-0.11mJ n=480
+  465.7 | TX seq=624 arm=3 e=-0.11mJ n=480
+  465.8 | REWARD pdr=1.00 e_rata=-0.11mJ e_norm=0.000 r=1.000 rssi=-33
+  465.9 | TX seq=625 arm=1 e=-0.04mJ n=401
+  466.5 | TX seq=626 arm=1 e=-0.05mJ n=401
+  467.1 | TX seq=627 arm=1 e=-0.03mJ n=401
+  467.7 | TX seq=628 arm=1 e=-0.03mJ n=401
+  468.3 | TX seq=629 arm=1 e=-0.04mJ n=401
+  468.8 | TX seq=630 arm=1 e=-0.06mJ n=401
+  469.4 | TX seq=631 arm=1 e=-0.05mJ n=401
+  470.0 | TX seq=632 arm=1 e=-0.03mJ n=401
+  470.6 | TX seq=633 arm=1 e=-0.04mJ n=401
+  471.2 | TX seq=634 arm=1 e=-0.06mJ n=401
+  471.3 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-33
+  471.4 | TX seq=635 arm=2 e=-0.07mJ n=401
+  472.0 | TX seq=636 arm=2 e=-0.07mJ n=400
+  472.5 | TX seq=637 arm=2 e=-0.04mJ n=401
+  473.1 | TX seq=638 arm=2 e=-0.06mJ n=401
+  473.7 | TX seq=639 arm=2 e=-0.05mJ n=401
+  474.3 | TX seq=640 arm=2 e=-0.08mJ n=401
+  474.9 | TX seq=641 arm=2 e=-0.08mJ n=401
+  475.5 | TX seq=642 arm=2 e=-0.06mJ n=401
+  476.1 | TX seq=643 arm=2 e=-0.06mJ n=401
+  476.6 | TX seq=644 arm=2 e=-0.06mJ n=401
+  476.8 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-58
+  476.9 | TX seq=645 arm=3 e=-0.11mJ n=480
+  477.5 | TX seq=646 arm=3 e=-0.11mJ n=480
+  478.1 | TX seq=647 arm=3 e=-0.11mJ n=480
+  478.7 | TX seq=648 arm=3 e=-0.13mJ n=480
+  479.3 | TX seq=649 arm=3 e=-0.10mJ n=480
+  479.9 | TX seq=650 arm=3 e=-0.10mJ n=480
+  480.5 | TX seq=651 arm=3 e=-0.09mJ n=480
+  481.1 | TX seq=652 arm=3 e=-0.11mJ n=481
+  481.7 | TX seq=653 arm=3 e=-0.11mJ n=480
+  482.3 | TX seq=654 arm=3 e=-0.11mJ n=480
+  482.4 | REWARD pdr=1.00 e_rata=-0.11mJ e_norm=0.000 r=1.000 rssi=-58
+  482.5 | TX seq=655 arm=1 e=-0.03mJ n=401
+  483.0 | TX seq=656 arm=1 e=-0.06mJ n=401
+  483.6 | TX seq=657 arm=1 e=-0.05mJ n=401
+  484.2 | TX seq=658 arm=1 e=-0.03mJ n=401
+  484.8 | TX seq=659 arm=1 e=-0.03mJ n=401
+  485.4 | TX seq=660 arm=1 e=-0.03mJ n=401
+  486.0 | TX seq=661 arm=1 e=-0.04mJ n=401
+  486.6 | TX seq=662 arm=1 e=-0.04mJ n=401
+  487.1 | TX seq=663 arm=1 e=-0.05mJ n=401
+  487.7 | TX seq=664 arm=1 e=-0.05mJ n=401
+  487.8 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  487.9 | TX seq=665 arm=2 e=-0.07mJ n=401
+  488.5 | TX seq=666 arm=2 e=-0.07mJ n=401
+  489.1 | TX seq=667 arm=2 e=-0.06mJ n=401
+  489.7 | TX seq=668 arm=2 e=-0.06mJ n=401
+  490.3 | TX seq=669 arm=2 e=-0.07mJ n=401
+  490.8 | TX seq=670 arm=2 e=-0.05mJ n=401
+  491.4 | TX seq=671 arm=2 e=-0.05mJ n=401
+  492.0 | TX seq=672 arm=2 e=-0.06mJ n=401
+  492.6 | TX seq=673 arm=2 e=-0.06mJ n=401
+  493.2 | TX seq=674 arm=2 e=-0.08mJ n=401
+  493.3 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-58
+  493.4 | TX seq=675 arm=3 e=-0.10mJ n=480
+  494.0 | TX seq=676 arm=3 e=-0.11mJ n=481
+  494.6 | TX seq=677 arm=3 e=-0.11mJ n=480
+  495.2 | TX seq=678 arm=3 e=-0.09mJ n=480
+  495.8 | TX seq=679 arm=3 e=-0.11mJ n=480
+  496.4 | TX seq=680 arm=3 e=-0.10mJ n=480
+  497.0 | TX seq=681 arm=3 e=-0.08mJ n=480
+  497.6 | TX seq=682 arm=3 e=-0.11mJ n=480
+  498.2 | TX seq=683 arm=3 e=-0.10mJ n=480
+  498.8 | TX seq=684 arm=3 e=-0.11mJ n=481
+  498.9 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-58
+  499.0 | TX seq=685 arm=1 e=-0.03mJ n=402
+  499.6 | TX seq=686 arm=1 e=-0.05mJ n=401
+  500.2 | TX seq=687 arm=1 e=-0.06mJ n=401
+  500.8 | TX seq=688 arm=1 e=-0.06mJ n=402
+  501.4 | TX seq=689 arm=1 e=-0.03mJ n=401
+  501.9 | TX seq=690 arm=1 e=-0.06mJ n=401
+  502.5 | TX seq=691 arm=1 e=-0.05mJ n=401
+  503.1 | TX seq=692 arm=1 e=-0.03mJ n=401
+  503.7 | TX seq=693 arm=1 e=-0.04mJ n=401
+  504.3 | TX seq=694 arm=1 e=-0.04mJ n=402
+  504.4 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  504.5 | TX seq=695 arm=2 e=-0.06mJ n=401
+  505.1 | TX seq=696 arm=2 e=-0.08mJ n=401
+  505.6 | TX seq=697 arm=2 e=-0.05mJ n=401
+  506.2 | TX seq=698 arm=2 e=-0.07mJ n=401
+  506.8 | TX seq=699 arm=2 e=-0.06mJ n=401
+  507.4 | TX seq=700 arm=2 e=-0.07mJ n=401
+  508.0 | TX seq=701 arm=2 e=-0.06mJ n=401
+  508.6 | TX seq=702 arm=2 e=-0.05mJ n=401
+  509.2 | TX seq=703 arm=2 e=-0.07mJ n=401
+  509.7 | TX seq=704 arm=2 e=-0.06mJ n=401
+  509.9 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-59
+  509.9 | TX seq=705 arm=1 e=-0.03mJ n=400
+  510.5 | TX seq=706 arm=1 e=-0.05mJ n=401
+  511.1 | TX seq=707 arm=1 e=-0.04mJ n=401
+  511.7 | TX seq=708 arm=1 e=-0.03mJ n=401
+  512.3 | TX seq=709 arm=1 e=-0.05mJ n=401
+  512.9 | TX seq=710 arm=1 e=-0.03mJ n=401
+  513.4 | TX seq=711 arm=1 e=-0.04mJ n=401
+  514.0 | TX seq=712 arm=1 e=-0.05mJ n=401
+  514.6 | TX seq=713 arm=1 e=-0.05mJ n=401
+  515.2 | TX seq=714 arm=1 e=-0.04mJ n=402
+  515.3 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  515.4 | TX seq=715 arm=2 e=-0.08mJ n=401
+  516.0 | TX seq=716 arm=2 e=-0.07mJ n=401
+  516.6 | TX seq=717 arm=2 e=-0.06mJ n=401
+  517.2 | TX seq=718 arm=2 e=-0.07mJ n=401
+  517.7 | TX seq=719 arm=2 e=-0.06mJ n=401
+  518.3 | TX seq=720 arm=2 e=-0.07mJ n=401
+  518.9 | TX seq=721 arm=2 e=-0.07mJ n=401
+  519.5 | TX seq=722 arm=2 e=-0.05mJ n=401
+  520.1 | TX seq=723 arm=2 e=-0.06mJ n=401
+  520.7 | TX seq=724 arm=2 e=-0.05mJ n=401
+  520.8 | REWARD pdr=1.00 e_rata=-0.06mJ e_norm=0.000 r=1.000 rssi=-35
+  520.9 | TX seq=725 arm=3 e=-0.11mJ n=480
+  521.5 | TX seq=726 arm=3 e=-0.12mJ n=480
+  522.1 | TX seq=727 arm=3 e=-0.13mJ n=480
+  522.7 | TX seq=728 arm=3 e=-0.09mJ n=481
+  523.3 | TX seq=729 arm=3 e=-0.12mJ n=480
+  523.9 | TX seq=730 arm=3 e=-0.11mJ n=480
+  524.5 | TX seq=731 arm=3 e=-0.10mJ n=481
+  525.1 | TX seq=732 arm=3 e=-0.10mJ n=480
+  525.7 | TX seq=733 arm=3 e=-0.11mJ n=480
+  526.3 | TX seq=734 arm=3 e=-0.11mJ n=480
+  526.4 | REWARD pdr=1.00 e_rata=-0.11mJ e_norm=0.000 r=1.000 rssi=-58
+  526.5 | TX seq=735 arm=1 e=-0.03mJ n=401
+  527.1 | TX seq=736 arm=1 e=-0.04mJ n=401
+  527.7 | TX seq=737 arm=1 e=-0.05mJ n=401
+  528.2 | TX seq=738 arm=1 e=-0.06mJ n=401
+  528.8 | TX seq=739 arm=1 e=-0.03mJ n=401
+  529.4 | TX seq=740 arm=1 e=-0.03mJ n=401
+  530.0 | TX seq=741 arm=1 e=-0.03mJ n=401
+  530.6 | TX seq=742 arm=1 e=-0.03mJ n=401
+  531.2 | TX seq=743 arm=1 e=-0.04mJ n=401
+  531.7 | TX seq=744 arm=1 e=-0.03mJ n=400
+  531.9 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  532.0 | TX seq=745 arm=2 e=-0.06mJ n=402
+  532.5 | TX seq=746 arm=2 e=-0.07mJ n=401
+  533.1 | TX seq=747 arm=2 e=-0.07mJ n=401
+  533.7 | TX seq=748 arm=2 e=-0.08mJ n=401
+  534.3 | TX seq=749 arm=2 e=-0.06mJ n=401
+  534.9 | TX seq=750 arm=2 e=-0.08mJ n=401
+  535.5 | TX seq=751 arm=2 e=-0.06mJ n=401
+  536.0 | TX seq=752 arm=2 e=-0.07mJ n=401
+  536.6 | TX seq=753 arm=2 e=-0.06mJ n=401
+  537.2 | TX seq=754 arm=2 e=-0.07mJ n=401
+  537.3 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-58
+  537.4 | TX seq=755 arm=3 e=-0.10mJ n=480
+  538.0 | TX seq=756 arm=3 e=-0.11mJ n=480
+  538.6 | TX seq=757 arm=3 e=-0.11mJ n=481
+  539.2 | TX seq=758 arm=3 e=-0.11mJ n=480
+  539.8 | TX seq=759 arm=3 e=-0.09mJ n=480
+  540.4 | TX seq=760 arm=3 e=-0.09mJ n=480
+  541.0 | TX seq=761 arm=3 e=-0.11mJ n=480
+  541.6 | TX seq=762 arm=3 e=-0.11mJ n=480
+  542.2 | TX seq=763 arm=3 e=-0.10mJ n=480
+  542.8 | TX seq=764 arm=3 e=-0.13mJ n=480
+  543.0 | REWARD pdr=1.00 e_rata=-0.11mJ e_norm=0.000 r=1.000 rssi=-58
+  543.0 | TX seq=765 arm=1 e=-0.06mJ n=402
+  543.6 | TX seq=766 arm=1 e=-0.04mJ n=401
+  544.2 | TX seq=767 arm=1 e=-0.04mJ n=401
+  544.8 | TX seq=768 arm=1 e=-0.04mJ n=401
+  545.4 | TX seq=769 arm=1 e=-0.04mJ n=401
+  546.0 | TX seq=770 arm=1 e=-0.05mJ n=401
+  546.5 | TX seq=771 arm=1 e=-0.05mJ n=401
+  547.1 | TX seq=772 arm=1 e=-0.03mJ n=401
+  547.7 | TX seq=773 arm=1 e=-0.03mJ n=401
+  548.3 | TX seq=774 arm=1 e=-0.03mJ n=401
+  548.4 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-58
+  548.5 | TX seq=775 arm=2 e=-0.05mJ n=401
+  549.1 | TX seq=776 arm=2 e=-0.07mJ n=401
+  549.7 | TX seq=777 arm=2 e=-0.07mJ n=401
+  550.3 | TX seq=778 arm=2 e=-0.07mJ n=401
+  550.8 | TX seq=779 arm=2 e=-0.06mJ n=401
+  551.4 | TX seq=780 arm=2 e=-0.07mJ n=401
+  552.0 | TX seq=781 arm=2 e=-0.07mJ n=401
+  552.6 | TX seq=782 arm=2 e=-0.06mJ n=401
+  553.2 | TX seq=783 arm=2 e=-0.08mJ n=401
+  553.8 | TX seq=784 arm=2 e=-0.07mJ n=401
+  553.9 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-59
+  554.0 | TX seq=785 arm=3 e=-0.11mJ n=480
+  554.6 | TX seq=786 arm=3 e=-0.11mJ n=480
+  555.2 | TX seq=787 arm=3 e=-0.10mJ n=480
+  555.8 | TX seq=788 arm=3 e=-0.10mJ n=480
+  556.4 | TX seq=789 arm=3 e=-0.09mJ n=480
+  557.0 | TX seq=790 arm=3 e=-0.10mJ n=481
+  557.6 | TX seq=791 arm=3 e=-0.11mJ n=480
+  558.2 | TX seq=792 arm=3 e=-0.10mJ n=480
+  558.8 | TX seq=793 arm=3 e=-0.11mJ n=480
+  559.4 | TX seq=794 arm=3 e=-0.08mJ n=480
+  559.5 | REWARD pdr=1.00 e_rata=-0.10mJ e_norm=0.000 r=1.000 rssi=-59
+  559.6 | TX seq=795 arm=1 e=-0.05mJ n=401
+  560.2 | TX seq=796 arm=1 e=-0.04mJ n=401
+  560.8 | TX seq=797 arm=1 e=-0.05mJ n=401
+  561.3 | TX seq=798 arm=1 e=-0.03mJ n=401
+  561.9 | TX seq=799 arm=1 e=-0.03mJ n=401
+  562.5 | TX seq=800 arm=1 e=-0.06mJ n=401
+  563.1 | TX seq=801 arm=1 e=-0.05mJ n=401
+  563.7 | TX seq=802 arm=1 e=-0.05mJ n=401
+  564.3 | TX seq=803 arm=1 e=-0.04mJ n=401
+  564.8 | TX seq=804 arm=1 e=-0.05mJ n=401
+  565.0 | REWARD pdr=1.00 e_rata=-0.04mJ e_norm=0.000 r=1.000 rssi=-59
+  565.0 | TX seq=805 arm=2 e=-0.08mJ n=401
+  565.6 | TX seq=806 arm=2 e=-0.07mJ n=401
+  566.2 | TX seq=807 arm=2 e=-0.08mJ n=401
+  566.8 | TX seq=808 arm=2 e=-0.07mJ n=401
+  567.4 | TX seq=809 arm=2 e=-0.06mJ n=401
+  568.0 | TX seq=810 arm=2 e=-0.06mJ n=401
+  568.6 | TX seq=811 arm=2 e=-0.05mJ n=401
+  569.1 | TX seq=812 arm=2 e=-0.08mJ n=401
+  569.7 | TX seq=813 arm=2 e=-0.08mJ n=401
+  570.3 | TX seq=814 arm=2 e=-0.07mJ n=401
+  570.4 | REWARD pdr=1.00 e_rata=-0.07mJ e_norm=0.000 r=1.000 rssi=-59
+  570.5 | TX seq=815 arm=3 e=-0.10mJ n=481
+  571.1 | TX seq=816 arm=3 e=-0.10mJ n=481
+  571.7 | TX seq=817 arm=3 e=-0.10mJ n=480
+  572.3 | TX seq=818 arm=3 e=-0.08mJ n=480
+  572.9 | TX seq=819 arm=3 e=-0.12mJ n=480
+  573.5 | TX seq=820 arm=3 e=-0.12mJ n=480
+  574.1 | TX seq=821 arm=3 e=-0.10mJ n=480
+  574.7 | TX seq=822 arm=3 e=-0.09mJ n=480

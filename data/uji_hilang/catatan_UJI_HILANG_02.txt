@@ -1,0 +1,51 @@
+UJI PENYISIPAN KEHILANGAN PAKET UJI_HILANG_02 (pesan Pembimbing I 25 Nov 2026, butir 7c dan 7d)
+==========================================================================================
+Harapan ditulis dan di-commit SEBELUM uji: docs/SYARAT_PASANGAN_FIRMWARE_25NOV2026.md (commit 73ee956).
+Catatan ini hanya memuat hasil; dokumen harapan tidak diubah.
+
+Firmware:
+  gateway-1.5  sha256 2b4aee16... (data/build/gateway-1.5_firmware.bin), tidak diprogram ulang sejak 21 Nov
+  node-1.3     env uji_hilang, commit 73ee956, sha256 46e596fa768485639691bc978c9f3b7b7e1b5fac91bde9f533b905ee28f9cc81
+               (data/build/node-1.3-uji_hilang_73ee956_firmware.bin), verify_flash OK
+               (flash_verify_node13_ujihilang_73ee956_25nov.txt), MAC ac:67:b2:3c:84:24
+Susunan: rakitan beku 20 Nov, jarak meja seperti rekaman resmi; gateway di charger, log CP2102 GATEWAY
+(COM25), TXD tidak dipasang (ID BELUM-DISET, tidak diperlukan). Node dicatu USB papannya sendiri (COM11),
+saklar OFF. Bank 7 x 100 ohm terpasang di Vin- INA219 untuk menguras SEL-B1 (persiapan 7e); karena itu
+energi pada log uji ini memuat arus bank dan bukan besaran uji. vbatt bus di bawah beban 3,96 -> 3,94 V.
+Rekaman: 25 Nov 2026 sekitar 23:18, 1200 s, tools/rekam.py --gateway COM25 --node COM11 --reset-node
+  berkas UJI_HILANG_02_gateway.csv dan UJI_HILANG_02_node.txt
+Pemeriksa: python tools/cek_uji_hilang.py --awalan data/uji_hilang/UJI_HILANG_02 -> kode keluar 0
+  keluaran lengkap: cek_UJI_HILANG_02.txt
+Boot pertama mencetak RESET AGEN "RTC RAM kosong atau rusak": sesuai harapan, penanda RTC berganti ke WUC3.
+
+HASIL PER KASUS
+  kasus 0 {}          20 siklus, 20 lulus
+  kasus 1 {5}         20 siklus, 20 lulus
+  kasus 2 {4,5}       20 siklus, 20 lulus
+  kasus 3 {8,9}       20 siklus, 20 lulus
+  kasus 4 {7,8,9}     20 siklus, 20 lulus
+  kasus 5 {0}         19 siklus, 19 lulus (satu siklus kehilangan 1 paket karena kanal; n node = n ACK = DATA = 8)
+  kasus 6 {0..9}      19 siklus, 19 lulus   (baru, 7c)
+  kasus 7 {0,1,2}     19 siklus, 19 lulus   (baru, 7c)
+  kasus 8 {} ACK diabaikan  19 siklus, 19 lulus   (baru, 7d)
+  HASIL: SEMUA KASUS LULUS. ACK_TOLAK 0, GATEWAY_BOOT 0. Satu siklus terpotong akhir rekaman (dikecualikan).
+
+Perilaku terhadap harapan:
+  Kasus 6: node ACK timeout, gateway tanpa ACK dan tanpa DATA untuk siklus itu, siklus berikutnya terbuka.
+    SESUAI. Jeda tanpa DATA sampai paket indeks 3 siklus berikutnya: 10,50 sampai 10,85 s (rata-rata 10,67 s,
+    19 kejadian). Harapan tertulis 9,8 sampai 10,1 s. Selisih sekitar 0,6 s berasal dari kekeliruan pada
+    harapan: radio_scan_beacon() selalu memindai penuh 1,2 s dan baru memutuskan masuk contact window di akhir
+    pindaian (radio.cpp), bukan saat beacon pertama tertangkap. Dengan pindaian penuh, masuk window sekitar
+    8,8 s sesudah paket terakhir gateway, dan paket indeks 3 sekitar 10,6 s, cocok dengan hasil ukur.
+  Kasus 7: gateway membuka siklus dari paket indeks 3 dengan penanda yang benar, ACK n=7 diterima node, tanpa
+    ACK_TOLAK dan timeout. SESUAI.
+  Kasus 8: node ACK timeout, gateway menerima 10 paket dan mengirim ACK berpenanda siklus itu (n = DATA = 10).
+    SESUAI. Jeda tanpa DATA dari paket terakhir siklus itu sampai paket pertama siklus berikutnya:
+    7,78 sampai 7,81 s (rata-rata 7,79 s), di dalam harapan 7,1 sampai 8,2 s.
+
+Jawaban butir 7d dari data:
+  - Seluruh paket satu siklus hilang di uplink: beacon diam TIDAK menambah jeda (sudah berakhir sebelum node
+    memindai). Node kembali menerima sekitar 1,3 s sesudah ACK timeout (pindaian penuh 1,2 s).
+  - Gateway menerima siklus tetapi ACK hilang: node buta sekitar 7,8 s sesudah paket terakhir siklus itu,
+    karena beacon diam 7 s. Pada 30 km/jam setara sekitar 65 m; di S7 (zona nominal 100 m, 12 s) sisa zona
+    praktis habis. Firmware penelitian tidak diubah; pilihan perbaikan dicatat di dokumen syarat.

@@ -1,0 +1,13 @@
+Modul CP2102 kedua (pengganti FT232RL untuk log node), 18 Nov 2026.
+
+Loopback (jumper TXD-RXD), modul sendirian di port USB-C lewat adaptor ke A: 20/20 blok cocok pada 9600,
+115200, 460800, 921600 baud. Percobaan pertama 0/20 (jumper belum menyambung), lulus sesudah jumper dibetulkan.
+Nomor seri juga 0001 (sama dengan CP2102 pertama, node, dan gateway).
+
+Kedua modul tercolok bersamaan (modul baru dicolok lebih dulu):
+  USB-C (adaptor ke A)  Port_#0001.Hub_#0002  COM11  USB\VID_10C4&PID_EA60\0001            -> modul NODE
+  USB-A                 Port_#0002.Hub_#0002  COM25  USB\VID_10C4&PID_EA60\6&A7D41BF&0&2  -> modul GATEWAY
+Karena nomor seri sama, modul yang dicolok lebih dulu mendapat COM11 dan modul kedua mendapat COM menurut
+lokasi port. Nomor COM dapat bertukar bila urutan colok berubah. Aturan: kenali modul dari LOKASI port
+(Port_#0001 = USB-C = node, Port_#0002 = USB-A = gateway), selalu colok tiap modul di port yang sama
+(modul diberi tanda), dan pastikan port gateway dengan perintah S sebelum merekam.

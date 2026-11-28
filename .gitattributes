@@ -1,0 +1,2 @@
+# Log dan catatan uji disimpan byte demi byte supaya sha256 di catatan tetap cocok
+data/** -text

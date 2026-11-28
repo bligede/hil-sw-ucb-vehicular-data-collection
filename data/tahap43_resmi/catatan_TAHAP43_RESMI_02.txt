@@ -1,0 +1,24 @@
+Rekaman resmi Tahap 4.3: TAHAP43_RESMI_02, 21 Nov 2026 18:41:09-18:57:09. STATUS: DITERIMA (semua kriteria lulus).
+
+Firmware dan rakitan sama dengan TAHAP43_RESMI_01 (tidak ada pemrograman ulang sejak verify_flash 21 Nov; log
+verify_flash di folder ini). Node e775aedb (E_maks 80,5 mJ), gateway-1.4 1c68c229, rakitan beku 20 Nov.
+
+Prosedur baru: S dan W TAHAP43_RESMI_02 lewat CP2102 TXD-200 ohm-RX0 pukul 18:40:07 (perintah_sebelum_rekam_02.txt),
+lalu kabel TXD dicabut di sisi modul CP2102 dengan gateway tetap menyala; LCD tetap menampilkan ID (operator).
+Node dinyalakan sesudah perekaman berjalan (boot dingin, reset agen).
+
+Hasil:
+- ID window di semua 1394 baris DATA: TAHAP43_RESMI_02
+- GATEWAY_BOOT 0, rst 0, FATAL 0, TOLAK 0, RADIO_REINIT 0; node: POWERON 1 (awal), brownout 0, ACK timeout 0
+- ACK dini: 0 (rekonstruksi.py lampiran 2 Nov: 137 benar, 3 timeout_window = batas window 240 s sesuai rancangan,
+  semua paket 7/7 diterima, 1 keputusan terakhir terpotong akhir rekaman)
+- replay indeks: 141 dari 141 cocok, selisih terbesar 7,22e-07, reset agen 1
+- ACK gateway 140 = siklus node yang selesai 140 (137 + 3); keputusan ke-141 sedang berjalan saat perekaman berhenti
+- log utuh: kedua log 18:41:09-18:57:09, log node sejak POWERON; ts_ms tidak turun; seq 0-1393, 0 paket hilang;
+  celah 3 x 60 s = cooldown sesudah window 240 s
+- RSSI dan SNR awal (10 paket pertama): -63 sampai -68 dBm, SNR 10,8-12,2 dB; median RSSI -64 dBm, SNR 11,8 dB
+- pilihan arm: arm 1 89, arm 2 39, arm 3 10, arm 4 3; durasi DATA 15,81 menit
+Perbaikan prosedur berikutnya: matikan node lebih dulu, baru hentikan perekaman, supaya keputusan terakhir tidak terpotong.
+
+Posisi (dilaporkan operator 25 Nov 2026, tidak dicatat saat rekaman): node 50 cm dari gateway, sejajar,
+tinggi antena sama, kedua antena tegak; susunan seperti foto butir4_pembekuan/susunan-meja.jpeg.

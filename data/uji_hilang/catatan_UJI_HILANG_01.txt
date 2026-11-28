@@ -1,0 +1,60 @@
+UJI PENYISIPAN KEHILANGAN PAKET B.3 (UJI_HILANG_01), 21 November 2026
+=====================================================================
+Dasar: catatan Pembimbing I 1 Nov 2026 butir B.3 (penutupan siklus berbasis posisi paket).
+Kriteria beliau: pada setiap kasus node mendengar ACK dan jumlah pada ACK sama dengan
+jumlah paket yang tercatat di gateway.
+
+Firmware (pasangan baru, harus dipasang berpasangan):
+  gateway-1.5  env esp32dev, commit 41ed7e5, sha256 2b4aee162ecf9af22ffce8872aaefe800418dfb608a94f4fa1e628e9942ff748
+               data/build/gateway-1.5_firmware.bin, ditulis ke ESP32 gateway lepas rangkaian
+               (MAC 28:05:a5:0f:f9:38), verify_flash OK (data/uji_gateway/flash_verify_gateway15_21nov.txt)
+  node-1.3     env uji_hilang (-DUJI_HILANG), commit 41ed7e5, sha256 1d330cc26d1bf4839d3363c940f0c654bdcc3012f22c101b01bd53056b3e8dd6
+               data/build/node-1.3-uji_hilang_firmware.bin, MAC ac:67:b2:3c:84:24, verify_flash OK
+               (data/uji_gateway/flash_verify_node13_ujihilang_21nov.txt)
+
+Susunan: rakitan beku 20 Nov, gateway di charger beku + log lewat CP2102 GATEWAY (COM25, USB-A),
+TXD tidak dipasang (ID window BELUM-DISET, tidak dibutuhkan uji ini). Node dicatu USB papannya
+sendiri (COM11, USB-C), saklar node OFF karena SEL-B1 sedang diisi lewat USB TP4056; karena itu
+energi terbaca ~0 mJ (arus USB tidak lewat INA219). Energi bukan besaran uji ini.
+
+Rekaman: 21 Nov 2026 20:41:39, 900 s, tools/rekam.py --gateway COM25 --node COM11 --reset-node
+  berkas UJI_HILANG_01_gateway.csv dan UJI_HILANG_01_node.txt
+Pemeriksa: python tools/cek_uji_hilang.py --awalan data/uji_hilang/UJI_HILANG_01  -> kode keluar 0
+
+Pola kasus berputar tiap siklus: 0 {}, 1 {5}, 2 {4,5}, 3 {8,9}, 4 {7,8,9}, 5 {0}
+
+HASIL PER KASUS (n node = n ACK gateway = jumlah DATA gateway pada tiap siklus):
+  kasus 0 {}       22 siklus, 22 lulus
+  kasus 1 {5}      21 siklus, 21 lulus
+  kasus 2 {4,5}    21 siklus, 21 lulus
+  kasus 3 {8,9}    21 siklus, 21 lulus
+  kasus 4 {7,8,9}  21 siklus, 21 lulus
+  kasus 5 {0}      21 siklus, 21 lulus
+  HASIL: SEMUA KASUS LULUS
+
+Pemeriksaan tambahan:
+  GATEWAY_BOOT selama rekaman: 0 (satu baris NODE_RESET karena reset node yang disengaja oleh rekam.py)
+  ACK_TOLAK di node: 0; ACK timeout di node: 0
+  Paket dipancarkan node sesudah reset 1092, diterima gateway 1091. Satu-satunya yang hilang karena
+    kanal adalah seq 0 (paket pertama sesudah boot dingin). Gateway mencatat 9 dan mengirim ACK n=9,
+    node menerima n=9, jadi kriteria tetap terpenuhi. Sebab hilangnya seq 0 tidak diketahui.
+  Jeda ACK dari paket terakhir yang diterima (ts gateway):
+    indeks terakhir 9 (siklus lengkap, {5}, {4,5}, {0})   112-113 ms  (85 siklus; ACK segera)
+    indeks terakhir 7 (kasus {8,9})                       1402-1454 ms (21 siklus)
+    indeks terakhir 6 (kasus {7,8,9})                     1998-2075 ms (21 siklus)
+    Sesuai rumus tenggat (9 - k) x T_int + ACK_JEDA_MS + (100 ms + 2 %). Node tetap mendengar ACK
+    pada kasus terburuk {7,8,9} di semua 21 siklus.
+  ACK gateway tanpa pasangan siklus node sah: 5 (seq_awal 40, 50, 430, 851, 1276)
+    40 dan 50: siklus node sebelum reset rekam.py (node berjalan sejak tombol BOOT dilepas).
+      Siklus 50 hanya 1 paket (indeks 1) dan ditutup tenggat 4985 ms: tenggat bekerja juga untuk
+      siklus terpotong.
+    430, 851, 1276: siklus yang dipotong timeout_window node (240 s). Gateway menutupnya lewat
+      tenggat (1 paket indeks 0: 5582 ms, terpanjang yang teramati, di bawah BEACON_SENYAP_MS
+      7000 ms). Node sudah keluar window dan tidak mendengarkan; ACK itu tidak masuk reward.
+
+Status: B.3 terbukti di papan untuk lima kasus minimal Pembimbing I. Firmware penelitian belum
+diganti: rekaman resmi Tahap 4.3 memakai node-1.2 (e775aedb) + gateway-1.4 (1c68c229). Pasangan
+node-1.3 + gateway-1.5 mengubah hash keduanya; dipakai untuk Tahap berikutnya hanya sesudah
+Pembimbing I menyetujui. Posisi papan sesudah uji ini: gateway memuat gateway-1.5, node memuat
+node-1.3 uji_hilang. Sebelum rekaman resmi apa pun dengan pasangan lama, tulis ulang gateway-1.4
+(lepas rangkaian) dan node-1.2 e775aedb, lalu verify_flash.
