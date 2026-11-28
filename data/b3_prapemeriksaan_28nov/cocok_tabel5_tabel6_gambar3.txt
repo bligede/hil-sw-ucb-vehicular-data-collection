@@ -1,0 +1,215 @@
+PRA-PEMERIKSAAN BUTIR B.3: COCOKKAN TABLE 5, TABLE 6, DAN FIGURE 3
+Artikel Smart Techno (naskah v5 revisi) lawan keluaran tools/prevalidasi_swucb.py
+Tanggal: 28 November 2026
+Status: uji coba awal, BUKAN release resmi. Tidak ada release git, commit, atau push.
+Naskah artikel dan berkas di D:\Wahyu\TESIS\dokumen hanya dibaca, tidak diubah.
+
+
+1. COMMIT DAN LINGKUNGAN
+
+Repo                : D:\Wahyu\TESIS\firmware
+HEAD                : 0b6013b2e3f21cad7d61c81a7cd3907c300617c8 (28 Nov 2026 21:56)
+Commit firmware     : 73ee9561cf6361bb73c162048f6b16f78c94d774 (25 Nov 2026 21:19),
+                      pasangan node-1.3 (swucb/ucb1/sweep) dan gateway-1.5
+Selisih 73ee956..HEAD di luar data/: hanya .gitattributes dan .gitignore.
+tools/prevalidasi_swucb.py identik pada kedua commit (blob 5caeaae4a51d36c73aef0b36d58b52c1a3067cb0;
+sha256 berkas kerja 473f349b4e9782cd98aa723c439d7de0874e83e51ab64c92aa3f693abe30457c).
+Pohon kerja bersih sebelum dan sesudah jalan (git status hanya menunjukkan folder baru ini).
+Konstanta skrip sama dengan node/src/config/params.h: W_SIZE 50, XI 0.05.
+Python 3.12.10, matplotlib 3.11.1, numpy 2.5.2.
+Naskah: D:\Wahyu\TESIS\dokumen\jurnal\smart_techno_wahyu_v5_revisi.docx
+        (sha256 1233ba9f0daef61cfedff1321d1f70eee0995a2b9287e2c88ffac3d88e6bc6dc), dibaca dengan python-docx.
+
+
+2. PERINTAH YANG DIJALANKAN
+
+Skrip menghentikan diri sesudah --sapuan (return di main), jadi --sapuan dan --gambar-artikel
+tidak dapat dijalankan dalam satu perintah; keduanya dijalankan terpisah. Kedua opsi menulis
+ke path yang diberikan, tidak ke lokasi tetap di repo, sehingga tidak ada berkas ter-commit
+yang tertimpa dan git checkout tidak diperlukan.
+
+Dari folder D:\Wahyu\TESIS\firmware\tools, dengan PYTHONIOENCODING=utf-8:
+
+(a) C:/Users/user/AppData/Local/Programs/Python/Python312/python.exe prevalidasi_swucb.py
+        --sapuan ../data/b3_prapemeriksaan_28nov/sapuan_xi_w.csv
+    stdout lengkap: keluaran_prevalidasi_sapuan.txt
+    mulai 21:57:56, selesai 21:58:19 (WITA, +0800), 23,1 detik, kode keluar 0
+
+(b) C:/Users/user/AppData/Local/Programs/Python/Python312/python.exe prevalidasi_swucb.py
+        --gambar-artikel ../data/b3_prapemeriksaan_28nov/figure3_baru.png --xi 0.05 --w 50
+    stdout: keluaran_prevalidasi_gambar.txt
+    mulai 21:58:31, selesai 21:58:41, 10,0 detik, kode keluar 0
+    (--xi 0.05 --w 50 sama dengan nilai bawaan argparse dan dengan pasangan TERPILIH pada (a))
+
+Total waktu jalan: sekitar 33 detik.
+
+Keluaran (a) memuat: "Pemeriksaan: SWUCBCepat identik dengan SWUCB pada 3 x 500 keputusan."
+dan "TERPILIH: xi = 0.05, W = 50".
+sha256 sapuan_xi_w.csv: 9ed0bf2000a4ca5a7eaa4fea2911de5e3653683ff226c6e22a8eb3b686e56285
+
+
+3. TABLE 5 (naskah: tabel docx ke-6, "SW-UCB and UCB1 with xi = 0.05 and W = 50")
+
+Format sel: rata-rata (median; jumlah gagal) untuk dominansi, rata-rata (jumlah gagal) untuk
+greedy. Sumber skrip: blok "Table 5 (seed 1001-1200)" di keluaran_prevalidasi_sapuan.txt.
+
+g     | ukuran                    | agen   | naskah            | keluaran skrip    | hasil
+0.3   | Dominance re-convergence  | SW-UCB | 6.8 (6.0; 0)      | 6.8 (6.0; 0)      | cocok
+0.3   | Dominance re-convergence  | UCB1   | 74.8 (56.0; 12)   | 74.8 (56.0; 12)   | cocok
+0.3   | Greedy switch             | SW-UCB | 10.7 (0)          | 10.7 (0)          | cocok
+0.3   | Greedy switch             | UCB1   | 91.3 (12)         | 91.3 (12)         | cocok
+0.3   | Cumulative regret         | SW-UCB | 21.7              | 21.7              | cocok
+0.3   | Cumulative regret         | UCB1   | 46.3              | 46.3              | cocok
+0.3   | Optimal-arm share         | SW-UCB | 90.8%             | 90.8%             | cocok
+0.3   | Optimal-arm share         | UCB1   | 95.9%             | 95.9%             | cocok
+0.1   | Dominance re-convergence  | SW-UCB | 14.8 (9.0; 0)     | 14.8 (9.0; 0)     | cocok
+0.1   | Dominance re-convergence  | UCB1   | 88.5 (42.0; 31)   | 88.5 (42.0; 31)   | cocok
+0.1   | Greedy switch             | SW-UCB | 17.7 (0)          | 17.7 (0)          | cocok
+0.1   | Greedy switch             | UCB1   | 121.2 (35)        | 121.2 (35)        | cocok
+0.1   | Cumulative regret         | SW-UCB | 21.6              | 21.6              | cocok
+0.1   | Cumulative regret         | UCB1   | 24.1              | 24.1              | cocok
+0.1   | Optimal-arm share         | SW-UCB | 75.1%             | 75.1%             | cocok
+0.1   | Optimal-arm share         | UCB1   | 87.8%             | 87.8%             | cocok
+0.03  | Dominance re-convergence  | SW-UCB | 31.2 (19.5; 0)    | 31.2 (19.5; 0)    | cocok
+0.03  | Dominance re-convergence  | UCB1   | 141.8 (50.0; 79)  | 141.8 (50.0; 79)  | cocok
+0.03  | Greedy switch             | SW-UCB | 28.9 (0)          | 28.9 (0)          | cocok
+0.03  | Greedy switch             | UCB1   | 176.3 (87)        | 176.3 (87)        | cocok
+0.03  | Cumulative regret         | SW-UCB | 17.6              | 17.6              | cocok
+0.03  | Cumulative regret         | UCB1   | 15.4              | 15.4              | cocok
+0.03  | Optimal-arm share         | SW-UCB | 54.9%             | 54.9%             | cocok
+0.03  | Optimal-arm share         | UCB1   | 66.5%             | 66.5%             | cocok
+
+Table 5: 24 sel, 42 angka, 24 cocok, 0 beda.
+
+Angka di keterangan Table 5 (pasangan yang sama-sama berpindah, dipakai untuk selisih rata-rata
+dan selang bootstrap): naskah greedy 188, 165, 113 dan dominansi 188, 169, 121. Keluaran skrip:
+greedy 188, 165, 113 pasangan; dominansi 188, 169, 121 pasangan. Cocok (6 angka).
+
+
+4. TABLE 6 (naskah: tabel docx ke-7, "Sensitivity of the UCB1 baseline to xi")
+
+Format sel: rata-rata (jumlah gagal). Sumber skrip: blok "Table 6 (seed 1001-1200)".
+
+g     | agen                     | kolom             | naskah       | keluaran skrip | hasil
+0.3   | SW-UCB (xi 0.05, W 50)   | Greedy switch     | 10.7 (0)     | 10.7 (0)       | cocok
+0.3   | SW-UCB (xi 0.05, W 50)   | Dominance         | 6.8 (0)      | 6.8 (0)        | cocok
+0.3   | SW-UCB (xi 0.05, W 50)   | Cumulative regret | 21.7         | 21.7           | cocok
+0.3   | UCB1, xi = 0.05          | Greedy switch     | 91.3 (12)    | 91.3 (12)      | cocok
+0.3   | UCB1, xi = 0.05          | Dominance         | 74.8 (12)    | 74.8 (12)      | cocok
+0.3   | UCB1, xi = 0.05          | Cumulative regret | 46.3         | 46.3           | cocok
+0.3   | UCB1, xi = 0.1           | Greedy switch     | 78.3 (1)     | 78.3 (1)       | cocok
+0.3   | UCB1, xi = 0.1           | Dominance         | 50.7 (0)     | 50.7 (0)       | cocok
+0.3   | UCB1, xi = 0.1           | Cumulative regret | 34.2         | 34.2           | cocok
+0.3   | UCB1, xi = 0.2           | Greedy switch     | 83.7 (1)     | 83.7 (1)       | cocok
+0.3   | UCB1, xi = 0.2           | Dominance         | 29.5 (0)     | 29.5 (0)       | cocok
+0.3   | UCB1, xi = 0.2           | Cumulative regret | 24.8         | 24.8           | cocok
+0.3   | UCB1, xi = 0.5           | Greedy switch     | 161.2 (10)   | 161.2 (10)     | cocok
+0.3   | UCB1, xi = 0.5           | Dominance         | 11.6 (0)     | 11.6 (0)       | cocok
+0.3   | UCB1, xi = 0.5           | Cumulative regret | 22.5         | 22.5           | cocok
+0.1   | SW-UCB (xi 0.05, W 50)   | Greedy switch     | 17.7 (0)     | 17.7 (0)       | cocok
+0.1   | SW-UCB (xi 0.05, W 50)   | Dominance         | 14.8 (0)     | 14.8 (0)       | cocok
+0.1   | SW-UCB (xi 0.05, W 50)   | Cumulative regret | 21.6         | 21.6           | cocok
+0.1   | UCB1, xi = 0.05          | Greedy switch     | 121.2 (35)   | 121.2 (35)     | cocok
+0.1   | UCB1, xi = 0.05          | Dominance         | 88.5 (31)    | 88.5 (31)      | cocok
+0.1   | UCB1, xi = 0.05          | Cumulative regret | 24.1         | 24.1           | cocok
+0.1   | UCB1, xi = 0.1           | Greedy switch     | 111.5 (7)    | 111.5 (7)      | cocok
+0.1   | UCB1, xi = 0.1           | Dominance         | 45.6 (2)     | 45.6 (2)       | cocok
+0.1   | UCB1, xi = 0.1           | Cumulative regret | 17.7         | 17.7           | cocok
+0.1   | UCB1, xi = 0.2           | Greedy switch     | 149.7 (7)    | 149.7 (7)      | cocok
+0.1   | UCB1, xi = 0.2           | Dominance         | 25.5 (0)     | 25.5 (0)       | cocok
+0.1   | UCB1, xi = 0.2           | Cumulative regret | 17.2         | 17.2           | cocok
+0.1   | UCB1, xi = 0.5           | Greedy switch     | 193.7 (6)    | 193.7 (6)      | cocok
+0.1   | UCB1, xi = 0.5           | Dominance         | 10.3 (0)     | 10.3 (0)       | cocok
+0.1   | UCB1, xi = 0.5           | Cumulative regret | 25.3         | 25.3           | cocok
+0.03  | SW-UCB (xi 0.05, W 50)   | Greedy switch     | 28.9 (0)     | 28.9 (0)       | cocok
+0.03  | SW-UCB (xi 0.05, W 50)   | Dominance         | 31.2 (0)     | 31.2 (0)       | cocok
+0.03  | SW-UCB (xi 0.05, W 50)   | Cumulative regret | 17.6         | 17.6           | cocok
+0.03  | UCB1, xi = 0.05          | Greedy switch     | 176.3 (87)   | 176.3 (87)     | cocok
+0.03  | UCB1, xi = 0.05          | Dominance         | 141.8 (79)   | 141.8 (79)     | cocok
+0.03  | UCB1, xi = 0.05          | Cumulative regret | 15.4         | 15.4           | cocok
+0.03  | UCB1, xi = 0.1           | Greedy switch     | 161.0 (33)   | 161.0 (33)     | cocok
+0.03  | UCB1, xi = 0.1           | Dominance         | 65.8 (12)    | 65.8 (12)      | cocok
+0.03  | UCB1, xi = 0.1           | Cumulative regret | 13.1         | 13.1           | cocok
+0.03  | UCB1, xi = 0.2           | Greedy switch     | 180.8 (24)   | 180.8 (24)     | cocok
+0.03  | UCB1, xi = 0.2           | Dominance         | 34.2 (0)     | 34.2 (0)       | cocok
+0.03  | UCB1, xi = 0.2           | Cumulative regret | 15.3         | 15.3           | cocok
+0.03  | UCB1, xi = 0.5           | Greedy switch     | 201.5 (40)   | 201.5 (40)     | cocok
+0.03  | UCB1, xi = 0.5           | Dominance         | 17.7 (0)     | 17.7 (0)       | cocok
+0.03  | UCB1, xi = 0.5           | Cumulative regret | 22.0         | 22.0           | cocok
+
+Table 6: 45 sel, 75 angka, 45 cocok, 0 beda.
+
+Cara cocok: teks sel docx dibandingkan sebagai string dengan teks yang disusun dari baris
+keluaran skrip pada format yang sama (satu angka desimal). Pemeriksaan dibuat dengan skrip
+dan dibaca ulang secara manual.
+
+
+5. FIGURE 3
+
+5.1 Gambar yang dicocokkan
+Paragraf keterangan Figure 3 di docx v5 memuat DUA gambar tertanam (tidak di dalam tracked
+change w:del atau w:ins), keduanya juga ada di v4:
+  - media/image4.png (2321 x 1979 piksel, 300 dpi, 15,5 x 13,2 cm): Figure 3 versi kini.
+    Disalin sebagai figure3_naskah_v5_image4.png.
+  - media/image3.png (1414 x 1103 piksel, 150 dpi, 13,2 x 10,3 cm): grafik Tahap 0 lama
+    (judul "single sample trajectory (illustrative only)", histogram re-konvergensi
+    dominansi dengan "SW-UCB (mean 11.9)", "UCB1 (mean 20.8)", dan garis
+    "H-Minor 1 threshold (30 transmissions)"). Disalin sebagai figure3_naskah_v5_image3.png.
+
+5.2 Gambar baru lawan image4 (Figure 3 versi kini)
+  Numerik: berkas PNG identik byte demi byte.
+    sha256 figure3_baru.png            3142ab3bfe9f571ac34faf8e5497368b7534cb18a94c60fde3a69307087815c9
+    sha256 figure3_naskah_v5_image4.png 3142ab3bfe9f571ac34faf8e5497368b7534cb18a94c60fde3a69307087815c9
+    Ukuran sama (2321 x 1979), 0 dari 4.593.259 piksel berbeda, beda maksimum per kanal 0.
+    Karena berkasnya identik, seluruh isi gambar (lintasan contoh seed 1001, kedua histogram,
+    batang 250 untuk ulangan gagal) sama persis dengan keluaran skrip.
+  Visual: sama. Legenda "SW-UCB (mean 10.7; 0 runs never switched)" dan
+    "UCB1 (mean 91.3; 12 runs never switched)" cocok dengan Table 5 (greedy, g = 0.3).
+    Judul panel bawah "Greedy switch time over 200 runs (seeds 1001 to 1200)" cocok dengan
+    keterangan Figure 3 (xi = 0.05, W = 50, reward gap 0.3, 200 runs, gagal ditampilkan di 250).
+  Data gambar terpisah (CSV histogram) tidak disimpan skrip; pembandingan numerik dilakukan
+  pada piksel dan sha256.
+
+5.3 Temuan di luar angka: gambar lama ikut tampil
+  image3 (grafik Tahap 0 lama) tampil tepat di atas Figure 3 versi kini. Halaman 14
+  smart_techno_wahyu_v5_revisi_markup.pdf menunjukkan kedua gambar bertumpuk di atas keterangan
+  Figure 3 (render disimpan: halaman14_markup_v5_figure3.png). Gambar lama ini TIDAK dihasilkan
+  oleh --gambar-artikel dan isinya bertentangan dengan keterangan Figure 3 serta Table 5
+  (rata-rata 11.9 dan 20.8 dengan garis ambang 30, bukan 10.7 dan 91.3). Ini bukan selisih angka
+  tabel, tetapi wajib dilaporkan sebelum naskah diubah. Naskah tidak diubah.
+
+
+6. KESIMPULAN
+
+- Table 5: 24 dari 24 sel cocok (42 angka), ditambah 6 angka keterangan cocok.
+- Table 6: 45 dari 45 sel cocok (75 angka).
+- Total: 69 sel (117 angka dalam sel), 0 beda.
+- Figure 3: gambar baru identik byte demi byte dengan Figure 3 di naskah (image4).
+- Satu temuan untuk dilaporkan ke Pembimbing I: paragraf Figure 3 di v5 (dan v4) juga memuat
+  grafik Tahap 0 lama (image3) yang ikut tercetak di halaman 14. Keputusan menghapusnya
+  menunggu arahan; tidak ada yang diubah.
+- Catatan kecil: kalimat ketersediaan kode di naskah menyebut "using the options --sapuan and
+  --gambar-artikel"; skrip memerlukan dua perintah terpisah (lihat bagian 2).
+- Ini uji coba awal pada HEAD 0b6013b (skrip identik dengan 73ee956). Release resmi
+  smarttechno-2027 belum dibuat dan menunggu persetujuan Pembimbing I.
+- Pada pemeriksaan akhir (22:01), git status menunjukkan tools/hitung_kanal.py berubah
+  (berkas kerja, 88 baris tambah, 3 hapus, waktu ubah 22:01:44). Perubahan itu bukan dari
+  pemeriksaan ini (kedua perintah selesai 21:58:41 dan tidak menyentuh berkas tersebut);
+  kemungkinan dari sesi lain. prevalidasi_swucb.py tidak mengimpor hitung_kanal.py, jadi hasil
+  di atas tidak terpengaruh. Berkas itu dibiarkan apa adanya.
+- Berkas PNG di folder ini tercakup pola *.png di .gitignore, jadi tidak akan ikut git add
+  biasa bila folder ini kelak di-commit.
+
+
+7. BERKAS DI FOLDER INI
+
+keluaran_prevalidasi_sapuan.txt     stdout lengkap perintah (a)
+keluaran_prevalidasi_gambar.txt     stdout perintah (b)
+waktu_jalan_sapuan.txt              waktu mulai/selesai/durasi (a)
+waktu_jalan_gambar.txt              waktu mulai/selesai/durasi (b)
+sapuan_xi_w.csv                     tabel sapuan lengkap dari (a)
+figure3_baru.png                    Figure 3 dari (b)
+figure3_naskah_v5_image4.png        Figure 3 tertanam di naskah v5
+figure3_naskah_v5_image3.png        grafik Tahap 0 lama yang ikut tertanam di paragraf Figure 3
+halaman14_markup_v5_figure3.png     render halaman 14 PDF markup v5
+cocok_tabel5_tabel6_gambar3.txt     berkas ini
