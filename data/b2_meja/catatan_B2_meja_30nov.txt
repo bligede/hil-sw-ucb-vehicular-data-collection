@@ -22,8 +22,15 @@ HARI KERJA DI MEJA (Arahan Lanjutan Tesis 29 Nov 2026, B.2), dikerjakan 30 Nov 2
    sebelum endPacket(). Pengaturan daya tidak diubah. Biner: data/build/gateway-1.5-cek_reg_pa_firmware.bin
    (sha256 4541b8181b6eb9e359011f8cefeebfa0bd564b0f524d06db56f8ed0eaacad1cb).
    Harapan (ditulis sebelum uji): setTxPower(17) lewat PA_BOOST -> RegPaConfig 0x8F, RegPaDac 0x84.
-   Hasil: [diisi sesudah uji papan]
-   Sesudah uji, gateway diprogram kembali dengan biner arsip gateway-1.5 dan diperiksa verify_flash.
+   Hasil (30 Nov 2026 09:10, rekaman CEK_REG_PA_01_gateway.csv, gateway di-reset sengaja di awal rekaman supaya
+   beacon sesudah menyala ikut terekam; GATEWAY_BOOT sebab=1 itu reset sengaja tersebut):
+     5 beacon pertama: PaConfig=0x8F PaDac=0x84 Ocp=0x2B OpMode=0x81 ModemConfig1=0x72 ModemConfig2=0x84
+     5 ACK pertama:    PaConfig=0x8F PaDac=0x84 Ocp=0x2B OpMode=0x81 ModemConfig1=0x72 ModemConfig2=0x84
+   LULUS: RegPaConfig 0x8F (PA_BOOST, OutputPower 15 -> 17 dBm) dan RegPaDac 0x84 pada semua ACK dan beacon.
+   RegOcp 0x2B: pembatas arus aktif, OcpTrim 11 -> 45 + 5 x 11 = 100 mA.
+   Selama rekaman: 83 DATA, 8 ACK, TOLAK 0. Data uji: flash_verify_gateway_cek_reg_pa_30nov.txt.
+   Sesudah uji, gateway diprogram kembali dengan biner arsip gateway-1.5 dan verify_flash OK
+   (flash_verify_gateway15_kembali_30nov.txt).
 
 4. Kasus 6 UJI_HILANG_02 (A.2)
    Log node UJI_HILANG_02 tidak memuat cap waktu awal dan akhir pindaian beacon (perekam menulis keluaran serial

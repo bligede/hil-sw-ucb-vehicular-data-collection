@@ -1,0 +1,2 @@
+30 Nov 2026 09:16 gateway MAC 28:05:a5:0f:f9:38 (ESP32 lepas rangkaian, COM25), write_flash 0x10000 gateway-1.5_firmware.bin (biner arsip) sha256 2b4aee162ecf9af22ffce8872aaefe800418dfb608a94f4fa1e628e9942ff748: Hash of data verified
+-- verify OK (digest matched)

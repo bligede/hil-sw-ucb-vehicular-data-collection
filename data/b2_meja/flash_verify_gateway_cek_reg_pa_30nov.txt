@@ -1,0 +1,2 @@
+30 Nov 2026 08:52 gateway MAC 28:05:a5:0f:f9:38 (ESP32 lepas rangkaian, port USB-C COM11), write_flash 0x10000 gateway-1.5-cek_reg_pa_firmware.bin sha256 4541b8181b6eb9e359011f8cefeebfa0bd564b0f524d06db56f8ed0eaacad1cb: Hash of data verified
+-- verify OK (digest matched)
