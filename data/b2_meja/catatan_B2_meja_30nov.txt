@@ -1,0 +1,41 @@
+HARI KERJA DI MEJA (Arahan Lanjutan Tesis 29 Nov 2026, B.2), dikerjakan 30 Nov 2026.
+
+1. Pasangan firmware (A.1)
+   sha256 lengkap biner yang disetujui (data/build/build_73ee956.txt, sudah lengkap di sana sejak 25 Nov):
+     node-1.3-swucb_73ee956  ed89f19602424b0c59ba643b495008491f5182714e1f92b8b4b45b9f0b4342d1
+     node-1.3-sweep_73ee956  3463200365294ced6b1fce54ed12463f3404a23cff25a05c5adf34fa01f21e00
+     gateway-1.5 (arsip)     2b4aee162ecf9af22ffce8872aaefe800418dfb608a94f4fa1e628e9942ff748
+   Sumber gateway tidak berubah antara 41ed7e5 (tempat biner arsip dibangun, 21 Nov) dan 73ee956 (25 Nov):
+   data/build/git_diff_gateway_41ed7e5_73ee956.txt, 0 baris diff.
+
+2. Rumus RSSI (A.4 butir 2)
+   Node dan gateway memakai pustaka sandeepmistry/LoRa 0.8.0, LoRaClass::packetRssi():
+     RSSI = RegPktRssiValue - (frekuensi < 525 MHz ? 164 : 157)
+   Pada 433 MHz dipakai port LF dengan offset 164, yaitu RSSI = RegPktRssiValue - 164 dBm, sesuai lembar data
+   SX1276/77/78 untuk port LF. Pustaka tidak menambahkan koreksi SNR untuk SNR negatif; pada semua rekaman gate 9
+   SNR median 10,8-12,5 dB, jadi koreksi itu tidak berperan. Node memakai packetRssi() untuk beacon dan ACK;
+   gateway memakai packetRssi() untuk kolom rssi baris DATA.
+
+3. Baca balik register daya gateway (A.4 butir 1)
+   Build uji gateway env cek_reg_pa: gateway-1.5 ditambah cetak "# REGPA" (PaConfig, PaDac, Ocp, OpMode,
+   ModemConfig1, ModemConfig2) untuk lima ACK dan lima beacon pertama, dibaca sesudah isi paket ditulis dan
+   sebelum endPacket(). Pengaturan daya tidak diubah. Biner: data/build/gateway-1.5-cek_reg_pa_firmware.bin
+   (sha256 4541b8181b6eb9e359011f8cefeebfa0bd564b0f524d06db56f8ed0eaacad1cb).
+   Harapan (ditulis sebelum uji): setTxPower(17) lewat PA_BOOST -> RegPaConfig 0x8F, RegPaDac 0x84.
+   Hasil: [diisi sesudah uji papan]
+   Sesudah uji, gateway diprogram kembali dengan biner arsip gateway-1.5 dan diperiksa verify_flash.
+
+4. Kasus 6 UJI_HILANG_02 (A.2)
+   Log node UJI_HILANG_02 tidak memuat cap waktu awal dan akhir pindaian beacon (perekam menulis keluaran serial
+   apa adanya; node hanya mencetak konfigurasi scan=1200ms di banner). Penjelasan jeda 10,50-10,85 s lewat
+   pindaian penuh 1,2 s karena itu tetap DUGAAN, didukung kode radio_scan_beacon() (node/src/modules/radio.cpp),
+   yang selalu memindai T_SCAN_MS penuh sebelum kembali.
+
+5. Teks boot ROM terpotong saat saklar node dimatikan (A.3)
+   Dicatat di docs/DOKUMENTASI_FIRMWARE.md sebagai perilaku saat catu diputus. Tidak diselidiki.
+
+6. Arus bank resistor 28 Nov (A.6)
+   Bank 7 x 100 ohm paralel (14,3 ohm) dipasang dari Vin- INA219 ke GND, yaitu lewat keluaran berproteksi modul
+   pengisi. Arusnya tidak diukur pada 28 Nov. Dari uji kapasitas 21-22 Nov dengan bank yang sama (291 mA pada
+   4,08 V), arus bank pada 3,74-3,60 V sekitar 250-265 mA, ditambah arus node. Mulai 30 Nov sel dikuras langsung
+   di terminal sel, bukan lewat keluaran berproteksi.

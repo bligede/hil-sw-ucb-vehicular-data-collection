@@ -303,6 +303,11 @@ ADXL345 diakses langsung lewat I2C (alamat 0x53; tanpa pustaka). Inisialisasi me
 
 Seluruh nilai dikumpulkan di satu berkas supaya dapat dibekukan sesudah Fase Stabilisasi dan dicocokkan dengan sheet 00-Konfigurasi pada buku kerja.
 
+Perilaku saat catu diputus (dicatat atas Arahan Lanjutan Tesis 29 Nov 2026 A.3): saat saklar node dimatikan, log
+node sering diakhiri potongan teks boot ROM ESP32 (`ets Jun  8 2016 00:2...`) tanpa baris lanjutan. Ini terjadi
+pada KONFIRMASI_7E_01 dan 7E_02 sesudah siklus terakhir, dan tidak diselidiki. Baris itu bukan reset di tengah
+rekaman dan diabaikan oleh pemeriksaan kelengkapan log.
+
 ## 6. Firmware gateway
 
 ### 6.1 Alur program

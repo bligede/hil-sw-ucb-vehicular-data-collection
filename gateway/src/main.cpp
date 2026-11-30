@@ -177,6 +177,34 @@ static void cetak_header_csv() {
     Serial.println("jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az");
 }
 
+#ifdef CETAK_REG_PA
+// Hanya untuk build uji cek_reg_pa (Arahan Lanjutan Tesis 29 Nov 2026 A.4 butir 1): baca balik register
+// daya saat mengirim ACK dan beacon, langsung lewat SPI karena readRegister() pustaka bersifat private.
+// Pengaturan daya TIDAK diubah; build resmi (tanpa -DCETAK_REG_PA) tidak memuat kode ini.
+static uint8_t baca_reg(uint8_t a) {
+    SPI.beginTransaction(SPISettings(8E6, MSBFIRST, SPI_MODE0));   // sama dengan pustaka LoRa
+    digitalWrite(LORA_NSS, LOW);
+    SPI.transfer(a & 0x7F);
+    uint8_t v = SPI.transfer(0);
+    digitalWrite(LORA_NSS, HIGH);
+    SPI.endTransaction();
+    return v;
+}
+
+// Dicetak sesudah beginPacket() dan isi paket ditulis, sebelum endPacket(), untuk lima ACK dan lima beacon
+// pertama sesudah menyala.
+static void cetak_reg_pa(const char *saat) {
+    static uint8_t n_ack = 0, n_beacon = 0;
+    uint8_t &n = (saat[0] == 'A') ? n_ack : n_beacon;
+    if (n >= 5) return;
+    n++;
+    Serial.printf("# REGPA saat=%s ke=%u PaConfig=0x%02X PaDac=0x%02X Ocp=0x%02X OpMode=0x%02X "
+                  "ModemConfig1=0x%02X ModemConfig2=0x%02X\n",
+                  saat, (unsigned)n, baca_reg(0x09), baca_reg(0x4D), baca_reg(0x0B), baca_reg(0x01),
+                  baca_reg(0x1D), baca_reg(0x1E));
+}
+#endif
+
 // ACK 5 byte (protocol.h): penanda, jumlah paket, penanda siklus seq_awal.
 // Baris CSV: "ACK,ts,id,n,seq_awal,,,,,,,"; kolom ke-4 tetap n seperti gateway
 // lama, dibaca olah_siklus.py, ringkas_log.py, dan replay_swucb.py.
@@ -188,6 +216,9 @@ static void kirim_ack(uint8_t n, uint16_t penanda_siklus, uint32_t jeda_ms) {
     LoRa.write(n);
     LoRa.write((uint8_t)(penanda_siklus >> 8));
     LoRa.write((uint8_t)(penanda_siklus & 0xFF));
+#ifdef CETAK_REG_PA
+    cetak_reg_pa("ACK");
+#endif
     LoRa.endPacket();
     LoRa.receive();
 
@@ -400,6 +431,9 @@ void loop() {
         LoRa.beginPacket();
         LoRa.write(BEACON_B0);
         LoRa.write(BEACON_B1);
+#ifdef CETAK_REG_PA
+        cetak_reg_pa("BEACON");
+#endif
         LoRa.endPacket();
         LoRa.receive();
         last_beacon_ms = millis();
