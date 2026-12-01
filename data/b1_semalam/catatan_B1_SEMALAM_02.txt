@@ -1,0 +1,42 @@
+REKAMAN SEMALAM B.1, ulangan 02 (Arahan Lanjutan Tesis 29 Nov 2026, B.1). Ditulis 1 Des 2026.
+Catatan mulai: catatan_B1_SEMALAM_02_mulai.txt. Ringkasan angka: ringkas_B1_SEMALAM_02.txt dan .csv
+(tools/olah_b1.py). Grafik ringkas_B1_SEMALAM_02.png tidak masuk repositori (*.png di .gitignore).
+
+Waktu: perekam 06:23:02 sampai 15:53:03 (34200 s). Node dimatikan Wahyu sekitar 15:43 (baris terakhir log node
+"ets Jun  8 2016 00:22" terpotong, perilaku saat catu node diputus).
+
+1. Ketahanan gateway
+   - Segmen 1: 8,74 jam dari paket pertama sampai paket terakhir sebelum boot ulang pertama, tanpa GATEWAY_BOOT,
+     rst, FATAL, atau RADIO_REINIT.
+   - Sesudahnya dua boot ulang, keduanya dengan pola teks boot "rst:0x3 (SW_RESET)" terpotong lalu
+     "rst:0x1 (POWERON_RESET)" dan "# GATEWAY_BOOT sebab=1". Perkiraan jam dari ts_ms terhadap jam laptop
+     (ketelitian sekitar 1-2 menit): sekitar 15:08 dan sekitar 15:13; boot ulang kedua 250 s sesudah yang pertama.
+   - Sebab yang dilaporkan Wahyu: listrik padam dua kali. Gateway dicatu charger HP dari stopkontak; laptop berbaterai
+     dan tetap merekam.
+   - Seluruh berkas: GATEWAY_BOOT 2, baris rst 4, FATAL 0, RADIO_REINIT 0, TOLAK 0.
+   - Rekaman 01 malam yang sama (batal/): log gateway berhenti 03:39:40, sekitar 4 menit sesudah perekam mulai, tanpa
+     teks boot; LED indikator gateway (dikendalikan firmware) padam, charger HP menyala, kabel terpasang; antena
+     gateway didapati tidak kencang. Sebab berhentinya gateway belum diketahui.
+
+2. Paket dan siklus (node 50 cm)
+   - Node: 48716 TX, 4774 REWARD, 86 ACK timeout, 180 kali masuk window, 95 keluar oleh timeout_window, 0 keluar oleh
+     RSSI ACK, 0 BATTERY_GUARD, 204 DEEPSLEEP_RESET (bangun dari cooldown), 1 POWERON_RESET (saat dinyalakan).
+   - Gateway: 47949 DATA, 4952 ACK. Paket tidak diterima: 767 dari 48716 TX.
+   - Per jam (TX / DATA / ACK timeout): J1 5119/4749/45, J2 5475/5226/31, J3 5391/5357/4, J4 5267/5226/2,
+     J5 5151/5133/0, J6 5215/5170/2, J7 5139/5132/1, J8 5152/5152/0, J9 3787/3785/0, sesudah padam 3020/3019/1.
+     Paket hilang dan ACK timeout terkumpul pada dua jam pertama. Sebabnya belum diketahui.
+
+3. Energi median per arm per jam terhadap vbatt (baris TX node, acuan sweep dingin 21 Nov 42,44/46,23/59,39/80,50 mJ)
+   - vbatt median per jam turun dari 4,16 V (J1) ke 3,93 V (J9) dan 3,91 V (sesudah padam).
+   - Deviasi terhadap acuan: J1 -0,47/-0,63/-0,61/-0,65 %; J5 (4,03 V) -0,05/-0,28/-0,19/-0,24 %;
+     J9 (3,93 V) +0,26/+0,11/+0,25/+0,19 %; sesudah padam (3,91 V) +0,52/+0,37/+0,54/+0,43 %.
+   - Rentang deviasi dari 4,16 V ke 3,91 V: Arm 1 0,99; Arm 2 1,00; Arm 3 1,15; Arm 4 1,08 poin persen.
+   - Semua nilai per jam berada dalam +-1 % terhadap acuan. Tabel lengkap di ringkas_B1_SEMALAM_02.txt.
+
+4. RSSI per jam
+   - Uplink (gateway) median -73 sampai -69 dBm; rentang seluruh rekaman -85 sampai -51 dBm.
+   - ACK (node) median -77 sampai -74 dBm.
+
+5. Lain-lain
+   - id_window BELUM-DISET pada seluruh rekaman: perintah W dari perekam tidak diterapkan gateway (sama dengan 01).
+     Sebab belum diketahui.

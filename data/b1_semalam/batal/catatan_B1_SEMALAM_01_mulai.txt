@@ -1,0 +1,32 @@
+REKAMAN SEMALAM B.1 (Arahan Lanjutan Tesis 29 Nov 2026, B.1), catatan saat mulai. Ditulis 1 Des 2026.
+
+Susunan: sama dengan 7e. Node 50 cm dari gateway, node-1.3-sweep_73ee956 (sha256 3463200365294ced..., verify 28 Nov),
+gateway-1.5 biner arsip (2b4aee16..., verify 30 Nov), rakitan A2 asli, gateway dicatu charger lapangan.
+Laptop tercolok listrik (BatteryStatus 2); sleep dan hibernate saat AC = tidak pernah (bawaan, tidak diubah).
+
+Sel: diisi penuh, charger dilepas, istirahat sedikitnya 30 menit. Tegangan sel diukur multimeter sebelum node ON:
+4,197 V.
+
+Urutan:
+- Gateway dinyalakan ulang oleh Wahyu sebelum perekam berjalan (teks boot rst:0x1 POWERON_RESET terbaca di COM25 saat
+  pemeriksaan port; di luar berkas rekaman).
+- Perekam: tools/rekam.py --gateway COM25 --node COM11 --id B1_SEMALAM_01 --detik 34200
+  --awalan data/b1_semalam/B1_SEMALAM_01, mulai 2026-12-01 03:35:41 (laptop).
+- Node dinyalakan sesudah perekam berjalan. Paket pertama ts_ms 37468, vbatt 4,18-4,20 V, RSSI uplink sekitar -70 dBm.
+  SWEEP_BENIH benih=3648946389.
+
+Catatan:
+- Kolom id_window berisi BELUM-DISET. Perintah W B1_SEMALAM_01 dikirim perekam 0,5 s sesudah port dibuka, tetapi tidak
+  diterapkan gateway. Sebelum rekaman, perintah S ke COM25 juga tidak dijawab. Sebabnya belum diketahui. Rangkaian
+  tidak disentuh selama rekaman; satu berkas = satu rekaman, jadi id_window tidak diperlukan untuk pengolahan B.1.
+- Sebelum rekaman, esptool read_mac dicoba di COM25 dan COM11 untuk memastikan port (gagal terhubung pada keduanya,
+  karena CP2102 di rangkaian hanya untuk log); gateway lalu dinyalakan ulang manual seperti di atas.
+
+BATAL (ditulis 1 Des 2026 pukul 04.14):
+- Log gateway berhenti 03:39:40 (waktu ubah berkas). Baris terakhir DATA seq 382, ts_ms 250285. Sesudahnya tidak ada
+  keluaran apa pun, termasuk teks boot; tidak ada GATEWAY_BOOT, rst, atau FATAL di berkas.
+- Node: siklus terakhir PDR 1,00, lalu "ACK timeout -> penalti, keluar contact window"; sesudah itu 440 kali bangun
+  dan memindai tanpa beacon sampai node dimatikan.
+- Pukul 04.12 Wahyu melaporkan indikator gateway padam. Catu gateway: charger HP, masih menyala, kabel masih terpasang.
+  Sebab gateway padam belum diketahui.
+- Node dimatikan Wahyu, perekam dihentikan. Rekaman tidak dipakai; B.1 diulang dari sel penuh.

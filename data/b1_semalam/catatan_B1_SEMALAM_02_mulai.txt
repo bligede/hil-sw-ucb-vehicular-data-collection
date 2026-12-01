@@ -1,0 +1,17 @@
+REKAMAN SEMALAM B.1, ulangan 02 (Arahan Lanjutan Tesis 29 Nov 2026, B.1), catatan saat mulai. Ditulis 1 Des 2026.
+
+Pengganti B1_SEMALAM_01 (batal/: log gateway berhenti 03:39:40 tanpa teks boot; sebab belum diketahui).
+
+Susunan: sama dengan 01. Node 50 cm dari gateway, node-1.3-sweep_73ee956, gateway-1.5 biner arsip, rakitan A2 asli,
+gateway dicatu charger HP yang sama. Laptop tercolok listrik.
+
+Temuan sebelum ulangan: antena gateway didapati tidak kencang (dilaporkan Wahyu sesudah 01 dibatalkan), lalu
+dikencangkan dengan tangan. Hubungannya dengan berhentinya gateway pada 01 belum diketahui. Komponen RF tidak ditukar.
+
+Sel: diisi lagi sampai 4,200 V (multimeter), charger dilepas, istirahat 30 menit.
+
+Urutan:
+- Gateway di-reset manual sebelum perekam berjalan (rst:0x1 POWERON_RESET, gateway-1.5 siap; di luar berkas rekaman).
+- Perekam: tools/rekam.py --gateway COM25 --node COM11 --id B1_SEMALAM_02 --detik 34200
+  --awalan data/b1_semalam/B1_SEMALAM_02, mulai 2026-12-01 06:23:02 (laptop).
+- Node dinyalakan sesudah perekam berjalan.
