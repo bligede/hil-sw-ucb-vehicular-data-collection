@@ -1,0 +1,12 @@
+Uji kirim perintah W dan S ke gateway lewat CP2102 di COM25, 1 Des 2026, sesudah rekaman semalam B.1.
+
+Latar: pada B1_SEMALAM_01 dan 02 perintah W dari tools/rekam.py tidak diterapkan gateway (id_window BELUM-DISET),
+dan sebelum rekaman perintah S tidak dibalas. Susunan acuan: catatan_uji_w_rx0_01.txt (17 Nov 2026), yaitu
+CP2102 RXD -> TX0 gateway, TXD -> 200 ohm seri -> RX0 gateway, GND -> GND.
+Sebelum uji ini Wahyu memeriksa jalur TXD -> 200 ohm -> RX0.
+
+Susunan: gateway-1.5 biner arsip (2b4aee16), dicatu charger HP; node-1.3-sweep_73ee956 dinyalakan untuk uji.
+Program: tools/uji_perintah_rx0.py --port COM25 --id UJI_W_RX0_02 --tunggu-w 150. Data: uji_w_rx0_02.csv.
+
+Hasil: S 5/5 berbalas; W diterima dan berlaku; 12 baris DATA ber-ID UJI_W_RX0_02; S terakhir melaporkan
+id_window=UJI_W_RX0_02; GATEWAY_BOOT/rst 0; ts_ms tidak turun. LULUS.
