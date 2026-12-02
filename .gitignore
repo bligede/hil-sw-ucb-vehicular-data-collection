@@ -33,3 +33,4 @@ secrets.h
 
 # Keluaran galat perintah salah folder (4 Nov 2026), bukan log uji
 node/data/
+data/**/hilang_*_paket.csv

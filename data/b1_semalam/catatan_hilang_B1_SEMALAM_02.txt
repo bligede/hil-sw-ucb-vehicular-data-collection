@@ -1,0 +1,60 @@
+URAIAN PAKET HILANG DAN ACK TIMEOUT B1_SEMALAM_02 (Arahan Pembimbing I 2 Des 2026, butir 4). Ditulis 2 Des 2026.
+Tanpa pengukuran baru. Skrip: tools/olah_hilang.py. Keluaran lengkap: hilang_B1_SEMALAM_02.txt,
+hilang_B1_SEMALAM_02_per_jam.csv, hilang_B1_SEMALAM_02_paket.csv (satu baris per TX node).
+Paket hilang = seq yang tercatat TX di node tetapi tidak ada sebagai DATA di gateway. Waktu paket hilang ditaksir
+dengan interpolasi ts_ms dari dua seq terdekat yang diterima. Menit dihitung dari paket pertama (sekitar 06.23 sampai
+06.25 menurut jam laptop; node dinyalakan sesudah perekam mulai 06.23.02).
+
+1. Per arm
+   - Total 767 dari 48.716 TX hilang (1,57 %). 3 di antaranya (Arm 3, seq 45694..45696) jatuh pada celah boot
+     ulang gateway saat listrik padam; 764 lainnya terjadi saat gateway menyala.
+   - J1 dan J2: Arm 1 286/2.653 (10,78 %), Arm 2 284/2.644 (10,74 %), Arm 3 26/2.646 (0,98 %),
+     Arm 4 23/2.651 (0,87 %).
+   - J3 dan sesudahnya: Arm 1 0,69 %, Arm 2 0,72 %, Arm 3 0,10 %, Arm 4 0,03 %.
+   - J8, J9, dan segmen sesudah padam: 0 paket hilang pada semua arm.
+
+2. Per posisi paket dalam siklus (k = 0..9)
+   - J1 dan J2: 5,29 sampai 6,71 % pada tiap posisi. J3 dan sesudahnya: 0,29 sampai 0,47 % pada tiap posisi.
+     Tidak ada posisi yang menonjol.
+
+3. Bentuk dan sebaran waktu
+   - Siklus J1-J2 (1.070): 818 tanpa kehilangan, 126 kehilangan 1 paket, 126 kehilangan 2 sampai 9 paket,
+     tidak ada siklus yang hilang seluruhnya. Siklus J3 dan sesudahnya (3.884): 3.767 tanpa kehilangan, 100
+     kehilangan 1 paket, 17 kehilangan 2 sampai 5 paket.
+   - 551 deretan paket hilang beruntun; 435 sepanjang 1 paket, terpanjang 10 paket (seq 2158..2167, menit 25).
+   - Per 10 menit: menit 0-10 nol, menit 10-20 tujuh paket, lalu 124 dan 141 paket pada menit 20-30 dan 30-40,
+     69 pada 40-50, 29 sampai 56 pada 50-80, 114 pada 80-90, lalu 10 sampai 17 per 10 menit pada 90-130 dan di
+     bawah 10 sesudahnya, kecuali menit 190-200 (31) dan 340-350 (23). Sesudah menit 120 hilang 145 dari 764.
+
+4. ACK timeout (86)
+   - Per arm: Arm 1 16, Arm 2 27, Arm 3 20, Arm 4 23 dari sekitar 1.240 siklus per arm. 76 dari 86 terjadi
+     pada J1 dan J2.
+   - 85 dari 86: gateway mencatat baris ACK untuk siklus itu (ACK terkirim), node tidak menerimanya.
+       71 kasus: paket k=9 diterima gateway, ACK dikirim sekitar 113 ms sesudahnya, sama dengan siklus normal.
+       14 kasus: paket k=9 tidak diterima, gateway mengirim ACK sesudah menunggu ACK_IDLE_MS (sekitar 1,4 s
+       sesudah paket terakhir yang diterima); batas tunggu node ACK_TIMEOUT_MS 2.000 ms. Sebagai pembanding,
+       58 siklus lain juga di-ACK sesudah menunggu ACK_IDLE_MS dan ACK-nya diterima node.
+   - 1 dari 86 (seq awal 45687, Arm 3): gateway tidak mengirim ACK; 3 paket terakhir siklus itu jatuh pada
+     celah boot ulang gateway saat listrik padam.
+   - Di antara 86 siklus itu, 38 tidak kehilangan satu paket pun ke gateway.
+   - Posisi dalam jendela kontak: 23 timeout pada siklus pertama sesudah masuk jendela, 29 pada siklus ke-2
+     sampai ke-4, 34 tersebar pada siklus ke-6 sampai ke-42 (jendela penuh 44 siklus). Timeout selalu
+     mengakhiri jendela, sesuai rancangan firmware.
+
+5. SNR dan RSSI uplink di gateway (paket yang diterima)
+   - Median SNR per jam per arm: J1 sampai J6 7,8 sampai 9,0 dB; J7 sampai J9 dan sesudah padam 10,2 sampai
+     11,5 dB. Pada J7 median RSSI semua arm juga naik sekitar 3 dB (Arm 1 -78 ke -75 dBm, Arm 4 -65 ke -62 dBm).
+     Sebabnya belum diketahui.
+   - Median SNR J1-J2 7,8 sampai 8,2 dB, J3-J6 8,2 sampai 9,0 dB. Median RSSI per arm J1-J2 sama dengan J3-J6
+     dalam 2 dB.
+   - SNR seluruh paket diterima: median 9,0 dB, minimum 1,8 dB, tidak ada paket dengan SNR di bawah 0 dB.
+     SNR paket tepat sebelum dan sesudah tiap deretan hilang: median 7,2 dan 7,0 dB, minimum 2,0 dan 3,0 dB.
+
+6. Error CRC
+   - Tidak tercatat. gateway-1.5 memanggil LoRa.enableCrc(); paket yang gagal CRC dibuang di parsePacket()
+     pustaka tanpa baris log. Jumlahnya tidak dapat diuraikan dari log ini. TOLAK 0 pada seluruh rekaman.
+
+Ringkas: kehilangan paket J1-J2 terkumpul pada Arm 1 dan Arm 2 (daya 5 dan 10 dBm, CR 4/5), merata pada semua
+posisi dalam siklus, terjadi sebagai deretan pendek, paling banyak pada menit 20-40 dan 80-90, lalu mereda sesudah
+menit sekitar 100. ACK timeout tersebar merata pada keempat arm dan hampir semuanya ACK yang terkirim tetapi
+tidak diterima node. Sebab kehilangan pada dua jam pertama belum diketahui.
