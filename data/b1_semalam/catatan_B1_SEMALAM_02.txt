@@ -15,7 +15,7 @@ Waktu: perekam 06:23:02 sampai 15:53:03 (34200 s). Node dimatikan Wahyu sekitar 
      dan tetap merekam.
    - Seluruh berkas: GATEWAY_BOOT 2, baris rst 4, FATAL 0, RADIO_REINIT 0, TOLAK 0.
    - Rekaman 01 malam yang sama (batal/): log gateway berhenti 03:39:40, sekitar 4 menit sesudah perekam mulai, tanpa
-     teks boot; LED indikator gateway (dikendalikan firmware) padam, charger HP menyala, kabel terpasang; antena
+     teks boot; LED indikator gateway (dikendalikan firmware) padam dan LED daya merah papan ESP32 juga padam (dipastikan Wahyu 2 Des 2026), charger HP menyala, kabel terpasang; antena
      gateway didapati tidak kencang. Sebab berhentinya gateway belum diketahui.
 
 2. Paket dan siklus (node 50 cm)
