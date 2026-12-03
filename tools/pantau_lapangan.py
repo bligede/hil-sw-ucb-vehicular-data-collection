@@ -76,6 +76,7 @@ class Keadaan:
         self.v_awal = []
         self.keputusan = collections.deque(maxlen=50)     # (arm, n)
         self.ack_n = 0
+        self.ack_per_arm = {}
         self.kontak = 0
         self.kontak_ts0 = None
         self.kontak_paket = 0
@@ -83,7 +84,7 @@ class Keadaan:
         self.alarm = []          # (waktu, teks)
         self.alarm_tetap = {}    # kunci -> teks, tampil terus
         self.node = dict(reward=None, ack_rssi=None, beacon=None, timeout=0, masuk=0, mode="", ambang="",
-                         versi="", vbatt=None, keluar="")
+                         versi="", vbatt=None, keluar="", n_reward=0)
         self.gw_selesai = False
         self.log = None
         if a.gateway:
@@ -170,6 +171,7 @@ class Keadaan:
             arm = next((self.seq_arm[s] for s in range(s0, s0 + 10) if s in self.seq_arm), None)
             self.keputusan.append((arm, n))
             self.ack_n += 1
+            self.ack_per_arm[arm] = self.ack_per_arm.get(arm, 0) + 1
 
     # ---------------- node ----------------
     def node_baris(self, b):
@@ -178,6 +180,7 @@ class Keadaan:
         if m:
             nd["reward"] = (float(m.group(1)), float(m.group(2)))
             nd["ack_rssi"] = int(m.group(3))
+            nd["n_reward"] += 1
             return
         if "ACK timeout" in b:
             nd["timeout"] += 1
@@ -202,7 +205,10 @@ class Keadaan:
         m = re.match(r"Bangun: .*vbatt=([\d.]+)V", b)
         if m:
             nd["vbatt"] = float(m.group(1))
-        if b.startswith("rst:") and "DEEPSLEEP_RESET" not in b:
+        if b.startswith("TX seq="):
+            nd["tx_terlihat"] = True
+        # Boot di awal berkas (sebelum TX pertama) adalah awal rekaman, bukan kejadian.
+        if b.startswith("rst:") and "DEEPSLEEP_RESET" not in b and nd.get("tx_terlihat"):
             self.catat("node menyala ulang: " + b[:40], "node_rst")
         elif "BATTERY_GUARD masuk" in b:
             self.catat("node masuk BATTERY_GUARD: " + b, "guard")
@@ -240,8 +246,10 @@ def layar(k, ekor_g, ekor_n):
         h100 = sum(k.hilang_seq)
         L.append("  DATA %d, paket hilang %d dari %d (%.2f %%), pada 100 seq terakhir %d"
                  % (k.data_n, k.hilang, k.kirim, 100.0 * k.hilang / k.kirim if k.kirim else 0, h100))
-        L.append("  keputusan (ACK gateway) %d; kontak %d, kontak berjalan %d paket, %.0f s"
-                 % (k.ack_n, k.kontak, k.kontak_paket, (t["ts"] - k.kontak_ts0) / 1000.0 if k.kontak_ts0 else 0))
+        L.append("  keputusan (ACK gateway) %d: " % k.ack_n +
+                 ", ".join("Arm %d %d" % (i, k.ack_per_arm.get(i, 0)) for i in (1, 2, 3, 4)) +
+                 "; kontak %d, kontak berjalan %d paket, %.0f s"
+                 % (k.kontak, k.kontak_paket, (t["ts"] - k.kontak_ts0) / 1000.0 if k.kontak_ts0 else 0))
     else:
         L.append("")
         L.append("  belum ada baris DATA")
@@ -257,6 +265,8 @@ def layar(k, ekor_g, ekor_n):
         nd = k.node
         L.append("")
         L.append("  NODE %s mode %s ambang %s" % (nd["versi"] or "-", nd["mode"] or "-", nd["ambang"] or "-"))
+        L.append("  keputusan node %d (reward %d + ACK timeout %d)" % (nd["n_reward"] + nd["timeout"],
+                                                                      nd["n_reward"], nd["timeout"]))
         rw = "pdr %.2f r %.3f" % nd["reward"] if nd["reward"] else "-"
         L.append("  reward terakhir %s, RSSI ACK %s, RSSI beacon masuk %s, masuk window %d, ACK timeout %d, "
                  "keluar terakhir: %s" % (rw, nd["ack_rssi"] if nd["ack_rssi"] is not None else "-",
