@@ -1,0 +1,25 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-05 20:30:51 port=COM11
+# id_window=T45_180_LOS_1 diterima, berlaku pada siklus berikutnya
+# id_window=T45_180_LOS_1 berlaku
+DATA,10139452,T45_180_LOS_1,14095,4,59.0,4.04,-94,-5.8,-3,39,975
+DATA,10140061,T45_180_LOS_1,14096,4,80.1,4.05,-95,-4.8,-11,39,975
+DATA,10140670,T45_180_LOS_1,14097,4,80.1,4.05,-95,-4.2,0,42,971
+DATA,10141279,T45_180_LOS_1,14098,4,80.1,4.04,-95,-4.2,-3,35,975
+DATA,10141888,T45_180_LOS_1,14099,4,80.2,4.05,-95,-5.2,-3,42,975
+DATA,10142497,T45_180_LOS_1,14100,4,80.1,4.04,-94,-5.5,-3,35,975
+DATA,10143106,T45_180_LOS_1,14101,4,80.0,4.05,-95,-5.2,-7,35,971
+DATA,10143715,T45_180_LOS_1,14102,4,80.3,4.05,-94,-4.2,0,39,971
+DATA,10144324,T45_180_LOS_1,14103,4,80.2,4.05,-96,-6.0,-7,35,971
+DATA,10144933,T45_180_LOS_1,14104,4,80.0,4.04,-94,-6.8,0,39,975
+ACK,10145045,T45_180_LOS_1,10,14095,,,,,,,
+DATA,10147564,T45_180_LOS_1,14109,3,59.0,4.05,-94,-12.2,-3,39,971
+DATA,10148165,T45_180_LOS_1,14110,3,59.3,4.05,-96,-12.5,0,39,971
+DATA,10148766,T45_180_LOS_1,14111,3,59.1,4.05,-96,-12.8,-3,39,971
+DATA,10149367,T45_180_LOS_1,14112,3,59.3,4.05,-95,-12.5,-3,35,975
+ACK,10150805,T45_180_LOS_1,4,14105,,,,,,,
+# rekam dihentikan 2026-12-05 20:36:49: tidak ada DATA sejak sekitar 20:32 setelah kabel CP2102 dilaporkan lepas; port dibuka sebentar untuk perintah S
+# rekam dihentikan 2026-12-05 20:49:26: atas perintah stop. Bagian b: 0 DATA sejak 20:38:03. Node hidup (berkas node bertambah), beacon di node -105 dBm, keputusan node 6 (5 ACK timeout) per pemantau 20:39. Antena tidak bergeser, gateway tidak boot ulang (S 20:37 masih id_window=T45_180_LOS_1). Kesimpulan lapangan: uplink 180 m di tepi jangkauan, syarat 200 keputusan tidak tercapai.
+# KOREKSI 2026-12-05 20:59:31 (dari log node T45_180_LOS_1_node.txt): node bangun dari deep sleep 228 kali dan hanya masuk window 5 kali (beacon -105..-110 dBm); TX total 60 (arm 1/2/3/4 = 20/10/20/10), 14 diterima gateway. Berkas node bertambah karena pesan bangun tidur, bukan TX. Sebagian besar waktu node tidak mendengar beacon. Sebabnya belum diketahui.
+# KOREKSI 2 2026-12-05 21:01:24: semua window node berada di ~2 menit pertama (baris 30-345 dari 3273, sekitar 20:31-20:33); sesudahnya node tidak pernah mendengar beacon. Pada 20:37 dan 21:00 perintah S memberi total=10366 dan seq_awal=14105 yang sama, LED LoRa gateway mati, dan blok ACUAN_1205_AKHIR di 3 m menerima 0 DATA. Radio gateway tampaknya diam sejak sekitar 20:32, bersamaan dengan kabel CP2102 lepas; sebabnya belum diketahui. Kesimpulan batas jangkauan 180 m DITARIK; titik 180 m TIDAK SAH dan diulang di hari lain.
+# CATATAN 2026-12-05 23:07:09 (keterangan pengguna di rumah): sekitar 20:32 gateway jatuh karena getaran kendaraan yang lewat, sehingga kabel CP2102 lepas. Sesudah itu radio gateway diam sampai reset 21:01. Hubungan jatuh dan radio diam belum dibuktikan.

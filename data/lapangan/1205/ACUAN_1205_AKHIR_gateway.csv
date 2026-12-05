@@ -1,0 +1,6 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-05 20:58:40 port=COM11
+# id_window=ACUAN_1205_AKHIR diterima, berlaku pada siklus berikutnya
+# id_window=ACUAN_1205_AKHIR berlaku
+# rekam dihentikan 2026-12-05 21:00:37: 0 DATA sejak 20:58:40 di tanda 3 m; LED hijau gateway dilaporkan tidak berkedip; port dibuka untuk perintah S
+# BATAL: radio gateway diam (lihat KOREKSI 2 di T45_180_LOS_1_gateway.csv); blok akhir diulang sebagai ACUAN_1205_AKHIR_2 setelah reset gateway

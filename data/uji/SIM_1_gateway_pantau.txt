@@ -1,0 +1,11 @@
+# pantau mulai 2026-12-05 13:40:04
+2026-12-05 13:40:04 GATEWAY MENYALA ULANG (GATEWAY_BOOT sebab=1 penutupan=posisi): blok/lintasan ini diulang
+2026-12-05 13:40:04 kontak 1 mulai (arm 2, RSSI -53 dBm)
+2026-12-05 13:40:04 gateway: NODE_RESET seq_sebelum=60 seq_baru=0 id_window=BELUM-DISET
+2026-12-05 13:40:04 kontak 2 mulai (arm 1, RSSI -55 dBm)
+2026-12-05 13:40:04 gateway: NODE_RESET seq_sebelum=45 seq_baru=0 id_window=BELUM-DISET
+2026-12-05 13:40:04 GATEWAY MENYALA ULANG (GATEWAY_BOOT sebab=1 penutupan=posisi): blok/lintasan ini diulang
+2026-12-05 13:40:04 kontak 3 mulai (arm 3, RSSI -41 dBm)
+2026-12-05 13:40:04 gateway: NODE_RESET seq_sebelum=47 seq_baru=0 id_window=BELUM-DISET
+2026-12-05 13:40:04 kontak 4 mulai (arm 4, RSSI -37 dBm)
+# pantau selesai 2026-12-05 13:40:04

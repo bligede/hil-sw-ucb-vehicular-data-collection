@@ -223,6 +223,11 @@ def layar(k, ekor_g, ekor_n):
     L.append("gateway: %s" % (a.gateway or "-"))
     if a.node:
         L.append("node   : %s" % a.node)
+    # Salah ketik nama berkas (mis. akhiran _node.txt terlewat) membuat pemantau diam tanpa tanda; tampilkan merah.
+    for jenis, berkas, akhiran in (("gateway", a.gateway, "_gateway.csv"), ("node", a.node, "_node.txt")):
+        if berkas and not os.path.exists(berkas):
+            L.append(MERAH + TEBAL + "!! berkas %s TIDAK ADA: %s  (cek ID dan akhiran %s)" % (jenis, berkas, akhiran)
+                     + BIASA)
     if k.alarm_tetap:
         for t in k.alarm_tetap.values():
             L.append(MERAH + TEBAL + "!! " + t + BIASA)
@@ -250,9 +255,9 @@ def layar(k, ekor_g, ekor_n):
                  ", ".join("Arm %d %d" % (i, k.ack_per_arm.get(i, 0)) for i in (1, 2, 3, 4)) +
                  "; kontak %d, kontak berjalan %d paket, %.0f s"
                  % (k.kontak, k.kontak_paket, (t["ts"] - k.kontak_ts0) / 1000.0 if k.kontak_ts0 else 0))
-    else:
+    elif a.gateway:   # tanpa --gateway bagian ini tidak berarti; jangan tampilkan (laptop N hanya memantau node)
         L.append("")
-        L.append("  belum ada baris DATA")
+        L.append("  belum ada baris DATA gateway")
     diam = time.time() - ekor_g.t_tumbuh if a.gateway else 0
     if a.gateway:
         s = "  berkas gateway terakhir bertambah %.0f s lalu" % diam

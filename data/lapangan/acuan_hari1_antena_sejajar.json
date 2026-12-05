@@ -1,0 +1,147 @@
+{
+ "gateway": "data/lapangan/1205/ACUAN_1205_AWAL_S2_gateway.csv",
+ "node": "data/lapangan/1205/ACUAN_1205_AWAL_S2_node.txt",
+ "peringatan": [],
+ "info_node": {
+  "versi": "node-1.3-sweep",
+  "mode": "SWEEP",
+  "ambang": "-130/-135"
+ },
+ "kejadian_gateway": {
+  "GATEWAY_BOOT": 0,
+  "FATAL": 0,
+  "RADIO_REINIT": 0,
+  "TOLAK": 0,
+  "NODE_RESET": 0
+ },
+ "kejadian_node": {
+  "ACK timeout": 0,
+  "BATTERY_GUARD": 0,
+  "RESET AGEN": 0,
+  "rst:": 0,
+  "CONTACT_WINDOW masuk": 1,
+  "timeout_window": 2,
+  "rssi ACK=": 0
+ },
+ "durasi_s": 152.6,
+ "keputusan": 43,
+ "ack_timeout": 0,
+ "sumber_hilang": "log node (seq 0..274)",
+ "kirim": 275,
+ "hilang": 0,
+ "hilang_persen": 0.0,
+ "hilang_per_arm": {
+  "1": [
+   0,
+   70
+  ],
+  "2": [
+   0,
+   70
+  ],
+  "3": [
+   0,
+   70
+  ],
+  "4": [
+   0,
+   65
+  ]
+ },
+ "uplink": {
+  "1": {
+   "n": 70,
+   "rssi_med": -74.0,
+   "rssi_min": -82,
+   "rssi_maks": -72,
+   "snr_med": 11.5
+  },
+  "2": {
+   "n": 70,
+   "rssi_med": -71.0,
+   "rssi_min": -75,
+   "rssi_maks": -63,
+   "snr_med": 11.8
+  },
+  "3": {
+   "n": 70,
+   "rssi_med": -66.0,
+   "rssi_min": -72,
+   "rssi_maks": -63,
+   "snr_med": 12.0
+  },
+  "4": {
+   "n": 65,
+   "rssi_med": -61,
+   "rssi_min": -69,
+   "rssi_maks": -59,
+   "snr_med": 12.0
+  }
+ },
+ "downlink_ack": {
+  "n": 43,
+  "rssi_med": -74,
+  "rssi_min": -81,
+  "rssi_maks": -72
+ },
+ "beacon": {
+  "n": 1,
+  "rssi_med": -85,
+  "nilai": [
+   -85
+  ]
+ },
+ "energi": {
+  "1": {
+   "n": 110,
+   "med": 41.915,
+   "acuan": 42.44,
+   "dev_persen": -1.24
+  },
+  "2": {
+   "n": 110,
+   "med": 45.48,
+   "acuan": 46.23,
+   "dev_persen": -1.62
+  },
+  "3": {
+   "n": 102,
+   "med": 58.5,
+   "acuan": 59.39,
+   "dev_persen": -1.5
+  },
+  "4": {
+   "n": 110,
+   "med": 79.46,
+   "acuan": 80.5,
+   "dev_persen": -1.29
+  }
+ },
+ "reward": {
+  "1": {
+   "n": 11,
+   "rata": 0.4795,
+   "pdr_rata": 1.0
+  },
+  "2": {
+   "n": 11,
+   "rata": 0.4353,
+   "pdr_rata": 1.0
+  },
+  "3": {
+   "n": 10,
+   "rata": 0.2732,
+   "pdr_rata": 1.0
+  },
+  "4": {
+   "n": 11,
+   "rata": 0.013,
+   "pdr_rata": 1.0
+  }
+ },
+ "vbatt_awal": 4.19,
+ "vbatt_akhir": 4.1850000000000005,
+ "vbatt_min": 4.17,
+ "ditandai": [],
+ "_berkas": "data/lapangan/1205/ACUAN_1205_AWAL_S2"
+}
