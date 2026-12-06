@@ -1,0 +1,117 @@
+{
+ "gateway": "data/lapangan/1206/ACUAN_1206_AWAL_gateway.csv",
+ "node": "data/lapangan/1206/ACUAN_1206_AWAL_node.txt",
+ "peringatan": [],
+ "info_node": {
+  "versi": "",
+  "mode": "",
+  "ambang": ""
+ },
+ "kejadian_gateway": {
+  "GATEWAY_BOOT": 0,
+  "FATAL": 0,
+  "RADIO_REINIT": 0,
+  "TOLAK": 0,
+  "NODE_RESET": 0
+ },
+ "kejadian_node": {
+  "ACK timeout": 0,
+  "BATTERY_GUARD": 0,
+  "RESET AGEN": 0,
+  "rst:": 0,
+  "CONTACT_WINDOW masuk": 0,
+  "timeout_window": 0,
+  "rssi ACK=": 0
+ },
+ "durasi_s": 396.8,
+ "keputusan": 0,
+ "ack_timeout": 0,
+ "sumber_hilang": "log node (seq 0..603)",
+ "kirim": 15,
+ "hilang": 0,
+ "hilang_persen": 0.0,
+ "hilang_per_arm": {
+  "1": [
+   0,
+   9
+  ],
+  "2": [
+   0,
+   6
+  ],
+  "3": [
+   0,
+   0
+  ],
+  "4": [
+   0,
+   0
+  ]
+ },
+ "uplink": {
+  "1": {
+   "n": 153,
+   "rssi_med": -80,
+   "rssi_min": -92,
+   "rssi_maks": -75,
+   "snr_med": 10.5
+  },
+  "2": {
+   "n": 150,
+   "rssi_med": -76.0,
+   "rssi_min": -83,
+   "rssi_maks": -71,
+   "snr_med": 11.0
+  },
+  "3": {
+   "n": 151,
+   "rssi_med": -72,
+   "rssi_min": -80,
+   "rssi_maks": -66,
+   "snr_med": 11.8
+  },
+  "4": {
+   "n": 150,
+   "rssi_med": -67.0,
+   "rssi_min": -78,
+   "rssi_maks": -61,
+   "snr_med": 12.0
+  }
+ },
+ "downlink_ack": {
+  "n": 0,
+  "rssi_med": null,
+  "rssi_min": null,
+  "rssi_maks": null
+ },
+ "beacon": {
+  "n": 0,
+  "rssi_med": null,
+  "nilai": []
+ },
+ "energi": {
+  "1": {
+   "n": 9,
+   "med": 41.79,
+   "acuan": 42.44,
+   "dev_persen": -1.53
+  },
+  "2": {
+   "n": 6,
+   "med": 45.455,
+   "acuan": 46.23,
+   "dev_persen": -1.68
+  }
+ },
+ "reward": {},
+ "vbatt_awal": 4.19,
+ "vbatt_akhir": 4.18,
+ "vbatt_min": 4.17,
+ "ditandai": [
+  "RSSI uplink Arm 1 bergeser -6.0 dB dari hari pertama",
+  "RSSI uplink Arm 2 bergeser -5.0 dB dari hari pertama",
+  "RSSI uplink Arm 3 bergeser -6.0 dB dari hari pertama",
+  "RSSI uplink Arm 4 bergeser -6.0 dB dari hari pertama",
+  "RSSI downlink tidak dapat dibandingkan: log node blok ini tidak ada"
+ ]
+}

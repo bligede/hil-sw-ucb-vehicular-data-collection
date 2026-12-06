@@ -1,0 +1,4150 @@
+# rekam mulai 2026-12-06 18:29:27 port=COM5
+TX seq=3473 arm=2 e=46.17mJ n=371 k=3 us=83289
+TX seq=3474 arm=2 e=46.23mJ n=381 k=4 us=83222
+TX seq=3475 arm=2 e=46.18mJ n=371 k=5 us=83289
+TX seq=3476 arm=2 e=46.40mJ n=381 k=6 us=83222
+TX seq=3477 arm=2 e=46.28mJ n=371 k=7 us=83289
+TX seq=3478 arm=2 e=46.37mJ n=381 k=8 us=83220
+TX seq=3479 arm=2 e=46.26mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-105 t=0
+TX seq=3480 arm=4 e=80.50mJ n=494 k=0 us=107788
+TX seq=3481 arm=4 e=80.81mJ n=494 k=1 us=107805
+TX seq=3482 arm=4 e=80.83mJ n=494 k=2 us=107805
+TX seq=3483 arm=4 e=80.63mJ n=494 k=3 us=107805
+TX seq=3484 arm=4 e=80.60mJ n=494 k=4 us=107805
+TX seq=3485 arm=4 e=80.73mJ n=494 k=5 us=107805
+TX seq=3486 arm=4 e=80.80mJ n=494 k=6 us=107805
+TX seq=3487 arm=4 e=80.81mJ n=494 k=7 us=107805
+TX seq=3488 arm=4 e=80.68mJ n=494 k=8 us=107805
+TX seq=3489 arm=4 e=80.53mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+SWEEP_PUTARAN p=88 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-112 t=0
+TX seq=3490 arm=3 e=59.65mJ n=457 k=0 us=99742
+TX seq=3491 arm=3 e=59.54mJ n=444 k=1 us=99590
+TX seq=3492 arm=3 e=59.73mJ n=457 k=2 us=99741
+TX seq=3493 arm=3 e=59.34mJ n=444 k=3 us=99590
+TX seq=3494 arm=3 e=59.63mJ n=457 k=4 us=99741
+TX seq=3495 arm=3 e=59.48mJ n=444 k=5 us=99590
+TX seq=3496 arm=3 e=59.76mJ n=457 k=6 us=99741
+TX seq=3497 arm=3 e=59.44mJ n=444 k=7 us=99590
+TX seq=3498 arm=3 e=59.58mJ n=457 k=8 us=99741
+TX seq=3499 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3500 arm=1 e=42.63mJ n=381 k=0 us=83216
+TX seq=3501 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=3502 arm=1 e=42.66mJ n=381 k=2 us=83220
+TX seq=3503 arm=1 e=42.49mJ n=371 k=3 us=83290
+TX seq=3504 arm=1 e=42.61mJ n=381 k=4 us=83222
+TX seq=3505 arm=1 e=42.49mJ n=371 k=5 us=83289
+TX seq=3506 arm=1 e=42.61mJ n=381 k=6 us=83222
+TX seq=3507 arm=1 e=42.48mJ n=371 k=7 us=83289
+TX seq=3508 arm=1 e=42.61mJ n=381 k=8 us=83221
+TX seq=3509 arm=1 e=42.52mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3510 arm=4 e=80.51mJ n=494 k=0 us=107800
+TX seq=3511 arm=4 e=80.58mJ n=494 k=1 us=107805
+TX seq=3512 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=3513 arm=4 e=80.82mJ n=494 k=3 us=107805
+TX seq=3514 arm=4 e=80.79mJ n=494 k=4 us=107805
+TX seq=3515 arm=4 e=80.87mJ n=494 k=5 us=107805
+TX seq=3516 arm=4 e=80.73mJ n=494 k=6 us=107805
+TX seq=3517 arm=4 e=80.59mJ n=494 k=7 us=107805
+TX seq=3518 arm=4 e=80.68mJ n=494 k=8 us=107805
+TX seq=3519 arm=4 e=80.81mJ n=494 k=9 us=107805
+ACK_TERIMA n=6 penanda=3510
+REWARD pdr=0.60 e_rata=80.70mJ e_norm=1.000 r=-0.400 rssi=-107
+UPD,t=0,arm=4,r=-0.400000
+TX seq=3520 arm=2 e=46.35mJ n=381 k=0 us=83210
+TX seq=3521 arm=2 e=46.16mJ n=371 k=1 us=83277
+TX seq=3522 arm=2 e=46.37mJ n=381 k=2 us=83222
+TX seq=3523 arm=2 e=46.24mJ n=371 k=3 us=83289
+TX seq=3524 arm=2 e=46.28mJ n=381 k=4 us=83220
+TX seq=3525 arm=2 e=46.34mJ n=371 k=5 us=83289
+TX seq=3526 arm=2 e=46.41mJ n=381 k=6 us=83222
+TX seq=3527 arm=2 e=46.31mJ n=371 k=7 us=83290
+TX seq=3528 arm=2 e=46.37mJ n=381 k=8 us=83219
+TX seq=3529 arm=2 e=46.29mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=89 urutan=3,4,2,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3530 arm=3 e=59.61mJ n=457 k=0 us=99734
+TX seq=3531 arm=3 e=59.48mJ n=444 k=1 us=99590
+TX seq=3532 arm=3 e=59.67mJ n=457 k=2 us=99741
+TX seq=3533 arm=3 e=59.55mJ n=444 k=3 us=99590
+TX seq=3534 arm=3 e=59.74mJ n=457 k=4 us=99741
+TX seq=3535 arm=3 e=59.44mJ n=444 k=5 us=99590
+TX seq=3536 arm=3 e=59.64mJ n=457 k=6 us=99742
+TX seq=3537 arm=3 e=59.36mJ n=444 k=7 us=99590
+TX seq=3538 arm=3 e=59.80mJ n=457 k=8 us=99742
+TX seq=3539 arm=3 e=59.44mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3540 arm=4 e=80.73mJ n=494 k=0 us=107780
+TX seq=3541 arm=4 e=80.69mJ n=494 k=1 us=107805
+TX seq=3542 arm=4 e=80.82mJ n=494 k=2 us=107805
+TX seq=3543 arm=4 e=80.88mJ n=494 k=3 us=107805
+TX seq=3544 arm=4 e=80.83mJ n=494 k=4 us=107805
+TX seq=3545 arm=4 e=80.66mJ n=494 k=5 us=107805
+TX seq=3546 arm=4 e=80.61mJ n=494 k=6 us=107805
+TX seq=3547 arm=4 e=80.69mJ n=494 k=7 us=107805
+TX seq=3548 arm=4 e=80.85mJ n=494 k=8 us=107805
+TX seq=3549 arm=4 e=80.83mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=3540
+REWARD pdr=1.00 e_rata=80.76mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=3550 arm=2 e=46.36mJ n=381 k=0 us=83227
+TX seq=3551 arm=2 e=46.36mJ n=371 k=1 us=83289
+TX seq=3552 arm=2 e=46.46mJ n=381 k=2 us=83219
+TX seq=3553 arm=2 e=46.33mJ n=371 k=3 us=83289
+TX seq=3554 arm=2 e=46.38mJ n=381 k=4 us=83222
+TX seq=3555 arm=2 e=46.24mJ n=371 k=5 us=83289
+TX seq=3556 arm=2 e=46.38mJ n=381 k=6 us=83219
+TX seq=3557 arm=2 e=46.29mJ n=371 k=7 us=83289
+TX seq=3558 arm=2 e=46.39mJ n=381 k=8 us=83222
+TX seq=3559 arm=2 e=46.25mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3560 arm=1 e=42.64mJ n=381 k=0 us=83210
+TX seq=3561 arm=1 e=42.53mJ n=371 k=1 us=83290
+TX seq=3562 arm=1 e=42.64mJ n=381 k=2 us=83220
+TX seq=3563 arm=1 e=42.51mJ n=371 k=3 us=83289
+TX seq=3564 arm=1 e=42.61mJ n=381 k=4 us=83222
+TX seq=3565 arm=1 e=42.50mJ n=371 k=5 us=83289
+TX seq=3566 arm=1 e=42.61mJ n=381 k=6 us=83222
+TX seq=3567 arm=1 e=42.51mJ n=371 k=7 us=83290
+TX seq=3568 arm=1 e=42.62mJ n=381 k=8 us=83222
+TX seq=3569 arm=1 e=42.62mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=90 urutan=2,1,4,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3570 arm=2 e=46.23mJ n=381 k=0 us=83210
+TX seq=3571 arm=2 e=46.37mJ n=371 k=1 us=83289
+TX seq=3572 arm=2 e=46.47mJ n=381 k=2 us=83220
+TX seq=3573 arm=2 e=46.32mJ n=371 k=3 us=83289
+TX seq=3574 arm=2 e=46.39mJ n=381 k=4 us=83220
+TX seq=3575 arm=2 e=46.31mJ n=371 k=5 us=83289
+TX seq=3576 arm=2 e=46.39mJ n=381 k=6 us=83220
+TX seq=3577 arm=2 e=46.31mJ n=371 k=7 us=83289
+TX seq=3578 arm=2 e=46.41mJ n=381 k=8 us=83221
+TX seq=3579 arm=2 e=46.32mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3580 arm=1 e=42.64mJ n=381 k=0 us=83222
+TX seq=3581 arm=1 e=42.54mJ n=371 k=1 us=83289
+TX seq=3582 arm=1 e=42.64mJ n=381 k=2 us=83220
+TX seq=3583 arm=1 e=42.53mJ n=371 k=3 us=83289
+TX seq=3584 arm=1 e=42.65mJ n=381 k=4 us=83222
+TX seq=3585 arm=1 e=42.52mJ n=371 k=5 us=83289
+TX seq=3586 arm=1 e=42.63mJ n=381 k=6 us=83222
+TX seq=3587 arm=1 e=42.52mJ n=371 k=7 us=83289
+TX seq=3588 arm=1 e=42.63mJ n=381 k=8 us=83222
+TX seq=3589 arm=1 e=42.51mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3590 arm=4 e=80.67mJ n=494 k=0 us=107784
+TX seq=3591 arm=4 e=80.73mJ n=494 k=1 us=107805
+TX seq=3592 arm=4 e=80.79mJ n=494 k=2 us=107779
+TX seq=3593 arm=4 e=80.93mJ n=494 k=3 us=107805
+TX seq=3594 arm=4 e=80.78mJ n=494 k=4 us=107805
+TX seq=3595 arm=4 e=80.70mJ n=494 k=5 us=107805
+TX seq=3596 arm=4 e=80.64mJ n=494 k=6 us=107805
+TX seq=3597 arm=4 e=80.73mJ n=494 k=7 us=107805
+TX seq=3598 arm=4 e=80.80mJ n=494 k=8 us=107805
+TX seq=3599 arm=4 e=80.84mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3600 vbatt=4.11V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3600 arm=3 e=59.59mJ n=456 k=0 us=99622
+TX seq=3601 arm=3 e=59.79mJ n=457 k=1 us=99763
+TX seq=3602 arm=3 e=59.52mJ n=444 k=2 us=99590
+TX seq=3603 arm=3 e=59.72mJ n=457 k=3 us=99741
+TX seq=3604 arm=3 e=59.42mJ n=444 k=4 us=99590
+TX seq=3605 arm=3 e=59.68mJ n=457 k=5 us=99742
+TX seq=3606 arm=3 e=59.51mJ n=444 k=6 us=99590
+TX seq=3607 arm=3 e=59.78mJ n=457 k=7 us=99741
+TX seq=3608 arm=3 e=59.43mJ n=444 k=8 us=99590
+TX seq=3609 arm=3 e=59.59mJ n=457 k=9 us=99742
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=91 urutan=1,4,3,2
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3610 vbatt=4.11V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3610 arm=1 e=42.57mJ n=381 k=0 us=83325
+TX seq=3611 arm=1 e=42.43mJ n=371 k=1 us=83278
+TX seq=3612 arm=1 e=42.52mJ n=381 k=2 us=83221
+TX seq=3613 arm=1 e=42.43mJ n=371 k=3 us=83286
+TX seq=3614 arm=1 e=42.54mJ n=381 k=4 us=83219
+TX seq=3615 arm=1 e=42.42mJ n=371 k=5 us=83288
+TX seq=3616 arm=1 e=42.53mJ n=381 k=6 us=83221
+TX seq=3617 arm=1 e=42.51mJ n=371 k=7 us=83286
+TX seq=3618 arm=1 e=42.64mJ n=381 k=8 us=83219
+TX seq=3619 arm=1 e=42.48mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3620 arm=4 e=80.49mJ n=494 k=0 us=107801
+TX seq=3621 arm=4 e=80.61mJ n=494 k=1 us=107804
+TX seq=3622 arm=4 e=80.54mJ n=494 k=2 us=107804
+TX seq=3623 arm=4 e=80.53mJ n=494 k=3 us=107804
+TX seq=3624 arm=4 e=80.68mJ n=494 k=4 us=107804
+TX seq=3625 arm=4 e=80.81mJ n=494 k=5 us=107804
+TX seq=3626 arm=4 e=80.76mJ n=494 k=6 us=107804
+TX seq=3627 arm=4 e=80.60mJ n=494 k=7 us=107804
+TX seq=3628 arm=4 e=80.53mJ n=494 k=8 us=107804
+TX seq=3629 arm=4 e=80.59mJ n=494 k=9 us=107804
+ACK_TERIMA n=8 penanda=3620
+REWARD pdr=0.80 e_rata=80.61mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+TX seq=3630 arm=3 e=59.50mJ n=457 k=0 us=99746
+TX seq=3631 arm=3 e=59.29mJ n=444 k=1 us=99589
+TX seq=3632 arm=3 e=59.70mJ n=457 k=2 us=99742
+TX seq=3633 arm=3 e=59.42mJ n=444 k=3 us=99589
+TX seq=3634 arm=3 e=59.60mJ n=457 k=4 us=99741
+TX seq=3635 arm=3 e=59.33mJ n=444 k=5 us=99590
+TX seq=3636 arm=3 e=59.65mJ n=457 k=6 us=99742
+TX seq=3637 arm=3 e=59.43mJ n=444 k=7 us=99589
+TX seq=3638 arm=3 e=59.62mJ n=457 k=8 us=99741
+TX seq=3639 arm=3 e=59.33mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3640 arm=2 e=46.22mJ n=381 k=0 us=83213
+TX seq=3641 arm=2 e=46.30mJ n=371 k=1 us=83286
+TX seq=3642 arm=2 e=46.35mJ n=381 k=2 us=83220
+TX seq=3643 arm=2 e=46.29mJ n=371 k=3 us=83286
+TX seq=3644 arm=2 e=46.35mJ n=381 k=4 us=83219
+TX seq=3645 arm=2 e=46.27mJ n=371 k=5 us=83286
+TX seq=3646 arm=2 e=46.38mJ n=381 k=6 us=83219
+TX seq=3647 arm=2 e=46.22mJ n=371 k=7 us=83286
+TX seq=3648 arm=2 e=46.32mJ n=381 k=8 us=83219
+TX seq=3649 arm=2 e=46.22mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=92 urutan=2,4,1,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3650 arm=2 e=46.29mJ n=381 k=0 us=83229
+TX seq=3651 arm=2 e=46.24mJ n=371 k=1 us=83286
+TX seq=3652 arm=2 e=46.33mJ n=381 k=2 us=83220
+TX seq=3653 arm=2 e=46.22mJ n=371 k=3 us=83286
+TX seq=3654 arm=2 e=46.33mJ n=381 k=4 us=83219
+TX seq=3655 arm=2 e=46.19mJ n=371 k=5 us=83286
+TX seq=3656 arm=2 e=46.27mJ n=381 k=6 us=83222
+TX seq=3657 arm=2 e=46.17mJ n=371 k=7 us=83286
+TX seq=3658 arm=2 e=46.25mJ n=381 k=8 us=83221
+TX seq=3659 arm=2 e=46.19mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3660 arm=4 e=80.55mJ n=494 k=0 us=107800
+TX seq=3661 arm=4 e=80.58mJ n=494 k=1 us=107804
+TX seq=3662 arm=4 e=80.70mJ n=494 k=2 us=107804
+TX seq=3663 arm=4 e=80.78mJ n=494 k=3 us=107804
+TX seq=3664 arm=4 e=80.80mJ n=494 k=4 us=107804
+TX seq=3665 arm=4 e=80.71mJ n=494 k=5 us=107804
+TX seq=3666 arm=4 e=80.55mJ n=494 k=6 us=107779
+TX seq=3667 arm=4 e=80.54mJ n=494 k=7 us=107804
+TX seq=3668 arm=4 e=80.76mJ n=494 k=8 us=107804
+TX seq=3669 arm=4 e=80.81mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3670 vbatt=4.11V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3670 arm=1 e=42.61mJ n=381 k=0 us=83326
+TX seq=3671 arm=1 e=42.45mJ n=371 k=1 us=83281
+TX seq=3672 arm=1 e=42.59mJ n=381 k=2 us=83220
+TX seq=3673 arm=1 e=42.46mJ n=371 k=3 us=83286
+TX seq=3674 arm=1 e=42.51mJ n=381 k=4 us=83220
+TX seq=3675 arm=1 e=42.39mJ n=371 k=5 us=83289
+TX seq=3676 arm=1 e=42.58mJ n=381 k=6 us=83220
+TX seq=3677 arm=1 e=42.40mJ n=371 k=7 us=83289
+TX seq=3678 arm=1 e=42.57mJ n=381 k=8 us=83220
+TX seq=3679 arm=1 e=42.52mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3680 arm=3 e=59.44mJ n=457 k=0 us=99745
+TX seq=3681 arm=3 e=59.43mJ n=444 k=1 us=99590
+TX seq=3682 arm=3 e=59.65mJ n=457 k=2 us=99742
+TX seq=3683 arm=3 e=59.30mJ n=444 k=3 us=99590
+TX seq=3684 arm=3 e=59.62mJ n=457 k=4 us=99742
+TX seq=3685 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=3686 arm=3 e=59.65mJ n=457 k=6 us=99742
+TX seq=3687 arm=3 e=59.32mJ n=444 k=7 us=99590
+TX seq=3688 arm=3 e=59.54mJ n=457 k=8 us=99742
+TX seq=3689 arm=3 e=59.44mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=93 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3690 arm=3 e=59.62mJ n=457 k=0 us=99736
+TX seq=3691 arm=3 e=59.32mJ n=444 k=1 us=99590
+TX seq=3692 arm=3 e=59.73mJ n=457 k=2 us=99742
+TX seq=3693 arm=3 e=59.44mJ n=444 k=3 us=99590
+TX seq=3694 arm=3 e=59.60mJ n=457 k=4 us=99742
+TX seq=3695 arm=3 e=59.29mJ n=444 k=5 us=99590
+TX seq=3696 arm=3 e=59.54mJ n=457 k=6 us=99742
+TX seq=3697 arm=3 e=59.44mJ n=444 k=7 us=99590
+TX seq=3698 arm=3 e=59.71mJ n=457 k=8 us=99742
+TX seq=3699 arm=3 e=59.39mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3700 arm=1 e=42.63mJ n=381 k=0 us=83229
+TX seq=3701 arm=1 e=42.57mJ n=371 k=1 us=83289
+TX seq=3702 arm=1 e=42.66mJ n=381 k=2 us=83221
+TX seq=3703 arm=1 e=42.54mJ n=371 k=3 us=83277
+TX seq=3704 arm=1 e=42.64mJ n=381 k=4 us=83220
+TX seq=3705 arm=1 e=42.53mJ n=371 k=5 us=83286
+TX seq=3706 arm=1 e=42.62mJ n=381 k=6 us=83220
+TX seq=3707 arm=1 e=42.52mJ n=371 k=7 us=83289
+TX seq=3708 arm=1 e=42.67mJ n=381 k=8 us=83221
+TX seq=3709 arm=1 e=42.57mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3710 arm=4 e=80.52mJ n=494 k=0 us=107781
+TX seq=3711 arm=4 e=80.76mJ n=494 k=1 us=107805
+TX seq=3712 arm=4 e=80.64mJ n=494 k=2 us=107804
+TX seq=3713 arm=4 e=80.62mJ n=494 k=3 us=107804
+TX seq=3714 arm=4 e=80.76mJ n=494 k=4 us=107805
+TX seq=3715 arm=4 e=80.75mJ n=494 k=5 us=107805
+TX seq=3716 arm=4 e=80.75mJ n=494 k=6 us=107805
+TX seq=3717 arm=4 e=80.66mJ n=494 k=7 us=107805
+TX seq=3718 arm=4 e=80.51mJ n=494 k=8 us=107805
+TX seq=3719 arm=4 e=80.63mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=3710
+REWARD pdr=0.80 e_rata=80.66mJ e_norm=1.000 r=-0.200 rssi=-103
+UPD,t=0,arm=4,r=-0.200000
+TX seq=3720 arm=2 e=46.32mJ n=381 k=0 us=83235
+TX seq=3721 arm=2 e=46.23mJ n=371 k=1 us=83289
+TX seq=3722 arm=2 e=46.39mJ n=381 k=2 us=83220
+TX seq=3723 arm=2 e=46.29mJ n=371 k=3 us=83289
+TX seq=3724 arm=2 e=46.38mJ n=381 k=4 us=83220
+TX seq=3725 arm=2 e=46.26mJ n=371 k=5 us=83287
+TX seq=3726 arm=2 e=46.39mJ n=381 k=6 us=83220
+TX seq=3727 arm=2 e=46.29mJ n=371 k=7 us=83289
+TX seq=3728 arm=2 e=46.33mJ n=381 k=8 us=83220
+TX seq=3729 arm=2 e=46.29mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=94 urutan=4,2,3,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3730 arm=4 e=80.60mJ n=494 k=0 us=107785
+TX seq=3731 arm=4 e=80.79mJ n=494 k=1 us=107805
+TX seq=3732 arm=4 e=80.66mJ n=494 k=2 us=107804
+TX seq=3733 arm=4 e=80.60mJ n=494 k=3 us=107780
+TX seq=3734 arm=4 e=80.59mJ n=494 k=4 us=107805
+TX seq=3735 arm=4 e=80.75mJ n=494 k=5 us=107805
+TX seq=3736 arm=4 e=80.79mJ n=494 k=6 us=107804
+TX seq=3737 arm=4 e=80.81mJ n=494 k=7 us=107805
+TX seq=3738 arm=4 e=80.78mJ n=494 k=8 us=107805
+TX seq=3739 arm=4 e=80.53mJ n=494 k=9 us=107805
+ACK_TERIMA n=5 penanda=3730
+REWARD pdr=0.50 e_rata=80.69mJ e_norm=1.000 r=-0.500 rssi=-107
+UPD,t=0,arm=4,r=-0.500000
+TX seq=3740 arm=2 e=46.31mJ n=381 k=0 us=83231
+TX seq=3741 arm=2 e=46.16mJ n=371 k=1 us=83289
+TX seq=3742 arm=2 e=46.30mJ n=381 k=2 us=83220
+TX seq=3743 arm=2 e=46.13mJ n=371 k=3 us=83289
+TX seq=3744 arm=2 e=46.25mJ n=381 k=4 us=83220
+TX seq=3745 arm=2 e=46.14mJ n=371 k=5 us=83289
+TX seq=3746 arm=2 e=46.26mJ n=381 k=6 us=83220
+TX seq=3747 arm=2 e=46.16mJ n=371 k=7 us=83289
+TX seq=3748 arm=2 e=46.41mJ n=381 k=8 us=83220
+TX seq=3749 arm=2 e=46.30mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3750 arm=3 e=59.52mJ n=457 k=0 us=99740
+TX seq=3751 arm=3 e=59.46mJ n=444 k=1 us=99583
+TX seq=3752 arm=3 e=59.62mJ n=457 k=2 us=99742
+TX seq=3753 arm=3 e=59.35mJ n=444 k=3 us=99584
+TX seq=3754 arm=3 e=59.66mJ n=457 k=4 us=99742
+TX seq=3755 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=3756 arm=3 e=59.62mJ n=457 k=6 us=99741
+TX seq=3757 arm=3 e=59.31mJ n=444 k=7 us=99590
+TX seq=3758 arm=3 e=59.58mJ n=457 k=8 us=99742
+TX seq=3759 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3760 arm=1 e=42.57mJ n=381 k=0 us=83236
+TX seq=3761 arm=1 e=42.54mJ n=371 k=1 us=83289
+TX seq=3762 arm=1 e=42.64mJ n=381 k=2 us=83220
+TX seq=3763 arm=1 e=42.47mJ n=371 k=3 us=83286
+TX seq=3764 arm=1 e=42.60mJ n=381 k=4 us=83220
+TX seq=3765 arm=1 e=42.51mJ n=371 k=5 us=83289
+TX seq=3766 arm=1 e=42.58mJ n=381 k=6 us=83220
+TX seq=3767 arm=1 e=42.45mJ n=371 k=7 us=83289
+TX seq=3768 arm=1 e=42.56mJ n=381 k=8 us=83220
+TX seq=3769 arm=1 e=42.42mJ n=371 k=9 us=83272
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=95 urutan=4,1,2,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3770 arm=4 e=80.68mJ n=494 k=0 us=107788
+TX seq=3771 arm=4 e=80.71mJ n=494 k=1 us=107804
+TX seq=3772 arm=4 e=80.78mJ n=494 k=2 us=107804
+TX seq=3773 arm=4 e=80.72mJ n=494 k=3 us=107805
+TX seq=3774 arm=4 e=80.71mJ n=494 k=4 us=107805
+TX seq=3775 arm=4 e=80.57mJ n=494 k=5 us=107805
+TX seq=3776 arm=4 e=80.63mJ n=494 k=6 us=107805
+TX seq=3777 arm=4 e=80.71mJ n=494 k=7 us=107805
+TX seq=3778 arm=4 e=80.84mJ n=494 k=8 us=107805
+TX seq=3779 arm=4 e=80.69mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3780 arm=1 e=42.58mJ n=381 k=0 us=83234
+TX seq=3781 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=3782 arm=1 e=42.71mJ n=381 k=2 us=83220
+TX seq=3783 arm=1 e=42.54mJ n=371 k=3 us=83289
+TX seq=3784 arm=1 e=42.64mJ n=381 k=4 us=83220
+TX seq=3785 arm=1 e=42.53mJ n=371 k=5 us=83289
+TX seq=3786 arm=1 e=42.65mJ n=381 k=6 us=83220
+TX seq=3787 arm=1 e=42.49mJ n=371 k=7 us=83277
+TX seq=3788 arm=1 e=42.62mJ n=381 k=8 us=83220
+TX seq=3789 arm=1 e=42.50mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3790 arm=2 e=46.32mJ n=381 k=0 us=83228
+TX seq=3791 arm=2 e=46.22mJ n=371 k=1 us=83289
+TX seq=3792 arm=2 e=46.31mJ n=381 k=2 us=83220
+TX seq=3793 arm=2 e=46.24mJ n=371 k=3 us=83289
+TX seq=3794 arm=2 e=46.34mJ n=381 k=4 us=83222
+TX seq=3795 arm=2 e=46.20mJ n=371 k=5 us=83289
+TX seq=3796 arm=2 e=46.28mJ n=381 k=6 us=83219
+TX seq=3797 arm=2 e=46.18mJ n=371 k=7 us=83289
+TX seq=3798 arm=2 e=46.28mJ n=381 k=8 us=83219
+TX seq=3799 arm=2 e=46.19mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3800 arm=3 e=59.67mJ n=457 k=0 us=99751
+TX seq=3801 arm=3 e=59.34mJ n=444 k=1 us=99590
+TX seq=3802 arm=3 e=59.72mJ n=457 k=2 us=99742
+TX seq=3803 arm=3 e=59.49mJ n=444 k=3 us=99590
+TX seq=3804 arm=3 e=59.63mJ n=457 k=4 us=99742
+TX seq=3805 arm=3 e=59.38mJ n=444 k=5 us=99590
+TX seq=3806 arm=3 e=59.65mJ n=457 k=6 us=99742
+TX seq=3807 arm=3 e=59.41mJ n=444 k=7 us=99590
+TX seq=3808 arm=3 e=59.67mJ n=457 k=8 us=99742
+TX seq=3809 arm=3 e=59.34mJ n=444 k=9 us=99584
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=96 urutan=2,1,4,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=3810 arm=2 e=46.20mJ n=381 k=0 us=83236
+TX seq=3811 arm=2 e=46.26mJ n=371 k=1 us=83289
+TX seq=3812 arm=2 e=46.36mJ n=381 k=2 us=83220
+TX seq=3813 arm=2 e=46.26mJ n=371 k=3 us=83286
+TX seq=3814 arm=2 e=46.37mJ n=381 k=4 us=83221
+TX seq=3815 arm=2 e=46.23mJ n=371 k=5 us=83289
+TX seq=3816 arm=2 e=46.37mJ n=381 k=6 us=83220
+TX seq=3817 arm=2 e=46.29mJ n=371 k=7 us=83289
+TX seq=3818 arm=2 e=46.38mJ n=381 k=8 us=83220
+TX seq=3819 arm=2 e=46.24mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3820 arm=1 e=42.52mJ n=381 k=0 us=83213
+TX seq=3821 arm=1 e=42.52mJ n=371 k=1 us=83287
+TX seq=3822 arm=1 e=42.67mJ n=381 k=2 us=83221
+TX seq=3823 arm=1 e=42.53mJ n=371 k=3 us=83289
+TX seq=3824 arm=1 e=42.65mJ n=381 k=4 us=83220
+TX seq=3825 arm=1 e=42.53mJ n=371 k=5 us=83289
+TX seq=3826 arm=1 e=42.63mJ n=381 k=6 us=83220
+TX seq=3827 arm=1 e=42.52mJ n=371 k=7 us=83287
+TX seq=3828 arm=1 e=42.61mJ n=381 k=8 us=83220
+TX seq=3829 arm=1 e=42.49mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3830 arm=4 e=80.70mJ n=494 k=0 us=107773
+TX seq=3831 arm=4 e=80.82mJ n=494 k=1 us=107805
+TX seq=3832 arm=4 e=80.82mJ n=494 k=2 us=107805
+TX seq=3833 arm=4 e=80.64mJ n=494 k=3 us=107805
+TX seq=3834 arm=4 e=80.56mJ n=494 k=4 us=107805
+TX seq=3835 arm=4 e=80.65mJ n=494 k=5 us=107805
+TX seq=3836 arm=4 e=80.70mJ n=494 k=6 us=107805
+TX seq=3837 arm=4 e=80.82mJ n=494 k=7 us=107780
+TX seq=3838 arm=4 e=80.76mJ n=494 k=8 us=107804
+TX seq=3839 arm=4 e=80.79mJ n=494 k=9 us=107805
+ACK_TERIMA n=7 penanda=3830
+REWARD pdr=0.70 e_rata=80.72mJ e_norm=1.000 r=-0.300 rssi=-108
+UPD,t=0,arm=4,r=-0.300000
+TX seq=3840 arm=3 e=59.65mJ n=457 k=0 us=99755
+TX seq=3841 arm=3 e=59.48mJ n=444 k=1 us=99590
+TX seq=3842 arm=3 e=59.71mJ n=457 k=2 us=99742
+TX seq=3843 arm=3 e=59.33mJ n=444 k=3 us=99590
+TX seq=3844 arm=3 e=59.51mJ n=457 k=4 us=99742
+TX seq=3845 arm=3 e=59.38mJ n=444 k=5 us=99590
+TX seq=3846 arm=3 e=59.72mJ n=457 k=6 us=99742
+TX seq=3847 arm=3 e=59.36mJ n=444 k=7 us=99590
+TX seq=3848 arm=3 e=59.65mJ n=457 k=8 us=99742
+TX seq=3849 arm=3 e=59.33mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=97 urutan=2,4,1,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=3850 arm=2 e=46.27mJ n=381 k=0 us=83227
+TX seq=3851 arm=2 e=46.31mJ n=371 k=1 us=83289
+TX seq=3852 arm=2 e=46.36mJ n=381 k=2 us=83220
+TX seq=3853 arm=2 e=46.28mJ n=371 k=3 us=83289
+TX seq=3854 arm=2 e=46.36mJ n=381 k=4 us=83220
+TX seq=3855 arm=2 e=46.31mJ n=371 k=5 us=83289
+TX seq=3856 arm=2 e=46.35mJ n=381 k=6 us=83220
+TX seq=3857 arm=2 e=46.27mJ n=371 k=7 us=83289
+TX seq=3858 arm=2 e=46.32mJ n=381 k=8 us=83220
+TX seq=3859 arm=2 e=46.19mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=3860 arm=4 e=80.71mJ n=494 k=0 us=107793
+TX seq=3861 arm=4 e=80.79mJ n=494 k=1 us=107780
+TX seq=3862 arm=4 e=80.79mJ n=494 k=2 us=107805
+TX seq=3863 arm=4 e=80.77mJ n=494 k=3 us=107804
+TX seq=3864 arm=4 e=80.65mJ n=494 k=4 us=107804
+TX seq=3865 arm=4 e=80.63mJ n=494 k=5 us=107805
+TX seq=3866 arm=4 e=80.73mJ n=494 k=6 us=107805
+TX seq=3867 arm=4 e=80.75mJ n=494 k=7 us=107805
+TX seq=3868 arm=4 e=80.69mJ n=494 k=8 us=107805
+TX seq=3869 arm=4 e=80.58mJ n=494 k=9 us=107805
+ACK_TERIMA n=5 penanda=3860
+REWARD pdr=0.50 e_rata=80.71mJ e_norm=1.000 r=-0.500 rssi=-108
+UPD,t=0,arm=4,r=-0.500000
+TX seq=3870 arm=1 e=42.56mJ n=381 k=0 us=83226
+TX seq=3871 arm=1 e=42.42mJ n=371 k=1 us=83289
+TX seq=3872 arm=1 e=42.52mJ n=381 k=2 us=83220
+TX seq=3873 arm=1 e=42.46mJ n=371 k=3 us=83289
+TX seq=3874 arm=1 e=42.57mJ n=381 k=4 us=83220
+TX seq=3875 arm=1 e=42.40mJ n=371 k=5 us=83289
+TX seq=3876 arm=1 e=42.60mJ n=381 k=6 us=83220
+TX seq=3877 arm=1 e=42.45mJ n=371 k=7 us=83287
+TX seq=3878 arm=1 e=42.57mJ n=381 k=8 us=83220
+TX seq=3879 arm=1 e=42.42mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3880 arm=3 e=59.49mJ n=457 k=0 us=99736
+TX seq=3881 arm=3 e=59.50mJ n=444 k=1 us=99590
+TX seq=3882 arm=3 e=59.62mJ n=457 k=2 us=99742
+TX seq=3883 arm=3 e=59.29mJ n=444 k=3 us=99590
+TX seq=3884 arm=3 e=59.55mJ n=457 k=4 us=99741
+TX seq=3885 arm=3 e=59.43mJ n=444 k=5 us=99590
+TX seq=3886 arm=3 e=59.70mJ n=457 k=6 us=99742
+TX seq=3887 arm=3 e=59.38mJ n=444 k=7 us=99590
+TX seq=3888 arm=3 e=59.65mJ n=457 k=8 us=99742
+TX seq=3889 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=98 urutan=3,1,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3890 arm=3 e=59.58mJ n=457 k=0 us=99744
+TX seq=3891 arm=3 e=59.42mJ n=444 k=1 us=99590
+TX seq=3892 arm=3 e=59.61mJ n=457 k=2 us=99742
+TX seq=3893 arm=3 e=59.45mJ n=444 k=3 us=99590
+TX seq=3894 arm=3 e=59.74mJ n=457 k=4 us=99742
+TX seq=3895 arm=3 e=59.47mJ n=444 k=5 us=99590
+TX seq=3896 arm=3 e=59.52mJ n=457 k=6 us=99742
+TX seq=3897 arm=3 e=59.31mJ n=444 k=7 us=99590
+TX seq=3898 arm=3 e=59.67mJ n=457 k=8 us=99742
+TX seq=3899 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3900 arm=1 e=42.61mJ n=381 k=0 us=83215
+TX seq=3901 arm=1 e=42.48mJ n=371 k=1 us=83289
+TX seq=3902 arm=1 e=42.57mJ n=381 k=2 us=83220
+TX seq=3903 arm=1 e=42.42mJ n=371 k=3 us=83287
+TX seq=3904 arm=1 e=42.55mJ n=381 k=4 us=83220
+TX seq=3905 arm=1 e=42.44mJ n=371 k=5 us=83286
+TX seq=3906 arm=1 e=42.56mJ n=381 k=6 us=83222
+TX seq=3907 arm=1 e=42.43mJ n=371 k=7 us=83289
+TX seq=3908 arm=1 e=42.54mJ n=381 k=8 us=83220
+TX seq=3909 arm=1 e=42.44mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3910 arm=2 e=46.33mJ n=381 k=0 us=83229
+TX seq=3911 arm=2 e=46.18mJ n=371 k=1 us=83289
+TX seq=3912 arm=2 e=46.28mJ n=381 k=2 us=83220
+TX seq=3913 arm=2 e=46.19mJ n=371 k=3 us=83287
+TX seq=3914 arm=2 e=46.29mJ n=381 k=4 us=83220
+TX seq=3915 arm=2 e=46.18mJ n=371 k=5 us=83289
+TX seq=3916 arm=2 e=46.28mJ n=381 k=6 us=83220
+TX seq=3917 arm=2 e=46.16mJ n=371 k=7 us=83286
+TX seq=3918 arm=2 e=46.25mJ n=381 k=8 us=83220
+TX seq=3919 arm=2 e=46.13mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3920 arm=4 e=80.59mJ n=494 k=0 us=107789
+TX seq=3921 arm=4 e=80.67mJ n=494 k=1 us=107804
+TX seq=3922 arm=4 e=80.79mJ n=494 k=2 us=107805
+TX seq=3923 arm=4 e=80.76mJ n=494 k=3 us=107805
+TX seq=3924 arm=4 e=80.74mJ n=494 k=4 us=107780
+TX seq=3925 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=3926 arm=4 e=80.53mJ n=494 k=6 us=107805
+TX seq=3927 arm=4 e=80.58mJ n=494 k=7 us=107805
+TX seq=3928 arm=4 e=80.71mJ n=494 k=8 us=107804
+TX seq=3929 arm=4 e=80.73mJ n=494 k=9 us=107805
+ACK_TERIMA n=5 penanda=3920
+REWARD pdr=0.50 e_rata=80.68mJ e_norm=1.000 r=-0.500 rssi=-108
+UPD,t=0,arm=4,r=-0.500000
+SWEEP_PUTARAN p=99 urutan=4,1,3,2
+TX seq=3930 arm=4 e=80.74mJ n=494 k=0 us=107793
+TX seq=3931 arm=4 e=80.80mJ n=494 k=1 us=107801
+TX seq=3932 arm=4 e=80.61mJ n=494 k=2 us=107805
+TX seq=3933 arm=4 e=80.52mJ n=494 k=3 us=107804
+TX seq=3934 arm=4 e=80.57mJ n=494 k=4 us=107804
+TX seq=3935 arm=4 e=80.70mJ n=494 k=5 us=107805
+TX seq=3936 arm=4 e=80.72mJ n=494 k=6 us=107804
+TX seq=3937 arm=4 e=80.65mJ n=494 k=7 us=107804
+TX seq=3938 arm=4 e=80.56mJ n=494 k=8 us=107805
+TX seq=3939 arm=4 e=80.62mJ n=494 k=9 us=107805
+ACK_TERIMA n=2 penanda=3930
+REWARD pdr=0.20 e_rata=80.65mJ e_norm=1.000 r=-0.800 rssi=-108
+UPD,t=0,arm=4,r=-0.800000
+TX seq=3940 arm=1 e=42.61mJ n=381 k=0 us=83232
+TX seq=3941 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=3942 arm=1 e=42.64mJ n=381 k=2 us=83220
+TX seq=3943 arm=1 e=42.53mJ n=371 k=3 us=83286
+TX seq=3944 arm=1 e=42.64mJ n=381 k=4 us=83220
+TX seq=3945 arm=1 e=42.55mJ n=371 k=5 us=83287
+TX seq=3946 arm=1 e=42.67mJ n=381 k=6 us=83222
+TX seq=3947 arm=1 e=42.54mJ n=371 k=7 us=83289
+TX seq=3948 arm=1 e=42.66mJ n=381 k=8 us=83220
+TX seq=3949 arm=1 e=42.56mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3950 arm=3 e=59.54mJ n=457 k=0 us=99744
+TX seq=3951 arm=3 e=59.42mJ n=444 k=1 us=99590
+TX seq=3952 arm=3 e=59.62mJ n=457 k=2 us=99742
+TX seq=3953 arm=3 e=59.34mJ n=444 k=3 us=99590
+TX seq=3954 arm=3 e=59.68mJ n=457 k=4 us=99742
+TX seq=3955 arm=3 e=59.48mJ n=444 k=5 us=99590
+TX seq=3956 arm=3 e=59.62mJ n=457 k=6 us=99742
+TX seq=3957 arm=3 e=59.32mJ n=444 k=7 us=99590
+TX seq=3958 arm=3 e=59.55mJ n=457 k=8 us=99742
+TX seq=3959 arm=3 e=59.43mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3960 vbatt=4.10V
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=3960 arm=2 e=46.39mJ n=381 k=0 us=83308
+TX seq=3961 arm=2 e=46.22mJ n=371 k=1 us=83282
+TX seq=3962 arm=2 e=46.36mJ n=381 k=2 us=83219
+TX seq=3963 arm=2 e=46.23mJ n=371 k=3 us=83290
+TX seq=3964 arm=2 e=46.35mJ n=381 k=4 us=83220
+TX seq=3965 arm=2 e=46.23mJ n=371 k=5 us=83288
+TX seq=3966 arm=2 e=46.34mJ n=381 k=6 us=83219
+TX seq=3967 arm=2 e=46.25mJ n=371 k=7 us=83288
+TX seq=3968 arm=2 e=46.30mJ n=381 k=8 us=83222
+TX seq=3969 arm=2 e=46.20mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=100 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=3970 arm=3 e=59.66mJ n=457 k=0 us=99745
+TX seq=3971 arm=3 e=59.53mJ n=444 k=1 us=99590
+TX seq=3972 arm=3 e=59.81mJ n=457 k=2 us=99741
+TX seq=3973 arm=3 e=59.44mJ n=444 k=3 us=99590
+TX seq=3974 arm=3 e=59.68mJ n=457 k=4 us=99742
+TX seq=3975 arm=3 e=59.56mJ n=444 k=5 us=99590
+TX seq=3976 arm=3 e=59.80mJ n=457 k=6 us=99741
+TX seq=3977 arm=3 e=59.54mJ n=444 k=7 us=99590
+TX seq=3978 arm=3 e=59.60mJ n=457 k=8 us=99741
+TX seq=3979 arm=3 e=59.43mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-112 t=0
+TX seq=3980 arm=1 e=42.59mJ n=381 k=0 us=83224
+TX seq=3981 arm=1 e=42.68mJ n=371 k=1 us=83290
+TX seq=3982 arm=1 e=42.77mJ n=381 k=2 us=83220
+TX seq=3983 arm=1 e=42.66mJ n=371 k=3 us=83288
+TX seq=3984 arm=1 e=42.77mJ n=381 k=4 us=83222
+TX seq=3985 arm=1 e=42.66mJ n=371 k=5 us=83288
+TX seq=3986 arm=1 e=42.78mJ n=381 k=6 us=83219
+TX seq=3987 arm=1 e=42.64mJ n=371 k=7 us=83288
+TX seq=3988 arm=1 e=42.72mJ n=381 k=8 us=83219
+TX seq=3989 arm=1 e=42.64mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=3990 arm=4 e=80.65mJ n=494 k=0 us=107802
+TX seq=3991 arm=4 e=80.76mJ n=494 k=1 us=107805
+TX seq=3992 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=3993 arm=4 e=80.75mJ n=494 k=3 us=107805
+TX seq=3994 arm=4 e=80.88mJ n=494 k=4 us=107805
+TX seq=3995 arm=4 e=80.93mJ n=494 k=5 us=107805
+TX seq=3996 arm=4 e=80.85mJ n=494 k=6 us=107805
+TX seq=3997 arm=4 e=80.91mJ n=494 k=7 us=107805
+TX seq=3998 arm=4 e=80.72mJ n=494 k=8 us=107805
+TX seq=3999 arm=4 e=80.79mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=3990
+REWARD pdr=1.00 e_rata=80.79mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=4000 arm=2 e=46.39mJ n=381 k=0 us=83225
+TX seq=4001 arm=2 e=46.28mJ n=371 k=1 us=83288
+TX seq=4002 arm=2 e=46.37mJ n=381 k=2 us=83220
+TX seq=4003 arm=2 e=46.27mJ n=371 k=3 us=83288
+TX seq=4004 arm=2 e=46.38mJ n=381 k=4 us=83219
+TX seq=4005 arm=2 e=46.29mJ n=371 k=5 us=83290
+TX seq=4006 arm=2 e=46.36mJ n=381 k=6 us=83219
+TX seq=4007 arm=2 e=46.27mJ n=371 k=7 us=83288
+TX seq=4008 arm=2 e=46.37mJ n=381 k=8 us=83219
+TX seq=4009 arm=2 e=46.27mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=101 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4010 arm=3 e=59.68mJ n=457 k=0 us=99733
+TX seq=4011 arm=3 e=59.41mJ n=444 k=1 us=99590
+TX seq=4012 arm=3 e=59.80mJ n=457 k=2 us=99741
+TX seq=4013 arm=3 e=59.50mJ n=444 k=3 us=99589
+TX seq=4014 arm=3 e=59.74mJ n=457 k=4 us=99741
+TX seq=4015 arm=3 e=59.41mJ n=444 k=5 us=99590
+TX seq=4016 arm=3 e=59.66mJ n=457 k=6 us=99741
+TX seq=4017 arm=3 e=59.55mJ n=444 k=7 us=99590
+TX seq=4018 arm=3 e=59.81mJ n=457 k=8 us=99741
+TX seq=4019 arm=3 e=59.43mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4020 arm=1 e=42.68mJ n=381 k=0 us=83235
+TX seq=4021 arm=1 e=42.52mJ n=371 k=1 us=83288
+TX seq=4022 arm=1 e=42.60mJ n=381 k=2 us=83220
+TX seq=4023 arm=1 e=42.52mJ n=371 k=3 us=83288
+TX seq=4024 arm=1 e=42.65mJ n=381 k=4 us=83220
+TX seq=4025 arm=1 e=42.52mJ n=371 k=5 us=83288
+TX seq=4026 arm=1 e=42.64mJ n=381 k=6 us=83222
+TX seq=4027 arm=1 e=42.54mJ n=371 k=7 us=83288
+TX seq=4028 arm=1 e=42.66mJ n=381 k=8 us=83219
+TX seq=4029 arm=1 e=42.51mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4030 arm=4 e=80.68mJ n=494 k=0 us=107786
+TX seq=4031 arm=4 e=80.78mJ n=494 k=1 us=107805
+TX seq=4032 arm=4 e=80.83mJ n=494 k=2 us=107779
+TX seq=4033 arm=4 e=80.88mJ n=494 k=3 us=107805
+TX seq=4034 arm=4 e=80.88mJ n=494 k=4 us=107805
+TX seq=4035 arm=4 e=80.84mJ n=494 k=5 us=107805
+TX seq=4036 arm=4 e=80.75mJ n=494 k=6 us=107805
+TX seq=4037 arm=4 e=80.72mJ n=494 k=7 us=107805
+TX seq=4038 arm=4 e=80.81mJ n=494 k=8 us=107805
+TX seq=4039 arm=4 e=80.82mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=4030
+REWARD pdr=0.80 e_rata=80.80mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+TX seq=4040 arm=2 e=46.40mJ n=381 k=0 us=83218
+TX seq=4041 arm=2 e=46.29mJ n=371 k=1 us=83288
+TX seq=4042 arm=2 e=46.39mJ n=381 k=2 us=83220
+TX seq=4043 arm=2 e=46.27mJ n=371 k=3 us=83288
+TX seq=4044 arm=2 e=46.39mJ n=381 k=4 us=83219
+TX seq=4045 arm=2 e=46.26mJ n=371 k=5 us=83288
+TX seq=4046 arm=2 e=46.38mJ n=381 k=6 us=83220
+TX seq=4047 arm=2 e=46.27mJ n=371 k=7 us=83288
+TX seq=4048 arm=2 e=46.35mJ n=381 k=8 us=83219
+TX seq=4049 arm=2 e=46.26mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=102 urutan=1,3,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4050 arm=1 e=42.63mJ n=381 k=0 us=83226
+TX seq=4051 arm=1 e=42.56mJ n=371 k=1 us=83290
+TX seq=4052 arm=1 e=42.63mJ n=381 k=2 us=83219
+TX seq=4053 arm=1 e=42.50mJ n=371 k=3 us=83290
+TX seq=4054 arm=1 e=42.64mJ n=381 k=4 us=83219
+TX seq=4055 arm=1 e=42.54mJ n=371 k=5 us=83288
+TX seq=4056 arm=1 e=42.59mJ n=381 k=6 us=83220
+TX seq=4057 arm=1 e=42.49mJ n=371 k=7 us=83288
+TX seq=4058 arm=1 e=42.62mJ n=381 k=8 us=83220
+TX seq=4059 arm=1 e=42.52mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4060 arm=3 e=59.65mJ n=457 k=0 us=99742
+TX seq=4061 arm=3 e=59.42mJ n=444 k=1 us=99590
+TX seq=4062 arm=3 e=59.74mJ n=457 k=2 us=99741
+TX seq=4063 arm=3 e=59.51mJ n=444 k=3 us=99590
+TX seq=4064 arm=3 e=59.76mJ n=457 k=4 us=99741
+TX seq=4065 arm=3 e=59.36mJ n=444 k=5 us=99590
+TX seq=4066 arm=3 e=59.60mJ n=457 k=6 us=99741
+TX seq=4067 arm=3 e=59.49mJ n=444 k=7 us=99583
+TX seq=4068 arm=3 e=59.79mJ n=457 k=8 us=99741
+TX seq=4069 arm=3 e=59.45mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4070 arm=2 e=46.41mJ n=381 k=0 us=83226
+TX seq=4071 arm=2 e=46.25mJ n=371 k=1 us=83288
+TX seq=4072 arm=2 e=46.37mJ n=381 k=2 us=83222
+TX seq=4073 arm=2 e=46.25mJ n=371 k=3 us=83288
+TX seq=4074 arm=2 e=46.31mJ n=381 k=4 us=83219
+TX seq=4075 arm=2 e=46.29mJ n=371 k=5 us=83288
+TX seq=4076 arm=2 e=46.37mJ n=381 k=6 us=83222
+TX seq=4077 arm=2 e=46.20mJ n=371 k=7 us=83288
+TX seq=4078 arm=2 e=46.37mJ n=381 k=8 us=83222
+TX seq=4079 arm=2 e=46.23mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4080 arm=4 e=80.83mJ n=494 k=0 us=107800
+TX seq=4081 arm=4 e=80.87mJ n=494 k=1 us=107805
+TX seq=4082 arm=4 e=80.91mJ n=494 k=2 us=107805
+TX seq=4083 arm=4 e=80.90mJ n=494 k=3 us=107779
+TX seq=4084 arm=4 e=80.82mJ n=494 k=4 us=107805
+TX seq=4085 arm=4 e=80.69mJ n=494 k=5 us=107805
+TX seq=4086 arm=4 e=80.66mJ n=494 k=6 us=107805
+TX seq=4087 arm=4 e=80.82mJ n=494 k=7 us=107805
+TX seq=4088 arm=4 e=80.81mJ n=494 k=8 us=107805
+TX seq=4089 arm=4 e=80.76mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+SWEEP_PUTARAN p=103 urutan=1,4,3,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4090 arm=1 e=42.69mJ n=381 k=0 us=83212
+TX seq=4091 arm=1 e=42.52mJ n=371 k=1 us=83290
+TX seq=4092 arm=1 e=42.64mJ n=381 k=2 us=83219
+TX seq=4093 arm=1 e=42.53mJ n=371 k=3 us=83288
+TX seq=4094 arm=1 e=42.66mJ n=381 k=4 us=83222
+TX seq=4095 arm=1 e=42.53mJ n=371 k=5 us=83288
+TX seq=4096 arm=1 e=42.66mJ n=381 k=6 us=83222
+TX seq=4097 arm=1 e=42.52mJ n=371 k=7 us=83288
+TX seq=4098 arm=1 e=42.62mJ n=381 k=8 us=83220
+TX seq=4099 arm=1 e=42.49mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4100 arm=4 e=80.72mJ n=494 k=0 us=107788
+TX seq=4101 arm=4 e=80.69mJ n=494 k=1 us=107805
+TX seq=4102 arm=4 e=80.83mJ n=494 k=2 us=107805
+TX seq=4103 arm=4 e=80.84mJ n=494 k=3 us=107805
+TX seq=4104 arm=4 e=80.75mJ n=494 k=4 us=107805
+TX seq=4105 arm=4 e=80.68mJ n=494 k=5 us=107805
+TX seq=4106 arm=4 e=80.66mJ n=494 k=6 us=107780
+TX seq=4107 arm=4 e=80.79mJ n=494 k=7 us=107805
+TX seq=4108 arm=4 e=80.80mJ n=494 k=8 us=107805
+TX seq=4109 arm=4 e=80.76mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=4100
+REWARD pdr=0.80 e_rata=80.75mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+TX seq=4110 arm=3 e=59.79mJ n=457 k=0 us=99747
+TX seq=4111 arm=3 e=59.49mJ n=444 k=1 us=99590
+TX seq=4112 arm=3 e=59.74mJ n=457 k=2 us=99742
+TX seq=4113 arm=3 e=59.38mJ n=444 k=3 us=99590
+TX seq=4114 arm=3 e=59.69mJ n=457 k=4 us=99741
+TX seq=4115 arm=3 e=59.50mJ n=444 k=5 us=99590
+TX seq=4116 arm=3 e=59.82mJ n=457 k=6 us=99741
+TX seq=4117 arm=3 e=59.45mJ n=444 k=7 us=99590
+TX seq=4118 arm=3 e=59.64mJ n=457 k=8 us=99742
+TX seq=4119 arm=3 e=59.41mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4120 arm=2 e=46.26mJ n=381 k=0 us=83226
+TX seq=4121 arm=2 e=46.35mJ n=371 k=1 us=83288
+TX seq=4122 arm=2 e=46.43mJ n=381 k=2 us=83220
+TX seq=4123 arm=2 e=46.34mJ n=371 k=3 us=83288
+TX seq=4124 arm=2 e=46.45mJ n=381 k=4 us=83220
+TX seq=4125 arm=2 e=46.35mJ n=371 k=5 us=83290
+TX seq=4126 arm=2 e=46.43mJ n=381 k=6 us=83220
+TX seq=4127 arm=2 e=46.34mJ n=371 k=7 us=83290
+TX seq=4128 arm=2 e=46.45mJ n=381 k=8 us=83219
+TX seq=4129 arm=2 e=46.31mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=104 urutan=1,2,4,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4130 arm=1 e=42.61mJ n=381 k=0 us=83211
+TX seq=4131 arm=1 e=42.63mJ n=371 k=1 us=83288
+TX seq=4132 arm=1 e=42.72mJ n=381 k=2 us=83219
+TX seq=4133 arm=1 e=42.63mJ n=371 k=3 us=83288
+TX seq=4134 arm=1 e=42.72mJ n=381 k=4 us=83219
+TX seq=4135 arm=1 e=42.63mJ n=371 k=5 us=83288
+TX seq=4136 arm=1 e=42.71mJ n=381 k=6 us=83219
+TX seq=4137 arm=1 e=42.61mJ n=371 k=7 us=83288
+TX seq=4138 arm=1 e=42.72mJ n=381 k=8 us=83220
+TX seq=4139 arm=1 e=42.61mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4140 arm=2 e=46.29mJ n=381 k=0 us=83226
+TX seq=4141 arm=2 e=46.36mJ n=371 k=1 us=83277
+TX seq=4142 arm=2 e=46.46mJ n=381 k=2 us=83221
+TX seq=4143 arm=2 e=46.35mJ n=371 k=3 us=83290
+TX seq=4144 arm=2 e=46.36mJ n=381 k=4 us=83222
+TX seq=4145 arm=2 e=46.22mJ n=371 k=5 us=83288
+TX seq=4146 arm=2 e=46.31mJ n=381 k=6 us=83222
+TX seq=4147 arm=2 e=46.22mJ n=371 k=7 us=83288
+TX seq=4148 arm=2 e=46.38mJ n=381 k=8 us=83222
+TX seq=4149 arm=2 e=46.21mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4150 arm=4 e=80.68mJ n=494 k=0 us=107802
+TX seq=4151 arm=4 e=80.75mJ n=494 k=1 us=107805
+TX seq=4152 arm=4 e=80.85mJ n=494 k=2 us=107805
+TX seq=4153 arm=4 e=80.94mJ n=494 k=3 us=107805
+TX seq=4154 arm=4 e=80.85mJ n=494 k=4 us=107805
+TX seq=4155 arm=4 e=80.72mJ n=494 k=5 us=107805
+TX seq=4156 arm=4 e=80.70mJ n=494 k=6 us=107805
+TX seq=4157 arm=4 e=80.83mJ n=494 k=7 us=107805
+TX seq=4158 arm=4 e=80.84mJ n=494 k=8 us=107779
+TX seq=4159 arm=4 e=80.85mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=4150
+REWARD pdr=1.00 e_rata=80.80mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=4160 arm=3 e=59.68mJ n=457 k=0 us=99758
+TX seq=4161 arm=3 e=59.52mJ n=444 k=1 us=99590
+TX seq=4162 arm=3 e=59.75mJ n=457 k=2 us=99741
+TX seq=4163 arm=3 e=59.41mJ n=444 k=3 us=99590
+TX seq=4164 arm=3 e=59.65mJ n=457 k=4 us=99741
+TX seq=4165 arm=3 e=59.53mJ n=444 k=5 us=99590
+TX seq=4166 arm=3 e=59.85mJ n=457 k=6 us=99741
+TX seq=4167 arm=3 e=59.46mJ n=444 k=7 us=99590
+TX seq=4168 arm=3 e=59.65mJ n=457 k=8 us=99741
+TX seq=4169 arm=3 e=59.36mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=105 urutan=1,2,4,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4170 arm=1 e=42.64mJ n=381 k=0 us=83224
+TX seq=4171 arm=1 e=42.65mJ n=371 k=1 us=83290
+TX seq=4172 arm=1 e=42.76mJ n=381 k=2 us=83220
+TX seq=4173 arm=1 e=42.65mJ n=371 k=3 us=83288
+TX seq=4174 arm=1 e=42.77mJ n=381 k=4 us=83222
+TX seq=4175 arm=1 e=42.61mJ n=371 k=5 us=83288
+TX seq=4176 arm=1 e=42.74mJ n=381 k=6 us=83220
+TX seq=4177 arm=1 e=42.60mJ n=371 k=7 us=83288
+TX seq=4178 arm=1 e=42.73mJ n=381 k=8 us=83219
+TX seq=4179 arm=1 e=42.62mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4180 arm=2 e=46.27mJ n=381 k=0 us=83212
+TX seq=4181 arm=2 e=46.35mJ n=371 k=1 us=83288
+TX seq=4182 arm=2 e=46.42mJ n=381 k=2 us=83219
+TX seq=4183 arm=2 e=46.35mJ n=371 k=3 us=83288
+TX seq=4184 arm=2 e=46.40mJ n=381 k=4 us=83219
+TX seq=4185 arm=2 e=46.38mJ n=371 k=5 us=83288
+TX seq=4186 arm=2 e=46.48mJ n=381 k=6 us=83219
+TX seq=4187 arm=2 e=46.36mJ n=371 k=7 us=83290
+TX seq=4188 arm=2 e=46.46mJ n=381 k=8 us=83220
+TX seq=4189 arm=2 e=46.36mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4190 arm=4 e=80.71mJ n=494 k=0 us=107808
+TX seq=4191 arm=4 e=80.75mJ n=494 k=1 us=107805
+TX seq=4192 arm=4 e=80.87mJ n=494 k=2 us=107805
+TX seq=4193 arm=4 e=80.90mJ n=494 k=3 us=107805
+TX seq=4194 arm=4 e=80.88mJ n=494 k=4 us=107805
+TX seq=4195 arm=4 e=80.66mJ n=494 k=5 us=107805
+TX seq=4196 arm=4 e=80.73mJ n=494 k=6 us=107805
+TX seq=4197 arm=4 e=80.85mJ n=494 k=7 us=107805
+TX seq=4198 arm=4 e=80.88mJ n=494 k=8 us=107805
+TX seq=4199 arm=4 e=80.85mJ n=494 k=9 us=107805
+ACK_TERIMA n=5 penanda=4190
+REWARD pdr=0.50 e_rata=80.81mJ e_norm=1.000 r=-0.500 rssi=-109
+UPD,t=0,arm=4,r=-0.500000
+TX seq=4200 arm=3 e=59.72mJ n=457 k=0 us=99743
+TX seq=4201 arm=3 e=59.53mJ n=444 k=1 us=99590
+TX seq=4202 arm=3 e=59.76mJ n=457 k=2 us=99741
+TX seq=4203 arm=3 e=59.42mJ n=444 k=3 us=99590
+TX seq=4204 arm=3 e=59.65mJ n=457 k=4 us=99741
+TX seq=4205 arm=3 e=59.52mJ n=444 k=5 us=99583
+TX seq=4206 arm=3 e=59.77mJ n=457 k=6 us=99741
+TX seq=4207 arm=3 e=59.47mJ n=444 k=7 us=99590
+TX seq=4208 arm=3 e=59.67mJ n=457 k=8 us=99741
+TX seq=4209 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=106 urutan=1,2,3,4
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4210 arm=1 e=42.58mJ n=381 k=0 us=83226
+TX seq=4211 arm=1 e=42.63mJ n=371 k=1 us=83290
+TX seq=4212 arm=1 e=42.76mJ n=381 k=2 us=83220
+TX seq=4213 arm=1 e=42.64mJ n=371 k=3 us=83288
+TX seq=4214 arm=1 e=42.75mJ n=381 k=4 us=83219
+TX seq=4215 arm=1 e=42.63mJ n=371 k=5 us=83288
+TX seq=4216 arm=1 e=42.70mJ n=381 k=6 us=83220
+TX seq=4217 arm=1 e=42.64mJ n=371 k=7 us=83288
+TX seq=4218 arm=1 e=42.74mJ n=381 k=8 us=83219
+TX seq=4219 arm=1 e=42.59mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4220 arm=2 e=46.30mJ n=381 k=0 us=83214
+TX seq=4221 arm=2 e=46.38mJ n=371 k=1 us=83288
+TX seq=4222 arm=2 e=46.34mJ n=381 k=2 us=83219
+TX seq=4223 arm=2 e=46.24mJ n=371 k=3 us=83288
+TX seq=4224 arm=2 e=46.31mJ n=381 k=4 us=83219
+TX seq=4225 arm=2 e=46.22mJ n=371 k=5 us=83288
+TX seq=4226 arm=2 e=46.30mJ n=381 k=6 us=83219
+TX seq=4227 arm=2 e=46.21mJ n=371 k=7 us=83288
+TX seq=4228 arm=2 e=46.31mJ n=381 k=8 us=83222
+TX seq=4229 arm=2 e=46.20mJ n=371 k=9 us=83276
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4230 arm=3 e=59.72mJ n=457 k=0 us=99738
+TX seq=4231 arm=3 e=59.56mJ n=444 k=1 us=99590
+TX seq=4232 arm=3 e=59.78mJ n=457 k=2 us=99742
+TX seq=4233 arm=3 e=59.51mJ n=444 k=3 us=99589
+TX seq=4234 arm=3 e=59.71mJ n=457 k=4 us=99741
+TX seq=4235 arm=3 e=59.42mJ n=444 k=5 us=99589
+TX seq=4236 arm=3 e=59.76mJ n=457 k=6 us=99741
+TX seq=4237 arm=3 e=59.57mJ n=444 k=7 us=99590
+TX seq=4238 arm=3 e=59.81mJ n=457 k=8 us=99741
+TX seq=4239 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4240 arm=4 e=80.69mJ n=494 k=0 us=107788
+TX seq=4241 arm=4 e=80.80mJ n=494 k=1 us=107805
+TX seq=4242 arm=4 e=80.85mJ n=494 k=2 us=107805
+TX seq=4243 arm=4 e=80.92mJ n=494 k=3 us=107805
+TX seq=4244 arm=4 e=80.83mJ n=494 k=4 us=107805
+TX seq=4245 arm=4 e=80.72mJ n=494 k=5 us=107805
+TX seq=4246 arm=4 e=80.76mJ n=494 k=6 us=107779
+TX seq=4247 arm=4 e=80.84mJ n=494 k=7 us=107805
+TX seq=4248 arm=4 e=80.90mJ n=494 k=8 us=107805
+TX seq=4249 arm=4 e=80.66mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+SWEEP_PUTARAN p=107 urutan=3,4,1,2
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4250 arm=3 e=59.72mJ n=457 k=0 us=99735
+TX seq=4251 arm=3 e=59.41mJ n=444 k=1 us=99590
+TX seq=4252 arm=3 e=59.79mJ n=457 k=2 us=99742
+TX seq=4253 arm=3 e=59.47mJ n=444 k=3 us=99590
+TX seq=4254 arm=3 e=59.76mJ n=457 k=4 us=99742
+TX seq=4255 arm=3 e=59.41mJ n=444 k=5 us=99589
+TX seq=4256 arm=3 e=59.66mJ n=457 k=6 us=99741
+TX seq=4257 arm=3 e=59.47mJ n=444 k=7 us=99590
+TX seq=4258 arm=3 e=59.78mJ n=457 k=8 us=99742
+TX seq=4259 arm=3 e=59.47mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4260 arm=4 e=80.65mJ n=494 k=0 us=107777
+TX seq=4261 arm=4 e=80.87mJ n=494 k=1 us=107805
+TX seq=4262 arm=4 e=80.88mJ n=494 k=2 us=107805
+TX seq=4263 arm=4 e=80.75mJ n=494 k=3 us=107805
+TX seq=4264 arm=4 e=80.64mJ n=494 k=4 us=107805
+TX seq=4265 arm=4 e=80.63mJ n=494 k=5 us=107805
+TX seq=4266 arm=4 e=80.82mJ n=494 k=6 us=107805
+TX seq=4267 arm=4 e=80.81mJ n=494 k=7 us=107805
+TX seq=4268 arm=4 e=80.72mJ n=494 k=8 us=107805
+TX seq=4269 arm=4 e=80.63mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4270 arm=1 e=42.61mJ n=381 k=0 us=83212
+TX seq=4271 arm=1 e=42.48mJ n=371 k=1 us=83288
+TX seq=4272 arm=1 e=42.60mJ n=381 k=2 us=83219
+TX seq=4273 arm=1 e=42.54mJ n=371 k=3 us=83288
+TX seq=4274 arm=1 e=42.63mJ n=381 k=4 us=83220
+TX seq=4275 arm=1 e=42.55mJ n=371 k=5 us=83288
+TX seq=4276 arm=1 e=42.66mJ n=381 k=6 us=83219
+TX seq=4277 arm=1 e=42.55mJ n=371 k=7 us=83288
+TX seq=4278 arm=1 e=42.65mJ n=381 k=8 us=83219
+TX seq=4279 arm=1 e=42.51mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4280 arm=2 e=46.30mJ n=381 k=0 us=83212
+TX seq=4281 arm=2 e=46.32mJ n=371 k=1 us=83288
+TX seq=4282 arm=2 e=46.38mJ n=381 k=2 us=83222
+TX seq=4283 arm=2 e=46.27mJ n=371 k=3 us=83277
+TX seq=4284 arm=2 e=46.39mJ n=381 k=4 us=83222
+TX seq=4285 arm=2 e=46.32mJ n=371 k=5 us=83288
+TX seq=4286 arm=2 e=46.38mJ n=381 k=6 us=83220
+TX seq=4287 arm=2 e=46.31mJ n=371 k=7 us=83288
+TX seq=4288 arm=2 e=46.41mJ n=381 k=8 us=83222
+TX seq=4289 arm=2 e=46.30mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=108 urutan=3,4,2,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4290 arm=3 e=59.67mJ n=457 k=0 us=99734
+TX seq=4291 arm=3 e=59.45mJ n=444 k=1 us=99589
+TX seq=4292 arm=3 e=59.70mJ n=457 k=2 us=99741
+TX seq=4293 arm=3 e=59.33mJ n=444 k=3 us=99590
+TX seq=4294 arm=3 e=59.73mJ n=457 k=4 us=99742
+TX seq=4295 arm=3 e=59.51mJ n=444 k=5 us=99590
+TX seq=4296 arm=3 e=59.72mJ n=457 k=6 us=99742
+TX seq=4297 arm=3 e=59.33mJ n=444 k=7 us=99590
+TX seq=4298 arm=3 e=59.64mJ n=457 k=8 us=99741
+TX seq=4299 arm=3 e=59.48mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4300 arm=4 e=80.61mJ n=494 k=0 us=107794
+TX seq=4301 arm=4 e=80.75mJ n=494 k=1 us=107805
+TX seq=4302 arm=4 e=80.58mJ n=494 k=2 us=107805
+TX seq=4303 arm=4 e=80.70mJ n=494 k=3 us=107805
+TX seq=4304 arm=4 e=80.78mJ n=494 k=4 us=107805
+TX seq=4305 arm=4 e=80.80mJ n=494 k=5 us=107805
+TX seq=4306 arm=4 e=80.72mJ n=494 k=6 us=107805
+TX seq=4307 arm=4 e=80.65mJ n=494 k=7 us=107805
+TX seq=4308 arm=4 e=80.79mJ n=494 k=8 us=107805
+TX seq=4309 arm=4 e=80.86mJ n=494 k=9 us=107805
+ACK_TERIMA n=7 penanda=4300
+REWARD pdr=0.70 e_rata=80.72mJ e_norm=1.000 r=-0.300 rssi=-108
+UPD,t=0,arm=4,r=-0.300000
+TX seq=4310 arm=2 e=46.36mJ n=381 k=0 us=83214
+TX seq=4311 arm=2 e=46.36mJ n=371 k=1 us=83288
+TX seq=4312 arm=2 e=46.46mJ n=381 k=2 us=83220
+TX seq=4313 arm=2 e=46.34mJ n=371 k=3 us=83288
+TX seq=4314 arm=2 e=46.37mJ n=381 k=4 us=83222
+TX seq=4315 arm=2 e=46.32mJ n=371 k=5 us=83290
+TX seq=4316 arm=2 e=46.41mJ n=381 k=6 us=83222
+TX seq=4317 arm=2 e=46.32mJ n=371 k=7 us=83290
+TX seq=4318 arm=2 e=46.44mJ n=381 k=8 us=83222
+TX seq=4319 arm=2 e=46.33mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4320 arm=1 e=42.55mJ n=381 k=0 us=83211
+TX seq=4321 arm=1 e=42.63mJ n=371 k=1 us=83288
+TX seq=4322 arm=1 e=42.72mJ n=381 k=2 us=83222
+TX seq=4323 arm=1 e=42.59mJ n=371 k=3 us=83290
+TX seq=4324 arm=1 e=42.70mJ n=381 k=4 us=83220
+TX seq=4325 arm=1 e=42.60mJ n=371 k=5 us=83288
+TX seq=4326 arm=1 e=42.70mJ n=381 k=6 us=83220
+TX seq=4327 arm=1 e=42.59mJ n=371 k=7 us=83288
+TX seq=4328 arm=1 e=42.73mJ n=381 k=8 us=83222
+TX seq=4329 arm=1 e=42.62mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=109 urutan=4,2,3,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4330 arm=4 e=80.72mJ n=494 k=0 us=107797
+TX seq=4331 arm=4 e=80.77mJ n=494 k=1 us=107805
+TX seq=4332 arm=4 e=80.79mJ n=494 k=2 us=107805
+TX seq=4333 arm=4 e=80.90mJ n=494 k=3 us=107805
+TX seq=4334 arm=4 e=80.78mJ n=494 k=4 us=107805
+TX seq=4335 arm=4 e=80.57mJ n=494 k=5 us=107805
+TX seq=4336 arm=4 e=80.65mJ n=494 k=6 us=107805
+TX seq=4337 arm=4 e=80.76mJ n=494 k=7 us=107805
+TX seq=4338 arm=4 e=80.83mJ n=494 k=8 us=107805
+TX seq=4339 arm=4 e=80.70mJ n=494 k=9 us=107805
+ACK_TERIMA n=6 penanda=4330
+REWARD pdr=0.60 e_rata=80.75mJ e_norm=1.000 r=-0.400 rssi=-108
+UPD,t=0,arm=4,r=-0.400000
+TX seq=4340 arm=2 e=46.38mJ n=381 k=0 us=83237
+TX seq=4341 arm=2 e=46.32mJ n=371 k=1 us=83288
+TX seq=4342 arm=2 e=46.46mJ n=381 k=2 us=83222
+TX seq=4343 arm=2 e=46.31mJ n=371 k=3 us=83288
+TX seq=4344 arm=2 e=46.42mJ n=381 k=4 us=83222
+TX seq=4345 arm=2 e=46.36mJ n=371 k=5 us=83288
+TX seq=4346 arm=2 e=46.44mJ n=381 k=6 us=83220
+TX seq=4347 arm=2 e=46.29mJ n=371 k=7 us=83290
+TX seq=4348 arm=2 e=46.40mJ n=381 k=8 us=83222
+TX seq=4349 arm=2 e=46.33mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4350 arm=3 e=59.57mJ n=457 k=0 us=99754
+TX seq=4351 arm=3 e=59.56mJ n=444 k=1 us=99590
+TX seq=4352 arm=3 e=59.74mJ n=457 k=2 us=99741
+TX seq=4353 arm=3 e=59.46mJ n=444 k=3 us=99590
+TX seq=4354 arm=3 e=59.69mJ n=457 k=4 us=99741
+TX seq=4355 arm=3 e=59.53mJ n=444 k=5 us=99590
+TX seq=4356 arm=3 e=59.76mJ n=457 k=6 us=99741
+TX seq=4357 arm=3 e=59.45mJ n=444 k=7 us=99590
+TX seq=4358 arm=3 e=59.65mJ n=457 k=8 us=99741
+TX seq=4359 arm=3 e=59.35mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-112 t=0
+TX seq=4360 arm=1 e=42.55mJ n=381 k=0 us=83221
+TX seq=4361 arm=1 e=42.61mJ n=371 k=1 us=83288
+TX seq=4362 arm=1 e=42.74mJ n=381 k=2 us=83222
+TX seq=4363 arm=1 e=42.60mJ n=371 k=3 us=83290
+TX seq=4364 arm=1 e=42.68mJ n=381 k=4 us=83221
+TX seq=4365 arm=1 e=42.61mJ n=371 k=5 us=83288
+TX seq=4366 arm=1 e=42.73mJ n=381 k=6 us=83222
+TX seq=4367 arm=1 e=42.63mJ n=371 k=7 us=83290
+TX seq=4368 arm=1 e=42.61mJ n=381 k=8 us=83222
+TX seq=4369 arm=1 e=42.54mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=110 urutan=2,1,4,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4370 arm=2 e=46.33mJ n=381 k=0 us=83214
+TX seq=4371 arm=2 e=46.25mJ n=371 k=1 us=83288
+TX seq=4372 arm=2 e=46.31mJ n=381 k=2 us=83222
+TX seq=4373 arm=2 e=46.21mJ n=371 k=3 us=83290
+TX seq=4374 arm=2 e=46.33mJ n=381 k=4 us=83222
+TX seq=4375 arm=2 e=46.22mJ n=371 k=5 us=83288
+TX seq=4376 arm=2 e=46.32mJ n=381 k=6 us=83222
+TX seq=4377 arm=2 e=46.22mJ n=371 k=7 us=83290
+TX seq=4378 arm=2 e=46.33mJ n=381 k=8 us=83222
+TX seq=4379 arm=2 e=46.27mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4380 arm=1 e=42.69mJ n=381 k=0 us=83221
+TX seq=4381 arm=1 e=42.54mJ n=371 k=1 us=83290
+TX seq=4382 arm=1 e=42.64mJ n=381 k=2 us=83222
+TX seq=4383 arm=1 e=42.53mJ n=371 k=3 us=83290
+TX seq=4384 arm=1 e=42.66mJ n=381 k=4 us=83220
+TX seq=4385 arm=1 e=42.56mJ n=371 k=5 us=83288
+TX seq=4386 arm=1 e=42.65mJ n=381 k=6 us=83220
+TX seq=4387 arm=1 e=42.58mJ n=371 k=7 us=83288
+TX seq=4388 arm=1 e=42.71mJ n=381 k=8 us=83222
+TX seq=4389 arm=1 e=42.54mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4390 arm=4 e=80.77mJ n=494 k=0 us=107797
+TX seq=4391 arm=4 e=80.92mJ n=494 k=1 us=107805
+TX seq=4392 arm=4 e=80.65mJ n=494 k=2 us=107805
+TX seq=4393 arm=4 e=80.77mJ n=494 k=3 us=107805
+TX seq=4394 arm=4 e=80.83mJ n=494 k=4 us=107805
+TX seq=4395 arm=4 e=80.82mJ n=494 k=5 us=107805
+TX seq=4396 arm=4 e=80.82mJ n=494 k=6 us=107805
+TX seq=4397 arm=4 e=80.61mJ n=494 k=7 us=107805
+TX seq=4398 arm=4 e=80.68mJ n=494 k=8 us=107805
+TX seq=4399 arm=4 e=80.79mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=4390
+REWARD pdr=0.90 e_rata=80.76mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4400 arm=3 e=59.70mJ n=457 k=0 us=99752
+TX seq=4401 arm=3 e=59.38mJ n=444 k=1 us=99590
+TX seq=4402 arm=3 e=59.62mJ n=457 k=2 us=99741
+TX seq=4403 arm=3 e=59.51mJ n=444 k=3 us=99590
+TX seq=4404 arm=3 e=59.81mJ n=457 k=4 us=99742
+TX seq=4405 arm=3 e=59.53mJ n=444 k=5 us=99590
+TX seq=4406 arm=3 e=59.68mJ n=457 k=6 us=99742
+TX seq=4407 arm=3 e=59.40mJ n=444 k=7 us=99590
+TX seq=4408 arm=3 e=59.63mJ n=457 k=8 us=99741
+TX seq=4409 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=111 urutan=1,3,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4410 arm=1 e=42.62mJ n=381 k=0 us=83221
+TX seq=4411 arm=1 e=42.61mJ n=371 k=1 us=83277
+TX seq=4412 arm=1 e=42.71mJ n=381 k=2 us=83220
+TX seq=4413 arm=1 e=42.57mJ n=371 k=3 us=83288
+TX seq=4414 arm=1 e=42.71mJ n=381 k=4 us=83220
+TX seq=4415 arm=1 e=42.65mJ n=371 k=5 us=83288
+TX seq=4416 arm=1 e=42.70mJ n=381 k=6 us=83221
+TX seq=4417 arm=1 e=42.65mJ n=371 k=7 us=83288
+TX seq=4418 arm=1 e=42.75mJ n=381 k=8 us=83222
+TX seq=4419 arm=1 e=42.62mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4420 arm=3 e=59.52mJ n=457 k=0 us=99737
+TX seq=4421 arm=3 e=59.53mJ n=444 k=1 us=99590
+TX seq=4422 arm=3 e=59.70mJ n=457 k=2 us=99741
+TX seq=4423 arm=3 e=59.42mJ n=444 k=3 us=99589
+TX seq=4424 arm=3 e=59.68mJ n=457 k=4 us=99742
+TX seq=4425 arm=3 e=59.55mJ n=444 k=5 us=99590
+TX seq=4426 arm=3 e=59.83mJ n=457 k=6 us=99741
+TX seq=4427 arm=3 e=59.51mJ n=444 k=7 us=99590
+TX seq=4428 arm=3 e=59.75mJ n=457 k=8 us=99741
+TX seq=4429 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-106 t=0
+TX seq=4430 arm=4 e=80.69mJ n=494 k=0 us=107808
+TX seq=4431 arm=4 e=80.71mJ n=494 k=1 us=107805
+TX seq=4432 arm=4 e=80.81mJ n=494 k=2 us=107805
+TX seq=4433 arm=4 e=80.79mJ n=494 k=3 us=107805
+TX seq=4434 arm=4 e=80.78mJ n=494 k=4 us=107805
+TX seq=4435 arm=4 e=80.62mJ n=494 k=5 us=107805
+TX seq=4436 arm=4 e=80.69mJ n=494 k=6 us=107805
+TX seq=4437 arm=4 e=80.79mJ n=494 k=7 us=107805
+TX seq=4438 arm=4 e=80.84mJ n=494 k=8 us=107805
+TX seq=4439 arm=4 e=80.81mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=4430
+REWARD pdr=0.90 e_rata=80.75mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4440 arm=2 e=46.35mJ n=381 k=0 us=83223
+TX seq=4441 arm=2 e=46.21mJ n=371 k=1 us=83288
+TX seq=4442 arm=2 e=46.33mJ n=381 k=2 us=83222
+TX seq=4443 arm=2 e=46.19mJ n=371 k=3 us=83290
+TX seq=4444 arm=2 e=46.32mJ n=381 k=4 us=83222
+TX seq=4445 arm=2 e=46.21mJ n=371 k=5 us=83288
+TX seq=4446 arm=2 e=46.29mJ n=381 k=6 us=83222
+TX seq=4447 arm=2 e=46.22mJ n=371 k=7 us=83290
+TX seq=4448 arm=2 e=46.34mJ n=381 k=8 us=83222
+TX seq=4449 arm=2 e=46.24mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=112 urutan=2,4,3,1
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4450 arm=2 e=46.34mJ n=381 k=0 us=83213
+TX seq=4451 arm=2 e=46.22mJ n=371 k=1 us=83290
+TX seq=4452 arm=2 e=46.32mJ n=381 k=2 us=83222
+TX seq=4453 arm=2 e=46.24mJ n=371 k=3 us=83277
+TX seq=4454 arm=2 e=46.38mJ n=381 k=4 us=83222
+TX seq=4455 arm=2 e=46.23mJ n=371 k=5 us=83276
+TX seq=4456 arm=2 e=46.35mJ n=381 k=6 us=83222
+TX seq=4457 arm=2 e=46.30mJ n=371 k=7 us=83290
+TX seq=4458 arm=2 e=46.39mJ n=381 k=8 us=83222
+TX seq=4459 arm=2 e=46.26mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4460 arm=4 e=80.73mJ n=494 k=0 us=107797
+TX seq=4461 arm=4 e=80.88mJ n=494 k=1 us=107805
+TX seq=4462 arm=4 e=80.84mJ n=494 k=2 us=107805
+TX seq=4463 arm=4 e=80.72mJ n=494 k=3 us=107805
+TX seq=4464 arm=4 e=80.77mJ n=494 k=4 us=107805
+TX seq=4465 arm=4 e=80.86mJ n=494 k=5 us=107805
+TX seq=4466 arm=4 e=80.84mJ n=494 k=6 us=107805
+TX seq=4467 arm=4 e=80.61mJ n=494 k=7 us=107805
+TX seq=4468 arm=4 e=80.60mJ n=494 k=8 us=107805
+TX seq=4469 arm=4 e=80.79mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=4460
+REWARD pdr=1.00 e_rata=80.76mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=4470 arm=3 e=59.59mJ n=457 k=0 us=99745
+TX seq=4471 arm=3 e=59.40mJ n=444 k=1 us=99590
+TX seq=4472 arm=3 e=59.62mJ n=457 k=2 us=99742
+TX seq=4473 arm=3 e=59.46mJ n=444 k=3 us=99590
+TX seq=4474 arm=3 e=59.77mJ n=457 k=4 us=99741
+TX seq=4475 arm=3 e=59.52mJ n=444 k=5 us=99589
+TX seq=4476 arm=3 e=59.70mJ n=457 k=6 us=99741
+TX seq=4477 arm=3 e=59.41mJ n=444 k=7 us=99589
+TX seq=4478 arm=3 e=59.64mJ n=457 k=8 us=99741
+TX seq=4479 arm=3 e=59.46mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4480 arm=1 e=42.61mJ n=381 k=0 us=83214
+TX seq=4481 arm=1 e=42.60mJ n=371 k=1 us=83288
+TX seq=4482 arm=1 e=42.73mJ n=381 k=2 us=83220
+TX seq=4483 arm=1 e=42.60mJ n=371 k=3 us=83288
+TX seq=4484 arm=1 e=42.73mJ n=381 k=4 us=83222
+TX seq=4485 arm=1 e=42.65mJ n=371 k=5 us=83288
+TX seq=4486 arm=1 e=42.71mJ n=381 k=6 us=83222
+TX seq=4487 arm=1 e=42.58mJ n=371 k=7 us=83288
+TX seq=4488 arm=1 e=42.70mJ n=381 k=8 us=83222
+TX seq=4489 arm=1 e=42.55mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=113 urutan=3,2,4,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4490 arm=3 e=59.71mJ n=457 k=0 us=99751
+TX seq=4491 arm=3 e=59.55mJ n=444 k=1 us=99590
+TX seq=4492 arm=3 e=59.79mJ n=457 k=2 us=99741
+TX seq=4493 arm=3 e=59.45mJ n=444 k=3 us=99590
+TX seq=4494 arm=3 e=59.62mJ n=457 k=4 us=99741
+TX seq=4495 arm=3 e=59.40mJ n=444 k=5 us=99590
+TX seq=4496 arm=3 e=59.73mJ n=457 k=6 us=99741
+TX seq=4497 arm=3 e=59.56mJ n=444 k=7 us=99590
+TX seq=4498 arm=3 e=59.80mJ n=457 k=8 us=99742
+TX seq=4499 arm=3 e=59.41mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4500 arm=2 e=46.34mJ n=381 k=0 us=83225
+TX seq=4501 arm=2 e=46.22mJ n=371 k=1 us=83288
+TX seq=4502 arm=2 e=46.34mJ n=381 k=2 us=83222
+TX seq=4503 arm=2 e=46.23mJ n=371 k=3 us=83288
+TX seq=4504 arm=2 e=46.37mJ n=381 k=4 us=83222
+TX seq=4505 arm=2 e=46.27mJ n=371 k=5 us=83288
+TX seq=4506 arm=2 e=46.35mJ n=381 k=6 us=83222
+TX seq=4507 arm=2 e=46.28mJ n=371 k=7 us=83288
+TX seq=4508 arm=2 e=46.40mJ n=381 k=8 us=83222
+TX seq=4509 arm=2 e=46.29mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4510 arm=4 e=80.57mJ n=494 k=0 us=107780
+TX seq=4511 arm=4 e=80.88mJ n=494 k=1 us=107780
+TX seq=4512 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=4513 arm=4 e=80.71mJ n=494 k=3 us=107805
+TX seq=4514 arm=4 e=80.74mJ n=494 k=4 us=107805
+TX seq=4515 arm=4 e=80.79mJ n=494 k=5 us=107805
+TX seq=4516 arm=4 e=80.71mJ n=494 k=6 us=107805
+TX seq=4517 arm=4 e=80.65mJ n=494 k=7 us=107805
+TX seq=4518 arm=4 e=80.79mJ n=494 k=8 us=107805
+TX seq=4519 arm=4 e=80.84mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=4510
+REWARD pdr=0.90 e_rata=80.74mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4520 arm=1 e=42.64mJ n=381 k=0 us=83224
+TX seq=4521 arm=1 e=42.59mJ n=371 k=1 us=83288
+TX seq=4522 arm=1 e=42.70mJ n=381 k=2 us=83222
+TX seq=4523 arm=1 e=42.61mJ n=371 k=3 us=83288
+TX seq=4524 arm=1 e=42.73mJ n=381 k=4 us=83220
+TX seq=4525 arm=1 e=42.60mJ n=371 k=5 us=83288
+TX seq=4526 arm=1 e=42.73mJ n=381 k=6 us=83222
+TX seq=4527 arm=1 e=42.59mJ n=371 k=7 us=83288
+TX seq=4528 arm=1 e=42.69mJ n=381 k=8 us=83220
+TX seq=4529 arm=1 e=42.56mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=114 urutan=3,1,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4530 arm=3 e=59.68mJ n=457 k=0 us=99743
+TX seq=4531 arm=3 e=59.47mJ n=444 k=1 us=99590
+TX seq=4532 arm=3 e=59.77mJ n=457 k=2 us=99742
+TX seq=4533 arm=3 e=59.46mJ n=444 k=3 us=99590
+TX seq=4534 arm=3 e=59.63mJ n=457 k=4 us=99741
+TX seq=4535 arm=3 e=59.41mJ n=444 k=5 us=99590
+TX seq=4536 arm=3 e=59.78mJ n=457 k=6 us=99742
+TX seq=4537 arm=3 e=59.51mJ n=444 k=7 us=99590
+TX seq=4538 arm=3 e=59.75mJ n=457 k=8 us=99741
+TX seq=4539 arm=3 e=59.41mJ n=444 k=9 us=99583
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4540 arm=1 e=42.66mJ n=381 k=0 us=83230
+TX seq=4541 arm=1 e=42.56mJ n=371 k=1 us=83288
+TX seq=4542 arm=1 e=42.66mJ n=381 k=2 us=83220
+TX seq=4543 arm=1 e=42.54mJ n=371 k=3 us=83288
+TX seq=4544 arm=1 e=42.67mJ n=381 k=4 us=83220
+TX seq=4545 arm=1 e=42.57mJ n=371 k=5 us=83288
+TX seq=4546 arm=1 e=42.69mJ n=381 k=6 us=83222
+TX seq=4547 arm=1 e=42.56mJ n=371 k=7 us=83288
+TX seq=4548 arm=1 e=42.72mJ n=381 k=8 us=83222
+TX seq=4549 arm=1 e=42.58mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4550 arm=2 e=46.31mJ n=381 k=0 us=83214
+TX seq=4551 arm=2 e=46.36mJ n=371 k=1 us=83288
+TX seq=4552 arm=2 e=46.50mJ n=381 k=2 us=83222
+TX seq=4553 arm=2 e=46.31mJ n=371 k=3 us=83288
+TX seq=4554 arm=2 e=46.41mJ n=381 k=4 us=83220
+TX seq=4555 arm=2 e=46.28mJ n=371 k=5 us=83290
+TX seq=4556 arm=2 e=46.37mJ n=381 k=6 us=83220
+TX seq=4557 arm=2 e=46.31mJ n=371 k=7 us=83288
+TX seq=4558 arm=2 e=46.41mJ n=381 k=8 us=83220
+TX seq=4559 arm=2 e=46.24mJ n=371 k=9 us=83277
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4560 arm=4 e=80.78mJ n=494 k=0 us=107797
+TX seq=4561 arm=4 e=80.81mJ n=494 k=1 us=107805
+TX seq=4562 arm=4 e=80.86mJ n=494 k=2 us=107805
+TX seq=4563 arm=4 e=80.81mJ n=494 k=3 us=107805
+TX seq=4564 arm=4 e=80.66mJ n=494 k=4 us=107805
+TX seq=4565 arm=4 e=80.72mJ n=494 k=5 us=107805
+TX seq=4566 arm=4 e=80.80mJ n=494 k=6 us=107805
+TX seq=4567 arm=4 e=80.80mJ n=494 k=7 us=107805
+TX seq=4568 arm=4 e=80.81mJ n=494 k=8 us=107805
+TX seq=4569 arm=4 e=80.68mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=4560
+REWARD pdr=0.80 e_rata=80.77mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+SWEEP_PUTARAN p=115 urutan=3,1,4,2
+TX seq=4570 arm=3 e=59.74mJ n=457 k=0 us=99740
+TX seq=4571 arm=3 e=59.48mJ n=444 k=1 us=99586
+TX seq=4572 arm=3 e=59.74mJ n=457 k=2 us=99741
+TX seq=4573 arm=3 e=59.48mJ n=444 k=3 us=99590
+TX seq=4574 arm=3 e=59.62mJ n=457 k=4 us=99741
+TX seq=4575 arm=3 e=59.35mJ n=444 k=5 us=99589
+TX seq=4576 arm=3 e=59.79mJ n=457 k=6 us=99741
+TX seq=4577 arm=3 e=59.50mJ n=444 k=7 us=99590
+TX seq=4578 arm=3 e=59.73mJ n=457 k=8 us=99742
+TX seq=4579 arm=3 e=59.41mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4580 arm=1 e=42.67mJ n=381 k=0 us=83235
+TX seq=4581 arm=1 e=42.56mJ n=371 k=1 us=83288
+TX seq=4582 arm=1 e=42.65mJ n=381 k=2 us=83220
+TX seq=4583 arm=1 e=42.53mJ n=371 k=3 us=83288
+TX seq=4584 arm=1 e=42.69mJ n=381 k=4 us=83220
+TX seq=4585 arm=1 e=42.54mJ n=371 k=5 us=83288
+TX seq=4586 arm=1 e=42.71mJ n=381 k=6 us=83220
+TX seq=4587 arm=1 e=42.60mJ n=371 k=7 us=83290
+TX seq=4588 arm=1 e=42.72mJ n=381 k=8 us=83222
+TX seq=4589 arm=1 e=42.58mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4590 arm=4 e=80.54mJ n=494 k=0 us=107802
+TX seq=4591 arm=4 e=80.60mJ n=494 k=1 us=107805
+TX seq=4592 arm=4 e=80.73mJ n=494 k=2 us=107805
+TX seq=4593 arm=4 e=80.74mJ n=494 k=3 us=107805
+TX seq=4594 arm=4 e=80.81mJ n=494 k=4 us=107805
+TX seq=4595 arm=4 e=80.74mJ n=494 k=5 us=107805
+TX seq=4596 arm=4 e=80.66mJ n=494 k=6 us=107805
+TX seq=4597 arm=4 e=80.81mJ n=494 k=7 us=107805
+TX seq=4598 arm=4 e=80.84mJ n=494 k=8 us=107805
+TX seq=4599 arm=4 e=80.80mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=4590
+REWARD pdr=0.90 e_rata=80.73mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4600 arm=2 e=46.35mJ n=381 k=0 us=83231
+TX seq=4601 arm=2 e=46.28mJ n=371 k=1 us=83288
+TX seq=4602 arm=2 e=46.37mJ n=381 k=2 us=83222
+TX seq=4603 arm=2 e=46.32mJ n=371 k=3 us=83288
+TX seq=4604 arm=2 e=46.42mJ n=381 k=4 us=83222
+TX seq=4605 arm=2 e=46.21mJ n=371 k=5 us=83288
+TX seq=4606 arm=2 e=46.31mJ n=381 k=6 us=83222
+TX seq=4607 arm=2 e=46.17mJ n=371 k=7 us=83288
+TX seq=4608 arm=2 e=46.32mJ n=381 k=8 us=83222
+TX seq=4609 arm=2 e=46.19mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=116 urutan=3,2,4,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4610 arm=3 e=59.64mJ n=457 k=0 us=99744
+TX seq=4611 arm=3 e=59.40mJ n=444 k=1 us=99590
+TX seq=4612 arm=3 e=59.82mJ n=457 k=2 us=99742
+TX seq=4613 arm=3 e=59.53mJ n=444 k=3 us=99590
+TX seq=4614 arm=3 e=59.76mJ n=457 k=4 us=99741
+TX seq=4615 arm=3 e=59.41mJ n=444 k=5 us=99589
+TX seq=4616 arm=3 e=59.59mJ n=457 k=6 us=99741
+TX seq=4617 arm=3 e=59.37mJ n=444 k=7 us=99579
+TX seq=4618 arm=3 e=59.79mJ n=457 k=8 us=99741
+TX seq=4619 arm=3 e=59.52mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4620 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4620 arm=2 e=46.39mJ n=381 k=0 us=83315
+TX seq=4621 arm=2 e=46.24mJ n=371 k=1 us=83278
+TX seq=4622 arm=2 e=46.39mJ n=381 k=2 us=83219
+TX seq=4623 arm=2 e=46.28mJ n=371 k=3 us=83286
+TX seq=4624 arm=2 e=46.38mJ n=381 k=4 us=83219
+TX seq=4625 arm=2 e=46.27mJ n=371 k=5 us=83286
+TX seq=4626 arm=2 e=46.38mJ n=381 k=6 us=83219
+TX seq=4627 arm=2 e=46.26mJ n=371 k=7 us=83286
+TX seq=4628 arm=2 e=46.45mJ n=381 k=8 us=83219
+TX seq=4629 arm=2 e=46.32mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4630 arm=4 e=80.55mJ n=494 k=0 us=107780
+TX seq=4631 arm=4 e=80.91mJ n=494 k=1 us=107805
+TX seq=4632 arm=4 e=80.72mJ n=494 k=2 us=107805
+TX seq=4633 arm=4 e=80.86mJ n=494 k=3 us=107805
+TX seq=4634 arm=4 e=80.85mJ n=494 k=4 us=107804
+TX seq=4635 arm=4 e=80.77mJ n=494 k=5 us=107805
+TX seq=4636 arm=4 e=80.61mJ n=494 k=6 us=107805
+TX seq=4637 arm=4 e=80.67mJ n=494 k=7 us=107805
+TX seq=4638 arm=4 e=80.91mJ n=494 k=8 us=107805
+TX seq=4639 arm=4 e=80.85mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4640 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4640 arm=1 e=42.59mJ n=381 k=0 us=83326
+TX seq=4641 arm=1 e=42.42mJ n=371 k=1 us=83281
+TX seq=4642 arm=1 e=42.58mJ n=381 k=2 us=83220
+TX seq=4643 arm=1 e=42.46mJ n=371 k=3 us=83289
+TX seq=4644 arm=1 e=42.60mJ n=381 k=4 us=83222
+TX seq=4645 arm=1 e=42.46mJ n=371 k=5 us=83289
+TX seq=4646 arm=1 e=42.59mJ n=381 k=6 us=83220
+TX seq=4647 arm=1 e=42.44mJ n=371 k=7 us=83289
+TX seq=4648 arm=1 e=42.64mJ n=381 k=8 us=83220
+TX seq=4649 arm=1 e=42.52mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=117 urutan=2,4,3,1
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4650 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4650 arm=2 e=46.38mJ n=381 k=0 us=83327
+TX seq=4651 arm=2 e=46.24mJ n=371 k=1 us=83278
+TX seq=4652 arm=2 e=46.37mJ n=381 k=2 us=83222
+TX seq=4653 arm=2 e=46.32mJ n=371 k=3 us=83286
+TX seq=4654 arm=2 e=46.41mJ n=381 k=4 us=83221
+TX seq=4655 arm=2 e=46.28mJ n=371 k=5 us=83286
+TX seq=4656 arm=2 e=46.41mJ n=381 k=6 us=83221
+TX seq=4657 arm=2 e=46.27mJ n=371 k=7 us=83286
+TX seq=4658 arm=2 e=46.42mJ n=381 k=8 us=83221
+TX seq=4659 arm=2 e=46.35mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4660 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4660 arm=4 e=80.64mJ n=494 k=0 us=107896
+TX seq=4661 arm=4 e=80.70mJ n=494 k=1 us=107797
+TX seq=4662 arm=4 e=80.69mJ n=494 k=2 us=107779
+TX seq=4663 arm=4 e=80.74mJ n=494 k=3 us=107805
+TX seq=4664 arm=4 e=80.59mJ n=494 k=4 us=107805
+TX seq=4665 arm=4 e=80.73mJ n=494 k=5 us=107805
+TX seq=4666 arm=4 e=80.72mJ n=494 k=6 us=107805
+TX seq=4667 arm=4 e=80.66mJ n=494 k=7 us=107805
+TX seq=4668 arm=4 e=80.48mJ n=494 k=8 us=107805
+TX seq=4669 arm=4 e=80.54mJ n=494 k=9 us=107805
+ACK_TERIMA n=2 penanda=4660
+REWARD pdr=0.20 e_rata=80.65mJ e_norm=1.000 r=-0.800 rssi=-108
+UPD,t=0,arm=4,r=-0.800000
+TX seq=4670 arm=3 e=59.56mJ n=457 k=0 us=99750
+TX seq=4671 arm=3 e=59.30mJ n=444 k=1 us=99590
+TX seq=4672 arm=3 e=59.64mJ n=457 k=2 us=99741
+TX seq=4673 arm=3 e=59.44mJ n=444 k=3 us=99590
+TX seq=4674 arm=3 e=59.67mJ n=457 k=4 us=99741
+TX seq=4675 arm=3 e=59.34mJ n=444 k=5 us=99590
+TX seq=4676 arm=3 e=59.51mJ n=457 k=6 us=99741
+TX seq=4677 arm=3 e=59.29mJ n=444 k=7 us=99590
+TX seq=4678 arm=3 e=59.63mJ n=457 k=8 us=99741
+TX seq=4679 arm=3 e=59.45mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4680 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4680 arm=1 e=42.47mJ n=381 k=0 us=83327
+TX seq=4681 arm=1 e=42.31mJ n=371 k=1 us=83278
+TX seq=4682 arm=1 e=42.44mJ n=381 k=2 us=83222
+TX seq=4683 arm=1 e=42.35mJ n=371 k=3 us=83286
+TX seq=4684 arm=1 e=42.49mJ n=381 k=4 us=83222
+TX seq=4685 arm=1 e=42.37mJ n=371 k=5 us=83286
+TX seq=4686 arm=1 e=42.45mJ n=381 k=6 us=83222
+TX seq=4687 arm=1 e=42.35mJ n=371 k=7 us=83286
+TX seq=4688 arm=1 e=42.50mJ n=381 k=8 us=83219
+TX seq=4689 arm=1 e=42.41mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=118 urutan=1,2,4,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4690 arm=1 e=42.44mJ n=381 k=0 us=83226
+TX seq=4691 arm=1 e=42.47mJ n=371 k=1 us=83286
+TX seq=4692 arm=1 e=42.53mJ n=381 k=2 us=83222
+TX seq=4693 arm=1 e=42.42mJ n=371 k=3 us=83286
+TX seq=4694 arm=1 e=42.53mJ n=381 k=4 us=83222
+TX seq=4695 arm=1 e=42.43mJ n=371 k=5 us=83286
+TX seq=4696 arm=1 e=42.50mJ n=381 k=6 us=83222
+TX seq=4697 arm=1 e=42.41mJ n=371 k=7 us=83288
+TX seq=4698 arm=1 e=42.42mJ n=381 k=8 us=83219
+TX seq=4699 arm=1 e=42.29mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4700 arm=2 e=46.19mJ n=381 k=0 us=83226
+TX seq=4701 arm=2 e=46.05mJ n=371 k=1 us=83286
+TX seq=4702 arm=2 e=46.16mJ n=381 k=2 us=83222
+TX seq=4703 arm=2 e=46.06mJ n=371 k=3 us=83286
+TX seq=4704 arm=2 e=46.16mJ n=381 k=4 us=83222
+TX seq=4705 arm=2 e=46.07mJ n=371 k=5 us=83286
+TX seq=4706 arm=2 e=46.20mJ n=381 k=6 us=83222
+TX seq=4707 arm=2 e=46.08mJ n=371 k=7 us=83286
+TX seq=4708 arm=2 e=46.21mJ n=381 k=8 us=83222
+TX seq=4709 arm=2 e=46.08mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4710 arm=4 e=80.40mJ n=494 k=0 us=107780
+TX seq=4711 arm=4 e=80.53mJ n=494 k=1 us=107805
+TX seq=4712 arm=4 e=80.49mJ n=494 k=2 us=107805
+TX seq=4713 arm=4 e=80.55mJ n=494 k=3 us=107805
+TX seq=4714 arm=4 e=80.62mJ n=494 k=4 us=107805
+TX seq=4715 arm=4 e=80.57mJ n=494 k=5 us=107779
+TX seq=4716 arm=4 e=80.39mJ n=494 k=6 us=107805
+TX seq=4717 arm=4 e=80.44mJ n=494 k=7 us=107805
+TX seq=4718 arm=4 e=80.53mJ n=494 k=8 us=107804
+TX seq=4719 arm=4 e=80.69mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4720 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4720 arm=3 e=59.61mJ n=456 k=0 us=99636
+TX seq=4721 arm=3 e=59.68mJ n=457 k=1 us=99762
+TX seq=4722 arm=3 e=59.54mJ n=444 k=2 us=99589
+TX seq=4723 arm=3 e=59.81mJ n=457 k=3 us=99742
+TX seq=4724 arm=3 e=59.47mJ n=444 k=4 us=99589
+TX seq=4725 arm=3 e=59.69mJ n=457 k=5 us=99741
+TX seq=4726 arm=3 e=59.34mJ n=444 k=6 us=99589
+TX seq=4727 arm=3 e=59.59mJ n=457 k=7 us=99741
+TX seq=4728 arm=3 e=59.44mJ n=444 k=8 us=99589
+TX seq=4729 arm=3 e=59.74mJ n=457 k=9 us=99741
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=119 urutan=3,2,4,1
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4730 vbatt=4.09V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4730 arm=3 e=59.59mJ n=456 k=0 us=99635
+TX seq=4731 arm=3 e=59.60mJ n=457 k=1 us=99763
+TX seq=4732 arm=3 e=59.51mJ n=444 k=2 us=99591
+TX seq=4733 arm=3 e=59.74mJ n=457 k=3 us=99741
+TX seq=4734 arm=3 e=59.48mJ n=444 k=4 us=99590
+TX seq=4735 arm=3 e=59.70mJ n=457 k=5 us=99742
+TX seq=4736 arm=3 e=59.36mJ n=444 k=6 us=99589
+TX seq=4737 arm=3 e=59.58mJ n=457 k=7 us=99742
+TX seq=4738 arm=3 e=59.50mJ n=444 k=8 us=99589
+TX seq=4739 arm=3 e=59.73mJ n=457 k=9 us=99741
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4740 arm=2 e=46.32mJ n=381 k=0 us=83228
+TX seq=4741 arm=2 e=46.31mJ n=371 k=1 us=83289
+TX seq=4742 arm=2 e=46.40mJ n=381 k=2 us=83222
+TX seq=4743 arm=2 e=46.30mJ n=371 k=3 us=83288
+TX seq=4744 arm=2 e=46.37mJ n=381 k=4 us=83222
+TX seq=4745 arm=2 e=46.25mJ n=371 k=5 us=83286
+TX seq=4746 arm=2 e=46.39mJ n=381 k=6 us=83222
+TX seq=4747 arm=2 e=46.25mJ n=371 k=7 us=83286
+TX seq=4748 arm=2 e=46.40mJ n=381 k=8 us=83220
+TX seq=4749 arm=2 e=46.18mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4750 arm=4 e=80.73mJ n=494 k=0 us=107782
+TX seq=4751 arm=4 e=80.78mJ n=494 k=1 us=107779
+TX seq=4752 arm=4 e=80.87mJ n=494 k=2 us=107804
+TX seq=4753 arm=4 e=80.73mJ n=494 k=3 us=107804
+TX seq=4754 arm=4 e=80.62mJ n=494 k=4 us=107804
+TX seq=4755 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=4756 arm=4 e=80.80mJ n=494 k=6 us=107779
+TX seq=4757 arm=4 e=80.88mJ n=494 k=7 us=107804
+TX seq=4758 arm=4 e=80.63mJ n=494 k=8 us=107805
+TX seq=4759 arm=4 e=80.68mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=4750
+REWARD pdr=0.90 e_rata=80.74mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4760 arm=1 e=42.57mJ n=381 k=0 us=83223
+TX seq=4761 arm=1 e=42.51mJ n=371 k=1 us=83288
+TX seq=4762 arm=1 e=42.67mJ n=381 k=2 us=83220
+TX seq=4763 arm=1 e=42.51mJ n=371 k=3 us=83285
+TX seq=4764 arm=1 e=42.67mJ n=381 k=4 us=83220
+TX seq=4765 arm=1 e=42.55mJ n=371 k=5 us=83286
+TX seq=4766 arm=1 e=42.68mJ n=381 k=6 us=83219
+TX seq=4767 arm=1 e=42.56mJ n=371 k=7 us=83286
+TX seq=4768 arm=1 e=42.68mJ n=381 k=8 us=83221
+TX seq=4769 arm=1 e=42.59mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=120 urutan=4,3,2,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4770 arm=4 e=80.36mJ n=494 k=0 us=107789
+TX seq=4771 arm=4 e=80.65mJ n=494 k=1 us=107804
+TX seq=4772 arm=4 e=80.69mJ n=494 k=2 us=107804
+TX seq=4773 arm=4 e=80.85mJ n=494 k=3 us=107804
+TX seq=4774 arm=4 e=80.83mJ n=494 k=4 us=107805
+TX seq=4775 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=4776 arm=4 e=80.71mJ n=494 k=6 us=107804
+TX seq=4777 arm=4 e=80.82mJ n=494 k=7 us=107804
+TX seq=4778 arm=4 e=80.80mJ n=494 k=8 us=107804
+TX seq=4779 arm=4 e=80.76mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=4770
+REWARD pdr=0.90 e_rata=80.71mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4780 arm=3 e=59.61mJ n=457 k=0 us=99745
+TX seq=4781 arm=3 e=59.58mJ n=444 k=1 us=99590
+TX seq=4782 arm=3 e=59.82mJ n=457 k=2 us=99741
+TX seq=4783 arm=3 e=59.47mJ n=444 k=3 us=99590
+TX seq=4784 arm=3 e=59.58mJ n=457 k=4 us=99741
+TX seq=4785 arm=3 e=59.40mJ n=444 k=5 us=99589
+TX seq=4786 arm=3 e=59.79mJ n=457 k=6 us=99742
+TX seq=4787 arm=3 e=59.47mJ n=444 k=7 us=99590
+TX seq=4788 arm=3 e=59.78mJ n=457 k=8 us=99741
+TX seq=4789 arm=3 e=59.39mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4790 arm=2 e=46.34mJ n=381 k=0 us=83227
+TX seq=4791 arm=2 e=46.27mJ n=371 k=1 us=83286
+TX seq=4792 arm=2 e=46.39mJ n=381 k=2 us=83222
+TX seq=4793 arm=2 e=46.21mJ n=371 k=3 us=83286
+TX seq=4794 arm=2 e=46.39mJ n=381 k=4 us=83222
+TX seq=4795 arm=2 e=46.28mJ n=371 k=5 us=83286
+TX seq=4796 arm=2 e=46.37mJ n=381 k=6 us=83220
+TX seq=4797 arm=2 e=46.33mJ n=371 k=7 us=83286
+TX seq=4798 arm=2 e=46.41mJ n=381 k=8 us=83221
+TX seq=4799 arm=2 e=46.32mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4800 arm=1 e=42.55mJ n=381 k=0 us=83227
+TX seq=4801 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=4802 arm=1 e=42.60mJ n=381 k=2 us=83222
+TX seq=4803 arm=1 e=42.52mJ n=371 k=3 us=83285
+TX seq=4804 arm=1 e=42.59mJ n=381 k=4 us=83222
+TX seq=4805 arm=1 e=42.52mJ n=371 k=5 us=83288
+TX seq=4806 arm=1 e=42.59mJ n=381 k=6 us=83220
+TX seq=4807 arm=1 e=42.52mJ n=371 k=7 us=83290
+TX seq=4808 arm=1 e=42.59mJ n=381 k=8 us=83220
+TX seq=4809 arm=1 e=42.52mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=121 urutan=4,2,3,1
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4810 arm=4 e=80.69mJ n=494 k=0 us=107782
+TX seq=4811 arm=4 e=80.83mJ n=494 k=1 us=107778
+TX seq=4812 arm=4 e=80.85mJ n=494 k=2 us=107804
+TX seq=4813 arm=4 e=80.74mJ n=494 k=3 us=107804
+TX seq=4814 arm=4 e=80.75mJ n=494 k=4 us=107804
+TX seq=4815 arm=4 e=80.82mJ n=494 k=5 us=107804
+TX seq=4816 arm=4 e=80.73mJ n=494 k=6 us=107804
+TX seq=4817 arm=4 e=80.74mJ n=494 k=7 us=107804
+TX seq=4818 arm=4 e=80.81mJ n=494 k=8 us=107804
+TX seq=4819 arm=4 e=80.82mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=4810
+REWARD pdr=0.90 e_rata=80.78mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=4820 arm=2 e=46.29mJ n=381 k=0 us=83209
+TX seq=4821 arm=2 e=46.33mJ n=371 k=1 us=83289
+TX seq=4822 arm=2 e=46.44mJ n=381 k=2 us=83220
+TX seq=4823 arm=2 e=46.31mJ n=371 k=3 us=83286
+TX seq=4824 arm=2 e=46.38mJ n=381 k=4 us=83220
+TX seq=4825 arm=2 e=46.29mJ n=371 k=5 us=83286
+TX seq=4826 arm=2 e=46.38mJ n=381 k=6 us=83222
+TX seq=4827 arm=2 e=46.17mJ n=371 k=7 us=83286
+TX seq=4828 arm=2 e=46.34mJ n=381 k=8 us=83221
+TX seq=4829 arm=2 e=46.16mJ n=371 k=9 us=83285
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4830 arm=3 e=59.63mJ n=457 k=0 us=99733
+TX seq=4831 arm=3 e=59.39mJ n=444 k=1 us=99590
+TX seq=4832 arm=3 e=59.80mJ n=457 k=2 us=99742
+TX seq=4833 arm=3 e=59.52mJ n=444 k=3 us=99590
+TX seq=4834 arm=3 e=59.75mJ n=457 k=4 us=99742
+TX seq=4835 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=4836 arm=3 e=59.58mJ n=457 k=6 us=99742
+TX seq=4837 arm=3 e=59.43mJ n=444 k=7 us=99590
+TX seq=4838 arm=3 e=59.77mJ n=457 k=8 us=99741
+TX seq=4839 arm=3 e=59.50mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4840 arm=1 e=42.57mJ n=381 k=0 us=83227
+TX seq=4841 arm=1 e=42.63mJ n=371 k=1 us=83287
+TX seq=4842 arm=1 e=42.74mJ n=381 k=2 us=83222
+TX seq=4843 arm=1 e=42.59mJ n=371 k=3 us=83289
+TX seq=4844 arm=1 e=42.68mJ n=381 k=4 us=83221
+TX seq=4845 arm=1 e=42.57mJ n=371 k=5 us=83285
+TX seq=4846 arm=1 e=42.65mJ n=381 k=6 us=83220
+TX seq=4847 arm=1 e=42.47mJ n=371 k=7 us=83286
+TX seq=4848 arm=1 e=42.59mJ n=381 k=8 us=83222
+TX seq=4849 arm=1 e=42.52mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=122 urutan=1,3,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4850 arm=1 e=42.65mJ n=381 k=0 us=83225
+TX seq=4851 arm=1 e=42.53mJ n=371 k=1 us=83286
+TX seq=4852 arm=1 e=42.66mJ n=381 k=2 us=83222
+TX seq=4853 arm=1 e=42.53mJ n=371 k=3 us=83288
+TX seq=4854 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=4855 arm=1 e=42.58mJ n=371 k=5 us=83286
+TX seq=4856 arm=1 e=42.69mJ n=381 k=6 us=83220
+TX seq=4857 arm=1 e=42.57mJ n=371 k=7 us=83286
+TX seq=4858 arm=1 e=42.71mJ n=381 k=8 us=83220
+TX seq=4859 arm=1 e=42.62mJ n=371 k=9 us=83278
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=4860 arm=3 e=59.69mJ n=457 k=0 us=99754
+TX seq=4861 arm=3 e=59.55mJ n=444 k=1 us=99590
+TX seq=4862 arm=3 e=59.77mJ n=457 k=2 us=99741
+TX seq=4863 arm=3 e=59.43mJ n=444 k=3 us=99590
+TX seq=4864 arm=3 e=59.64mJ n=457 k=4 us=99741
+TX seq=4865 arm=3 e=59.37mJ n=444 k=5 us=99589
+TX seq=4866 arm=3 e=59.62mJ n=457 k=6 us=99741
+TX seq=4867 arm=3 e=59.49mJ n=444 k=7 us=99590
+TX seq=4868 arm=3 e=59.71mJ n=457 k=8 us=99742
+TX seq=4869 arm=3 e=59.41mJ n=444 k=9 us=99584
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-106 t=0
+TX seq=4870 arm=2 e=46.31mJ n=381 k=0 us=83213
+TX seq=4871 arm=2 e=46.27mJ n=371 k=1 us=83289
+TX seq=4872 arm=2 e=46.40mJ n=381 k=2 us=83220
+TX seq=4873 arm=2 e=46.32mJ n=371 k=3 us=83286
+TX seq=4874 arm=2 e=46.41mJ n=381 k=4 us=83220
+TX seq=4875 arm=2 e=46.31mJ n=371 k=5 us=83289
+TX seq=4876 arm=2 e=46.43mJ n=381 k=6 us=83221
+TX seq=4877 arm=2 e=46.32mJ n=371 k=7 us=83287
+TX seq=4878 arm=2 e=46.42mJ n=381 k=8 us=83221
+TX seq=4879 arm=2 e=46.30mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4880 arm=4 e=80.61mJ n=494 k=0 us=107791
+TX seq=4881 arm=4 e=80.66mJ n=494 k=1 us=107804
+TX seq=4882 arm=4 e=80.74mJ n=494 k=2 us=107804
+TX seq=4883 arm=4 e=80.87mJ n=494 k=3 us=107779
+TX seq=4884 arm=4 e=80.61mJ n=494 k=4 us=107804
+TX seq=4885 arm=4 e=80.66mJ n=494 k=5 us=107804
+TX seq=4886 arm=4 e=80.76mJ n=494 k=6 us=107804
+TX seq=4887 arm=4 e=80.83mJ n=494 k=7 us=107805
+TX seq=4888 arm=4 e=80.80mJ n=494 k=8 us=107804
+TX seq=4889 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=4 penanda=4880
+REWARD pdr=0.40 e_rata=80.72mJ e_norm=1.000 r=-0.600 rssi=-108
+UPD,t=0,arm=4,r=-0.600000
+SWEEP_PUTARAN p=123 urutan=2,3,1,4
+TX seq=4890 arm=2 e=46.34mJ n=381 k=0 us=83232
+TX seq=4891 arm=2 e=46.20mJ n=371 k=1 us=83283
+TX seq=4892 arm=2 e=46.29mJ n=381 k=2 us=83220
+TX seq=4893 arm=2 e=46.21mJ n=371 k=3 us=83286
+TX seq=4894 arm=2 e=46.32mJ n=381 k=4 us=83222
+TX seq=4895 arm=2 e=46.26mJ n=371 k=5 us=83286
+TX seq=4896 arm=2 e=46.37mJ n=381 k=6 us=83219
+TX seq=4897 arm=2 e=46.24mJ n=371 k=7 us=83289
+TX seq=4898 arm=2 e=46.37mJ n=381 k=8 us=83220
+TX seq=4899 arm=2 e=46.31mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4900 vbatt=4.09V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=4900 vbatt=4.10V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4900 arm=3 e=59.61mJ n=456 k=0 us=99636
+TX seq=4901 arm=3 e=59.66mJ n=457 k=1 us=99763
+TX seq=4902 arm=3 e=59.53mJ n=444 k=2 us=99590
+TX seq=4903 arm=3 e=59.80mJ n=457 k=3 us=99741
+TX seq=4904 arm=3 e=59.49mJ n=444 k=4 us=99590
+TX seq=4905 arm=3 e=59.70mJ n=457 k=5 us=99742
+TX seq=4906 arm=3 e=59.37mJ n=444 k=6 us=99590
+TX seq=4907 arm=3 e=59.65mJ n=457 k=7 us=99742
+TX seq=4908 arm=3 e=59.54mJ n=444 k=8 us=99590
+TX seq=4909 arm=3 e=59.78mJ n=457 k=9 us=99742
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4910 arm=1 e=42.60mJ n=381 k=0 us=83225
+TX seq=4911 arm=1 e=42.67mJ n=371 k=1 us=83289
+TX seq=4912 arm=1 e=42.76mJ n=381 k=2 us=83222
+TX seq=4913 arm=1 e=42.62mJ n=371 k=3 us=83289
+TX seq=4914 arm=1 e=42.73mJ n=381 k=4 us=83222
+TX seq=4915 arm=1 e=42.66mJ n=371 k=5 us=83286
+TX seq=4916 arm=1 e=42.65mJ n=381 k=6 us=83221
+TX seq=4917 arm=1 e=42.52mJ n=371 k=7 us=83286
+TX seq=4918 arm=1 e=42.64mJ n=381 k=8 us=83221
+TX seq=4919 arm=1 e=42.52mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4920 arm=4 e=80.75mJ n=494 k=0 us=107789
+TX seq=4921 arm=4 e=80.93mJ n=494 k=1 us=107805
+TX seq=4922 arm=4 e=80.85mJ n=494 k=2 us=107805
+TX seq=4923 arm=4 e=80.62mJ n=494 k=3 us=107805
+TX seq=4924 arm=4 e=80.68mJ n=494 k=4 us=107804
+TX seq=4925 arm=4 e=80.78mJ n=494 k=5 us=107804
+TX seq=4926 arm=4 e=80.92mJ n=494 k=6 us=107804
+TX seq=4927 arm=4 e=80.66mJ n=494 k=7 us=107805
+TX seq=4928 arm=4 e=80.69mJ n=494 k=8 us=107805
+TX seq=4929 arm=4 e=80.81mJ n=494 k=9 us=107805
+ACK_TERIMA n=7 penanda=4920
+REWARD pdr=0.70 e_rata=80.77mJ e_norm=1.000 r=-0.300 rssi=-107
+UPD,t=0,arm=4,r=-0.300000
+SWEEP_PUTARAN p=124 urutan=3,1,2,4
+TX seq=4930 arm=3 e=59.76mJ n=457 k=0 us=99744
+TX seq=4931 arm=3 e=59.55mJ n=444 k=1 us=99586
+TX seq=4932 arm=3 e=59.75mJ n=457 k=2 us=99742
+TX seq=4933 arm=3 e=59.40mJ n=444 k=3 us=99590
+TX seq=4934 arm=3 e=59.64mJ n=457 k=4 us=99742
+TX seq=4935 arm=3 e=59.50mJ n=444 k=5 us=99590
+TX seq=4936 arm=3 e=59.83mJ n=457 k=6 us=99742
+TX seq=4937 arm=3 e=59.51mJ n=444 k=7 us=99590
+TX seq=4938 arm=3 e=59.73mJ n=457 k=8 us=99742
+TX seq=4939 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4940 arm=1 e=42.65mJ n=381 k=0 us=83230
+TX seq=4941 arm=1 e=42.52mJ n=371 k=1 us=83289
+TX seq=4942 arm=1 e=42.67mJ n=381 k=2 us=83221
+TX seq=4943 arm=1 e=42.61mJ n=371 k=3 us=83287
+TX seq=4944 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=4945 arm=1 e=42.56mJ n=371 k=5 us=83289
+TX seq=4946 arm=1 e=42.70mJ n=381 k=6 us=83222
+TX seq=4947 arm=1 e=42.61mJ n=371 k=7 us=83289
+TX seq=4948 arm=1 e=42.74mJ n=381 k=8 us=83219
+TX seq=4949 arm=1 e=42.60mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4950 arm=2 e=46.26mJ n=381 k=0 us=83226
+TX seq=4951 arm=2 e=46.37mJ n=371 k=1 us=83289
+TX seq=4952 arm=2 e=46.36mJ n=381 k=2 us=83221
+TX seq=4953 arm=2 e=46.23mJ n=371 k=3 us=83289
+TX seq=4954 arm=2 e=46.34mJ n=381 k=4 us=83221
+TX seq=4955 arm=2 e=46.26mJ n=371 k=5 us=83289
+TX seq=4956 arm=2 e=46.34mJ n=381 k=6 us=83221
+TX seq=4957 arm=2 e=46.26mJ n=371 k=7 us=83285
+TX seq=4958 arm=2 e=46.34mJ n=381 k=8 us=83221
+TX seq=4959 arm=2 e=46.22mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4960 arm=4 e=80.77mJ n=494 k=0 us=107800
+TX seq=4961 arm=4 e=80.88mJ n=494 k=1 us=107805
+TX seq=4962 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=4963 arm=4 e=80.72mJ n=494 k=3 us=107805
+TX seq=4964 arm=4 e=80.80mJ n=494 k=4 us=107804
+TX seq=4965 arm=4 e=80.83mJ n=494 k=5 us=107805
+TX seq=4966 arm=4 e=80.91mJ n=494 k=6 us=107805
+TX seq=4967 arm=4 e=80.73mJ n=494 k=7 us=107804
+TX seq=4968 arm=4 e=80.86mJ n=494 k=8 us=107805
+TX seq=4969 arm=4 e=80.81mJ n=494 k=9 us=107804
+ACK_TERIMA n=6 penanda=4960
+REWARD pdr=0.60 e_rata=80.80mJ e_norm=1.000 r=-0.400 rssi=-108
+UPD,t=0,arm=4,r=-0.400000
+SWEEP_PUTARAN p=125 urutan=4,2,1,3
+TX seq=4970 arm=4 e=80.85mJ n=494 k=0 us=107801
+TX seq=4971 arm=4 e=80.65mJ n=494 k=1 us=107801
+TX seq=4972 arm=4 e=80.81mJ n=494 k=2 us=107804
+TX seq=4973 arm=4 e=80.93mJ n=494 k=3 us=107805
+TX seq=4974 arm=4 e=80.77mJ n=494 k=4 us=107804
+TX seq=4975 arm=4 e=80.64mJ n=494 k=5 us=107805
+TX seq=4976 arm=4 e=80.71mJ n=494 k=6 us=107805
+TX seq=4977 arm=4 e=80.86mJ n=494 k=7 us=107805
+TX seq=4978 arm=4 e=80.85mJ n=494 k=8 us=107804
+TX seq=4979 arm=4 e=80.68mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=4970
+REWARD pdr=1.00 e_rata=80.78mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=4980 arm=2 e=46.40mJ n=381 k=0 us=83207
+TX seq=4981 arm=2 e=46.24mJ n=371 k=1 us=83286
+TX seq=4982 arm=2 e=46.33mJ n=381 k=2 us=83221
+TX seq=4983 arm=2 e=46.25mJ n=371 k=3 us=83289
+TX seq=4984 arm=2 e=46.36mJ n=381 k=4 us=83222
+TX seq=4985 arm=2 e=46.20mJ n=371 k=5 us=83289
+TX seq=4986 arm=2 e=46.34mJ n=381 k=6 us=83220
+TX seq=4987 arm=2 e=46.26mJ n=371 k=7 us=83289
+TX seq=4988 arm=2 e=46.35mJ n=381 k=8 us=83222
+TX seq=4989 arm=2 e=46.24mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=4990 arm=1 e=42.62mJ n=381 k=0 us=83215
+TX seq=4991 arm=1 e=42.63mJ n=371 k=1 us=83272
+TX seq=4992 arm=1 e=42.77mJ n=381 k=2 us=83222
+TX seq=4993 arm=1 e=42.60mJ n=371 k=3 us=83286
+TX seq=4994 arm=1 e=42.72mJ n=381 k=4 us=83222
+TX seq=4995 arm=1 e=42.64mJ n=371 k=5 us=83289
+TX seq=4996 arm=1 e=42.77mJ n=381 k=6 us=83222
+TX seq=4997 arm=1 e=42.52mJ n=371 k=7 us=83289
+TX seq=4998 arm=1 e=42.64mJ n=381 k=8 us=83222
+TX seq=4999 arm=1 e=42.52mJ n=371 k=9 us=83277
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5000 arm=3 e=59.75mJ n=457 k=0 us=99724
+TX seq=5001 arm=3 e=59.47mJ n=444 k=1 us=99590
+TX seq=5002 arm=3 e=59.71mJ n=457 k=2 us=99742
+TX seq=5003 arm=3 e=59.49mJ n=444 k=3 us=99590
+TX seq=5004 arm=3 e=59.78mJ n=457 k=4 us=99742
+TX seq=5005 arm=3 e=59.54mJ n=444 k=5 us=99590
+TX seq=5006 arm=3 e=59.74mJ n=457 k=6 us=99742
+TX seq=5007 arm=3 e=59.38mJ n=444 k=7 us=99590
+TX seq=5008 arm=3 e=59.65mJ n=457 k=8 us=99742
+TX seq=5009 arm=3 e=59.50mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=126 urutan=1,4,2,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5010 arm=1 e=42.56mJ n=381 k=0 us=83227
+TX seq=5011 arm=1 e=42.61mJ n=371 k=1 us=83289
+TX seq=5012 arm=1 e=42.77mJ n=381 k=2 us=83222
+TX seq=5013 arm=1 e=42.54mJ n=371 k=3 us=83287
+TX seq=5014 arm=1 e=42.65mJ n=381 k=4 us=83220
+TX seq=5015 arm=1 e=42.53mJ n=371 k=5 us=83289
+TX seq=5016 arm=1 e=42.71mJ n=381 k=6 us=83221
+TX seq=5017 arm=1 e=42.55mJ n=371 k=7 us=83289
+TX seq=5018 arm=1 e=42.68mJ n=381 k=8 us=83221
+TX seq=5019 arm=1 e=42.56mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5020 arm=4 e=80.61mJ n=494 k=0 us=107773
+TX seq=5021 arm=4 e=80.93mJ n=494 k=1 us=107804
+TX seq=5022 arm=4 e=80.71mJ n=494 k=2 us=107804
+TX seq=5023 arm=4 e=80.76mJ n=494 k=3 us=107805
+TX seq=5024 arm=4 e=80.85mJ n=494 k=4 us=107804
+TX seq=5025 arm=4 e=80.83mJ n=494 k=5 us=107804
+TX seq=5026 arm=4 e=80.88mJ n=494 k=6 us=107804
+TX seq=5027 arm=4 e=80.76mJ n=494 k=7 us=107804
+TX seq=5028 arm=4 e=80.80mJ n=494 k=8 us=107804
+TX seq=5029 arm=4 e=80.75mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=5020
+REWARD pdr=1.00 e_rata=80.79mJ e_norm=1.000 r=0.000 rssi=-107
+UPD,t=0,arm=4,r=0.000000
+TX seq=5030 arm=2 e=46.37mJ n=381 k=0 us=83229
+TX seq=5031 arm=2 e=46.36mJ n=371 k=1 us=83289
+TX seq=5032 arm=2 e=46.49mJ n=381 k=2 us=83219
+TX seq=5033 arm=2 e=46.29mJ n=371 k=3 us=83289
+TX seq=5034 arm=2 e=46.43mJ n=381 k=4 us=83222
+TX seq=5035 arm=2 e=46.33mJ n=371 k=5 us=83286
+TX seq=5036 arm=2 e=46.46mJ n=381 k=6 us=83220
+TX seq=5037 arm=2 e=46.24mJ n=371 k=7 us=83289
+TX seq=5038 arm=2 e=46.33mJ n=381 k=8 us=83221
+TX seq=5039 arm=2 e=46.21mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5040 arm=3 e=59.71mJ n=457 k=0 us=99744
+TX seq=5041 arm=3 e=59.47mJ n=444 k=1 us=99590
+TX seq=5042 arm=3 e=59.70mJ n=457 k=2 us=99742
+TX seq=5043 arm=3 e=59.50mJ n=444 k=3 us=99590
+TX seq=5044 arm=3 e=59.78mJ n=457 k=4 us=99742
+TX seq=5045 arm=3 e=59.53mJ n=444 k=5 us=99590
+TX seq=5046 arm=3 e=59.76mJ n=457 k=6 us=99741
+TX seq=5047 arm=3 e=59.45mJ n=444 k=7 us=99590
+TX seq=5048 arm=3 e=59.67mJ n=457 k=8 us=99742
+TX seq=5049 arm=3 e=59.55mJ n=444 k=9 us=99591
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=127 urutan=4,2,1,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5050 arm=4 e=80.50mJ n=494 k=0 us=107782
+TX seq=5051 arm=4 e=80.79mJ n=494 k=1 us=107804
+TX seq=5052 arm=4 e=80.87mJ n=494 k=2 us=107804
+TX seq=5053 arm=4 e=80.92mJ n=494 k=3 us=107804
+TX seq=5054 arm=4 e=80.75mJ n=494 k=4 us=107805
+TX seq=5055 arm=4 e=80.68mJ n=494 k=5 us=107805
+TX seq=5056 arm=4 e=80.82mJ n=494 k=6 us=107780
+TX seq=5057 arm=4 e=80.89mJ n=494 k=7 us=107804
+TX seq=5058 arm=4 e=80.80mJ n=494 k=8 us=107804
+TX seq=5059 arm=4 e=80.69mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=5050
+REWARD pdr=0.90 e_rata=80.77mJ e_norm=1.000 r=-0.100 rssi=-107
+UPD,t=0,arm=4,r=-0.100000
+TX seq=5060 arm=2 e=46.36mJ n=381 k=0 us=83221
+TX seq=5061 arm=2 e=46.30mJ n=371 k=1 us=83288
+TX seq=5062 arm=2 e=46.41mJ n=381 k=2 us=83222
+TX seq=5063 arm=2 e=46.37mJ n=371 k=3 us=83289
+TX seq=5064 arm=2 e=46.35mJ n=381 k=4 us=83219
+TX seq=5065 arm=2 e=46.24mJ n=371 k=5 us=83289
+TX seq=5066 arm=2 e=46.30mJ n=381 k=6 us=83221
+TX seq=5067 arm=2 e=46.22mJ n=371 k=7 us=83286
+TX seq=5068 arm=2 e=46.38mJ n=381 k=8 us=83220
+TX seq=5069 arm=2 e=46.25mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5070 arm=1 e=42.70mJ n=381 k=0 us=83213
+TX seq=5071 arm=1 e=42.65mJ n=371 k=1 us=83289
+TX seq=5072 arm=1 e=42.78mJ n=381 k=2 us=83222
+TX seq=5073 arm=1 e=42.64mJ n=371 k=3 us=83289
+TX seq=5074 arm=1 e=42.71mJ n=381 k=4 us=83220
+TX seq=5075 arm=1 e=42.65mJ n=371 k=5 us=83286
+TX seq=5076 arm=1 e=42.75mJ n=381 k=6 us=83221
+TX seq=5077 arm=1 e=42.61mJ n=371 k=7 us=83289
+TX seq=5078 arm=1 e=42.74mJ n=381 k=8 us=83221
+TX seq=5079 arm=1 e=42.62mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5080 arm=3 e=59.71mJ n=457 k=0 us=99742
+TX seq=5081 arm=3 e=59.45mJ n=444 k=1 us=99591
+TX seq=5082 arm=3 e=59.78mJ n=457 k=2 us=99741
+TX seq=5083 arm=3 e=59.55mJ n=444 k=3 us=99590
+TX seq=5084 arm=3 e=59.79mJ n=457 k=4 us=99742
+TX seq=5085 arm=3 e=59.46mJ n=444 k=5 us=99584
+TX seq=5086 arm=3 e=59.64mJ n=457 k=6 us=99742
+TX seq=5087 arm=3 e=59.41mJ n=444 k=7 us=99590
+TX seq=5088 arm=3 e=59.77mJ n=457 k=8 us=99742
+TX seq=5089 arm=3 e=59.55mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=128 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5090 arm=3 e=59.59mJ n=457 k=0 us=99739
+TX seq=5091 arm=3 e=59.54mJ n=444 k=1 us=99590
+TX seq=5092 arm=3 e=59.75mJ n=457 k=2 us=99742
+TX seq=5093 arm=3 e=59.37mJ n=444 k=3 us=99590
+TX seq=5094 arm=3 e=59.74mJ n=457 k=4 us=99742
+TX seq=5095 arm=3 e=59.37mJ n=444 k=5 us=99590
+TX seq=5096 arm=3 e=59.79mJ n=457 k=6 us=99742
+TX seq=5097 arm=3 e=59.53mJ n=444 k=7 us=99591
+TX seq=5098 arm=3 e=59.76mJ n=457 k=8 us=99742
+TX seq=5099 arm=3 e=59.48mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5100 arm=1 e=42.69mJ n=381 k=0 us=83227
+TX seq=5101 arm=1 e=42.60mJ n=371 k=1 us=83289
+TX seq=5102 arm=1 e=42.70mJ n=381 k=2 us=83222
+TX seq=5103 arm=1 e=42.60mJ n=371 k=3 us=83286
+TX seq=5104 arm=1 e=42.74mJ n=381 k=4 us=83220
+TX seq=5105 arm=1 e=42.61mJ n=371 k=5 us=83286
+TX seq=5106 arm=1 e=42.73mJ n=381 k=6 us=83221
+TX seq=5107 arm=1 e=42.64mJ n=371 k=7 us=83287
+TX seq=5108 arm=1 e=42.78mJ n=381 k=8 us=83220
+TX seq=5109 arm=1 e=42.65mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5110 arm=4 e=80.65mJ n=494 k=0 us=107787
+TX seq=5111 arm=4 e=80.69mJ n=494 k=1 us=107805
+TX seq=5112 arm=4 e=80.79mJ n=494 k=2 us=107805
+TX seq=5113 arm=4 e=80.93mJ n=494 k=3 us=107804
+TX seq=5114 arm=4 e=80.65mJ n=494 k=4 us=107805
+TX seq=5115 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=5116 arm=4 e=80.84mJ n=494 k=6 us=107804
+TX seq=5117 arm=4 e=80.87mJ n=494 k=7 us=107780
+TX seq=5118 arm=4 e=80.80mJ n=494 k=8 us=107804
+TX seq=5119 arm=4 e=80.70mJ n=494 k=9 us=107805
+ACK_TERIMA n=2 penanda=5110
+REWARD pdr=0.20 e_rata=80.76mJ e_norm=1.000 r=-0.800 rssi=-108
+UPD,t=0,arm=4,r=-0.800000
+TX seq=5120 arm=2 e=46.37mJ n=381 k=0 us=83226
+TX seq=5121 arm=2 e=46.18mJ n=371 k=1 us=83289
+TX seq=5122 arm=2 e=46.36mJ n=381 k=2 us=83221
+TX seq=5123 arm=2 e=46.31mJ n=371 k=3 us=83289
+TX seq=5124 arm=2 e=46.38mJ n=381 k=4 us=83220
+TX seq=5125 arm=2 e=46.26mJ n=371 k=5 us=83286
+TX seq=5126 arm=2 e=46.40mJ n=381 k=6 us=83222
+TX seq=5127 arm=2 e=46.32mJ n=371 k=7 us=83287
+TX seq=5128 arm=2 e=46.43mJ n=381 k=8 us=83222
+TX seq=5129 arm=2 e=46.31mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=129 urutan=4,3,1,2
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=5130 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5130 arm=4 e=80.64mJ n=494 k=0 us=107876
+TX seq=5131 arm=4 e=80.75mJ n=494 k=1 us=107796
+TX seq=5132 arm=4 e=80.72mJ n=494 k=2 us=107805
+TX seq=5133 arm=4 e=80.45mJ n=494 k=3 us=107804
+TX seq=5134 arm=4 e=80.60mJ n=494 k=4 us=107805
+TX seq=5135 arm=4 e=80.69mJ n=494 k=5 us=107804
+TX seq=5136 arm=4 e=80.76mJ n=494 k=6 us=107805
+TX seq=5137 arm=4 e=80.48mJ n=494 k=7 us=107805
+TX seq=5138 arm=4 e=80.54mJ n=494 k=8 us=107804
+TX seq=5139 arm=4 e=80.64mJ n=494 k=9 us=107805
+ACK_TERIMA n=4 penanda=5130
+REWARD pdr=0.40 e_rata=80.63mJ e_norm=1.000 r=-0.600 rssi=-107
+UPD,t=0,arm=4,r=-0.600000
+TX seq=5140 arm=3 e=59.54mJ n=457 k=0 us=99749
+TX seq=5141 arm=3 e=59.24mJ n=444 k=1 us=99590
+TX seq=5142 arm=3 e=59.67mJ n=457 k=2 us=99742
+TX seq=5143 arm=3 e=59.33mJ n=444 k=3 us=99590
+TX seq=5144 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=5145 arm=3 e=59.28mJ n=444 k=5 us=99589
+TX seq=5146 arm=3 e=59.55mJ n=457 k=6 us=99741
+TX seq=5147 arm=3 e=59.28mJ n=444 k=7 us=99590
+TX seq=5148 arm=3 e=59.61mJ n=457 k=8 us=99742
+TX seq=5149 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5150 arm=1 e=42.51mJ n=381 k=0 us=83215
+TX seq=5151 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=5152 arm=1 e=42.67mJ n=381 k=2 us=83222
+TX seq=5153 arm=1 e=42.52mJ n=371 k=3 us=83286
+TX seq=5154 arm=1 e=42.61mJ n=381 k=4 us=83222
+TX seq=5155 arm=1 e=42.50mJ n=371 k=5 us=83289
+TX seq=5156 arm=1 e=42.51mJ n=381 k=6 us=83222
+TX seq=5157 arm=1 e=42.43mJ n=371 k=7 us=83286
+TX seq=5158 arm=1 e=42.50mJ n=381 k=8 us=83222
+TX seq=5159 arm=1 e=42.41mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5160 arm=2 e=46.28mJ n=381 k=0 us=83235
+TX seq=5161 arm=2 e=46.18mJ n=371 k=1 us=83278
+TX seq=5162 arm=2 e=46.28mJ n=381 k=2 us=83219
+TX seq=5163 arm=2 e=46.25mJ n=371 k=3 us=83289
+TX seq=5164 arm=2 e=46.31mJ n=381 k=4 us=83222
+TX seq=5165 arm=2 e=46.20mJ n=371 k=5 us=83289
+TX seq=5166 arm=2 e=46.29mJ n=381 k=6 us=83222
+TX seq=5167 arm=2 e=46.25mJ n=371 k=7 us=83286
+TX seq=5168 arm=2 e=46.35mJ n=381 k=8 us=83222
+TX seq=5169 arm=2 e=46.23mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=130 urutan=4,3,2,1
+CONTACT_WINDOW masuk rssi=-112 t=0
+TX seq=5170 arm=4 e=80.51mJ n=494 k=0 us=107780
+TX seq=5171 arm=4 e=80.53mJ n=494 k=1 us=107804
+TX seq=5172 arm=4 e=80.77mJ n=494 k=2 us=107804
+TX seq=5173 arm=4 e=80.71mJ n=494 k=3 us=107804
+TX seq=5174 arm=4 e=80.46mJ n=494 k=4 us=107805
+TX seq=5175 arm=4 e=80.52mJ n=494 k=5 us=107805
+TX seq=5176 arm=4 e=80.71mJ n=494 k=6 us=107805
+TX seq=5177 arm=4 e=80.69mJ n=494 k=7 us=107804
+TX seq=5178 arm=4 e=80.48mJ n=494 k=8 us=107805
+TX seq=5179 arm=4 e=80.56mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=5170
+REWARD pdr=1.00 e_rata=80.59mJ e_norm=1.000 r=0.000 rssi=-107
+UPD,t=0,arm=4,r=0.000000
+TX seq=5180 arm=3 e=59.61mJ n=457 k=0 us=99738
+TX seq=5181 arm=3 e=59.29mJ n=444 k=1 us=99590
+TX seq=5182 arm=3 e=59.55mJ n=457 k=2 us=99742
+TX seq=5183 arm=3 e=59.43mJ n=444 k=3 us=99590
+TX seq=5184 arm=3 e=59.62mJ n=457 k=4 us=99741
+TX seq=5185 arm=3 e=59.33mJ n=444 k=5 us=99590
+TX seq=5186 arm=3 e=59.56mJ n=457 k=6 us=99742
+TX seq=5187 arm=3 e=59.30mJ n=444 k=7 us=99590
+TX seq=5188 arm=3 e=59.52mJ n=457 k=8 us=99741
+TX seq=5189 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5190 arm=2 e=46.19mJ n=381 k=0 us=83215
+TX seq=5191 arm=2 e=46.25mJ n=371 k=1 us=83286
+TX seq=5192 arm=2 e=46.24mJ n=381 k=2 us=83219
+TX seq=5193 arm=2 e=46.11mJ n=371 k=3 us=83286
+TX seq=5194 arm=2 e=46.21mJ n=381 k=4 us=83221
+TX seq=5195 arm=2 e=46.13mJ n=371 k=5 us=83289
+TX seq=5196 arm=2 e=46.24mJ n=381 k=6 us=83219
+TX seq=5197 arm=2 e=46.15mJ n=371 k=7 us=83289
+TX seq=5198 arm=2 e=46.22mJ n=381 k=8 us=83219
+TX seq=5199 arm=2 e=46.15mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5200 arm=1 e=42.58mJ n=381 k=0 us=83224
+TX seq=5201 arm=1 e=42.55mJ n=371 k=1 us=83285
+TX seq=5202 arm=1 e=42.68mJ n=381 k=2 us=83220
+TX seq=5203 arm=1 e=42.58mJ n=371 k=3 us=83289
+TX seq=5204 arm=1 e=42.70mJ n=381 k=4 us=83222
+TX seq=5205 arm=1 e=42.53mJ n=371 k=5 us=83289
+TX seq=5206 arm=1 e=42.65mJ n=381 k=6 us=83220
+TX seq=5207 arm=1 e=42.50mJ n=371 k=7 us=83289
+TX seq=5208 arm=1 e=42.56mJ n=381 k=8 us=83220
+TX seq=5209 arm=1 e=42.42mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=131 urutan=4,3,1,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5210 arm=4 e=80.71mJ n=494 k=0 us=107792
+TX seq=5211 arm=4 e=80.71mJ n=494 k=1 us=107804
+TX seq=5212 arm=4 e=80.82mJ n=494 k=2 us=107804
+TX seq=5213 arm=4 e=80.51mJ n=494 k=3 us=107805
+TX seq=5214 arm=4 e=80.58mJ n=494 k=4 us=107804
+TX seq=5215 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=5216 arm=4 e=80.79mJ n=494 k=6 us=107804
+TX seq=5217 arm=4 e=80.52mJ n=494 k=7 us=107804
+TX seq=5218 arm=4 e=80.58mJ n=494 k=8 us=107804
+TX seq=5219 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=5210
+REWARD pdr=0.90 e_rata=80.65mJ e_norm=1.000 r=-0.100 rssi=-109
+UPD,t=0,arm=4,r=-0.100000
+TX seq=5220 arm=3 e=59.54mJ n=457 k=0 us=99742
+TX seq=5221 arm=3 e=59.33mJ n=444 k=1 us=99589
+TX seq=5222 arm=3 e=59.59mJ n=457 k=2 us=99741
+TX seq=5223 arm=3 e=59.27mJ n=444 k=3 us=99590
+TX seq=5224 arm=3 e=59.59mJ n=457 k=4 us=99742
+TX seq=5225 arm=3 e=59.41mJ n=444 k=5 us=99590
+TX seq=5226 arm=3 e=59.70mJ n=457 k=6 us=99741
+TX seq=5227 arm=3 e=59.30mJ n=444 k=7 us=99590
+TX seq=5228 arm=3 e=59.53mJ n=457 k=8 us=99742
+TX seq=5229 arm=3 e=59.29mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5230 arm=1 e=42.53mJ n=381 k=0 us=83226
+TX seq=5231 arm=1 e=42.47mJ n=371 k=1 us=83289
+TX seq=5232 arm=1 e=42.57mJ n=381 k=2 us=83220
+TX seq=5233 arm=1 e=42.37mJ n=371 k=3 us=83286
+TX seq=5234 arm=1 e=42.53mJ n=381 k=4 us=83222
+TX seq=5235 arm=1 e=42.45mJ n=371 k=5 us=83286
+TX seq=5236 arm=1 e=42.60mJ n=381 k=6 us=83220
+TX seq=5237 arm=1 e=42.47mJ n=371 k=7 us=83289
+TX seq=5238 arm=1 e=42.59mJ n=381 k=8 us=83220
+TX seq=5239 arm=1 e=42.50mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5240 arm=2 e=46.16mJ n=381 k=0 us=83224
+TX seq=5241 arm=2 e=46.20mJ n=371 k=1 us=83289
+TX seq=5242 arm=2 e=46.33mJ n=381 k=2 us=83222
+TX seq=5243 arm=2 e=46.16mJ n=371 k=3 us=83289
+TX seq=5244 arm=2 e=46.23mJ n=381 k=4 us=83218
+TX seq=5245 arm=2 e=46.14mJ n=371 k=5 us=83286
+TX seq=5246 arm=2 e=46.27mJ n=381 k=6 us=83220
+TX seq=5247 arm=2 e=46.15mJ n=371 k=7 us=83286
+TX seq=5248 arm=2 e=46.25mJ n=381 k=8 us=83221
+TX seq=5249 arm=2 e=46.14mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=132 urutan=1,4,3,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5250 arm=1 e=42.57mJ n=381 k=0 us=83215
+TX seq=5251 arm=1 e=42.52mJ n=371 k=1 us=83289
+TX seq=5252 arm=1 e=42.65mJ n=381 k=2 us=83222
+TX seq=5253 arm=1 e=42.52mJ n=371 k=3 us=83286
+TX seq=5254 arm=1 e=42.70mJ n=381 k=4 us=83220
+TX seq=5255 arm=1 e=42.55mJ n=371 k=5 us=83286
+TX seq=5256 arm=1 e=42.65mJ n=381 k=6 us=83221
+TX seq=5257 arm=1 e=42.52mJ n=371 k=7 us=83272
+TX seq=5258 arm=1 e=42.64mJ n=381 k=8 us=83220
+TX seq=5259 arm=1 e=42.44mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5260 arm=4 e=80.56mJ n=494 k=0 us=107803
+TX seq=5261 arm=4 e=80.71mJ n=494 k=1 us=107804
+TX seq=5262 arm=4 e=80.75mJ n=494 k=2 us=107805
+TX seq=5263 arm=4 e=80.54mJ n=494 k=3 us=107804
+TX seq=5264 arm=4 e=80.60mJ n=494 k=4 us=107805
+TX seq=5265 arm=4 e=80.67mJ n=494 k=5 us=107779
+TX seq=5266 arm=4 e=80.76mJ n=494 k=6 us=107804
+TX seq=5267 arm=4 e=80.57mJ n=494 k=7 us=107804
+TX seq=5268 arm=4 e=80.52mJ n=494 k=8 us=107804
+TX seq=5269 arm=4 e=80.69mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=5260
+REWARD pdr=0.90 e_rata=80.64mJ e_norm=1.000 r=-0.100 rssi=-107
+UPD,t=0,arm=4,r=-0.100000
+TX seq=5270 arm=3 e=59.59mJ n=457 k=0 us=99735
+TX seq=5271 arm=3 e=59.36mJ n=444 k=1 us=99590
+TX seq=5272 arm=3 e=59.52mJ n=457 k=2 us=99741
+TX seq=5273 arm=3 e=59.26mJ n=444 k=3 us=99590
+TX seq=5274 arm=3 e=59.61mJ n=457 k=4 us=99741
+TX seq=5275 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=5276 arm=3 e=59.67mJ n=457 k=6 us=99741
+TX seq=5277 arm=3 e=59.37mJ n=444 k=7 us=99590
+TX seq=5278 arm=3 e=59.54mJ n=457 k=8 us=99742
+TX seq=5279 arm=3 e=59.33mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5280 arm=2 e=46.29mJ n=381 k=0 us=83227
+TX seq=5281 arm=2 e=46.18mJ n=371 k=1 us=83287
+TX seq=5282 arm=2 e=46.29mJ n=381 k=2 us=83220
+TX seq=5283 arm=2 e=46.11mJ n=371 k=3 us=83285
+TX seq=5284 arm=2 e=46.28mJ n=381 k=4 us=83219
+TX seq=5285 arm=2 e=46.17mJ n=371 k=5 us=83286
+TX seq=5286 arm=2 e=46.30mJ n=381 k=6 us=83218
+TX seq=5287 arm=2 e=46.18mJ n=371 k=7 us=83289
+TX seq=5288 arm=2 e=46.32mJ n=381 k=8 us=83220
+TX seq=5289 arm=2 e=46.26mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=133 urutan=3,1,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5290 arm=3 e=59.42mJ n=457 k=0 us=99735
+TX seq=5291 arm=3 e=59.42mJ n=444 k=1 us=99590
+TX seq=5292 arm=3 e=59.67mJ n=457 k=2 us=99742
+TX seq=5293 arm=3 e=59.33mJ n=444 k=3 us=99584
+TX seq=5294 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=5295 arm=3 e=59.32mJ n=444 k=5 us=99590
+TX seq=5296 arm=3 e=59.72mJ n=457 k=6 us=99742
+TX seq=5297 arm=3 e=59.40mJ n=444 k=7 us=99590
+TX seq=5298 arm=3 e=59.67mJ n=457 k=8 us=99741
+TX seq=5299 arm=3 e=59.35mJ n=444 k=9 us=99584
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5300 arm=1 e=42.57mJ n=381 k=0 us=83224
+TX seq=5301 arm=1 e=42.53mJ n=371 k=1 us=83289
+TX seq=5302 arm=1 e=42.63mJ n=381 k=2 us=83219
+TX seq=5303 arm=1 e=42.53mJ n=371 k=3 us=83289
+TX seq=5304 arm=1 e=42.66mJ n=381 k=4 us=83219
+TX seq=5305 arm=1 e=42.53mJ n=371 k=5 us=83286
+TX seq=5306 arm=1 e=42.64mJ n=381 k=6 us=83219
+TX seq=5307 arm=1 e=42.52mJ n=371 k=7 us=83286
+TX seq=5308 arm=1 e=42.60mJ n=381 k=8 us=83222
+TX seq=5309 arm=1 e=42.52mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5310 arm=2 e=46.26mJ n=381 k=0 us=83211
+TX seq=5311 arm=2 e=46.11mJ n=371 k=1 us=83289
+TX seq=5312 arm=2 e=46.29mJ n=381 k=2 us=83220
+TX seq=5313 arm=2 e=46.18mJ n=371 k=3 us=83289
+TX seq=5314 arm=2 e=46.29mJ n=381 k=4 us=83219
+TX seq=5315 arm=2 e=46.20mJ n=371 k=5 us=83289
+TX seq=5316 arm=2 e=46.33mJ n=381 k=6 us=83219
+TX seq=5317 arm=2 e=46.20mJ n=371 k=7 us=83286
+TX seq=5318 arm=2 e=46.34mJ n=381 k=8 us=83220
+TX seq=5319 arm=2 e=46.23mJ n=371 k=9 us=83278
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5320 arm=4 e=80.53mJ n=494 k=0 us=107773
+TX seq=5321 arm=4 e=80.55mJ n=494 k=1 us=107804
+TX seq=5322 arm=4 e=80.71mJ n=494 k=2 us=107804
+TX seq=5323 arm=4 e=80.73mJ n=494 k=3 us=107804
+TX seq=5324 arm=4 e=80.72mJ n=494 k=4 us=107805
+TX seq=5325 arm=4 e=80.63mJ n=494 k=5 us=107804
+TX seq=5326 arm=4 e=80.64mJ n=494 k=6 us=107804
+TX seq=5327 arm=4 e=80.69mJ n=494 k=7 us=107805
+TX seq=5328 arm=4 e=80.74mJ n=494 k=8 us=107804
+TX seq=5329 arm=4 e=80.57mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=5320
+REWARD pdr=1.00 e_rata=80.65mJ e_norm=1.000 r=0.000 rssi=-107
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=134 urutan=3,1,4,2
+TX seq=5330 arm=3 e=59.57mJ n=457 k=0 us=99750
+TX seq=5331 arm=3 e=59.26mJ n=444 k=1 us=99586
+TX seq=5332 arm=3 e=59.50mJ n=457 k=2 us=99742
+TX seq=5333 arm=3 e=59.43mJ n=444 k=3 us=99590
+TX seq=5334 arm=3 e=59.70mJ n=457 k=4 us=99742
+TX seq=5335 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=5336 arm=3 e=59.61mJ n=457 k=6 us=99741
+TX seq=5337 arm=3 e=59.31mJ n=444 k=7 us=99590
+TX seq=5338 arm=3 e=59.55mJ n=457 k=8 us=99742
+TX seq=5339 arm=3 e=59.29mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5340 arm=1 e=42.59mJ n=381 k=0 us=83215
+TX seq=5341 arm=1 e=42.45mJ n=371 k=1 us=83289
+TX seq=5342 arm=1 e=42.61mJ n=381 k=2 us=83219
+TX seq=5343 arm=1 e=42.45mJ n=371 k=3 us=83289
+TX seq=5344 arm=1 e=42.58mJ n=381 k=4 us=83219
+TX seq=5345 arm=1 e=42.43mJ n=371 k=5 us=83289
+TX seq=5346 arm=1 e=42.59mJ n=381 k=6 us=83219
+TX seq=5347 arm=1 e=42.48mJ n=371 k=7 us=83286
+TX seq=5348 arm=1 e=42.62mJ n=381 k=8 us=83222
+TX seq=5349 arm=1 e=42.51mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5350 arm=4 e=80.32mJ n=494 k=0 us=107792
+TX seq=5351 arm=4 e=80.49mJ n=494 k=1 us=107805
+TX seq=5352 arm=4 e=80.56mJ n=494 k=2 us=107805
+TX seq=5353 arm=4 e=80.78mJ n=494 k=3 us=107804
+TX seq=5354 arm=4 e=80.76mJ n=494 k=4 us=107804
+TX seq=5355 arm=4 e=80.47mJ n=494 k=5 us=107805
+TX seq=5356 arm=4 e=80.54mJ n=494 k=6 us=107805
+TX seq=5357 arm=4 e=80.71mJ n=494 k=7 us=107804
+TX seq=5358 arm=4 e=80.77mJ n=494 k=8 us=107804
+TX seq=5359 arm=4 e=80.48mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=5350
+REWARD pdr=1.00 e_rata=80.59mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=5360 arm=2 e=46.30mJ n=381 k=0 us=83215
+TX seq=5361 arm=2 e=46.10mJ n=371 k=1 us=83286
+TX seq=5362 arm=2 e=46.23mJ n=381 k=2 us=83222
+TX seq=5363 arm=2 e=46.13mJ n=371 k=3 us=83289
+TX seq=5364 arm=2 e=46.23mJ n=381 k=4 us=83220
+TX seq=5365 arm=2 e=46.13mJ n=371 k=5 us=83272
+TX seq=5366 arm=2 e=46.29mJ n=381 k=6 us=83222
+TX seq=5367 arm=2 e=46.17mJ n=371 k=7 us=83289
+TX seq=5368 arm=2 e=46.29mJ n=381 k=8 us=83222
+TX seq=5369 arm=2 e=46.23mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=135 urutan=4,2,3,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5370 arm=4 e=80.32mJ n=494 k=0 us=107792
+TX seq=5371 arm=4 e=80.50mJ n=494 k=1 us=107804
+TX seq=5372 arm=4 e=80.54mJ n=494 k=2 us=107804
+TX seq=5373 arm=4 e=80.71mJ n=494 k=3 us=107804
+TX seq=5374 arm=4 e=80.76mJ n=494 k=4 us=107804
+TX seq=5375 arm=4 e=80.58mJ n=494 k=5 us=107805
+TX seq=5376 arm=4 e=80.54mJ n=494 k=6 us=107804
+TX seq=5377 arm=4 e=80.64mJ n=494 k=7 us=107804
+TX seq=5378 arm=4 e=80.77mJ n=494 k=8 us=107805
+TX seq=5379 arm=4 e=80.49mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5380 arm=2 e=46.30mJ n=381 k=0 us=83228
+TX seq=5381 arm=2 e=46.17mJ n=371 k=1 us=83286
+TX seq=5382 arm=2 e=46.34mJ n=381 k=2 us=83219
+TX seq=5383 arm=2 e=46.22mJ n=371 k=3 us=83289
+TX seq=5384 arm=2 e=46.31mJ n=381 k=4 us=83220
+TX seq=5385 arm=2 e=46.21mJ n=371 k=5 us=83286
+TX seq=5386 arm=2 e=46.36mJ n=381 k=6 us=83220
+TX seq=5387 arm=2 e=46.25mJ n=371 k=7 us=83286
+TX seq=5388 arm=2 e=46.34mJ n=381 k=8 us=83222
+TX seq=5389 arm=2 e=46.24mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5390 arm=3 e=59.68mJ n=457 k=0 us=99750
+TX seq=5391 arm=3 e=59.29mJ n=444 k=1 us=99590
+TX seq=5392 arm=3 e=59.67mJ n=457 k=2 us=99742
+TX seq=5393 arm=3 e=59.46mJ n=444 k=3 us=99590
+TX seq=5394 arm=3 e=59.69mJ n=457 k=4 us=99742
+TX seq=5395 arm=3 e=59.35mJ n=444 k=5 us=99589
+TX seq=5396 arm=3 e=59.51mJ n=457 k=6 us=99741
+TX seq=5397 arm=3 e=59.29mJ n=444 k=7 us=99590
+TX seq=5398 arm=3 e=59.55mJ n=457 k=8 us=99742
+TX seq=5399 arm=3 e=59.41mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5400 arm=1 e=42.55mJ n=381 k=0 us=83234
+TX seq=5401 arm=1 e=42.55mJ n=371 k=1 us=83289
+TX seq=5402 arm=1 e=42.64mJ n=381 k=2 us=83222
+TX seq=5403 arm=1 e=42.41mJ n=371 k=3 us=83286
+TX seq=5404 arm=1 e=42.56mJ n=381 k=4 us=83221
+TX seq=5405 arm=1 e=42.43mJ n=371 k=5 us=83285
+TX seq=5406 arm=1 e=42.55mJ n=381 k=6 us=83220
+TX seq=5407 arm=1 e=42.45mJ n=371 k=7 us=83289
+TX seq=5408 arm=1 e=42.53mJ n=381 k=8 us=83220
+TX seq=5409 arm=1 e=42.50mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=136 urutan=3,4,1,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5410 arm=3 e=59.54mJ n=457 k=0 us=99744
+TX seq=5411 arm=3 e=59.36mJ n=444 k=1 us=99590
+TX seq=5412 arm=3 e=59.58mJ n=457 k=2 us=99742
+TX seq=5413 arm=3 e=59.36mJ n=444 k=3 us=99590
+TX seq=5414 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=5415 arm=3 e=59.39mJ n=444 k=5 us=99590
+TX seq=5416 arm=3 e=59.64mJ n=457 k=6 us=99742
+TX seq=5417 arm=3 e=59.43mJ n=444 k=7 us=99590
+TX seq=5418 arm=3 e=59.64mJ n=457 k=8 us=99742
+TX seq=5419 arm=3 e=59.26mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5420 arm=4 e=80.58mJ n=494 k=0 us=107780
+TX seq=5421 arm=4 e=80.69mJ n=494 k=1 us=107804
+TX seq=5422 arm=4 e=80.81mJ n=494 k=2 us=107804
+TX seq=5423 arm=4 e=80.52mJ n=494 k=3 us=107804
+TX seq=5424 arm=4 e=80.54mJ n=494 k=4 us=107779
+TX seq=5425 arm=4 e=80.66mJ n=494 k=5 us=107804
+TX seq=5426 arm=4 e=80.81mJ n=494 k=6 us=107804
+TX seq=5427 arm=4 e=80.51mJ n=494 k=7 us=107804
+TX seq=5428 arm=4 e=80.57mJ n=494 k=8 us=107805
+TX seq=5429 arm=4 e=80.67mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5430 arm=1 e=42.49mJ n=381 k=0 us=83224
+TX seq=5431 arm=1 e=42.50mJ n=371 k=1 us=83289
+TX seq=5432 arm=1 e=42.53mJ n=381 k=2 us=83222
+TX seq=5433 arm=1 e=42.46mJ n=371 k=3 us=83286
+TX seq=5434 arm=1 e=42.59mJ n=381 k=4 us=83220
+TX seq=5435 arm=1 e=42.46mJ n=371 k=5 us=83289
+TX seq=5436 arm=1 e=42.58mJ n=381 k=6 us=83220
+TX seq=5437 arm=1 e=42.50mJ n=371 k=7 us=83289
+TX seq=5438 arm=1 e=42.61mJ n=381 k=8 us=83222
+TX seq=5439 arm=1 e=42.48mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5440 arm=2 e=46.26mJ n=381 k=0 us=83226
+TX seq=5441 arm=2 e=46.29mJ n=371 k=1 us=83285
+TX seq=5442 arm=2 e=46.33mJ n=381 k=2 us=83218
+TX seq=5443 arm=2 e=46.22mJ n=371 k=3 us=83286
+TX seq=5444 arm=2 e=46.38mJ n=381 k=4 us=83222
+TX seq=5445 arm=2 e=46.13mJ n=371 k=5 us=83286
+TX seq=5446 arm=2 e=46.22mJ n=381 k=6 us=83222
+TX seq=5447 arm=2 e=46.15mJ n=371 k=7 us=83287
+TX seq=5448 arm=2 e=46.24mJ n=381 k=8 us=83222
+TX seq=5449 arm=2 e=46.15mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=137 urutan=2,4,1,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5450 arm=2 e=46.24mJ n=381 k=0 us=83213
+TX seq=5451 arm=2 e=46.26mJ n=371 k=1 us=83288
+TX seq=5452 arm=2 e=46.35mJ n=381 k=2 us=83222
+TX seq=5453 arm=2 e=46.26mJ n=371 k=3 us=83289
+TX seq=5454 arm=2 e=46.36mJ n=381 k=4 us=83219
+TX seq=5455 arm=2 e=46.29mJ n=371 k=5 us=83289
+TX seq=5456 arm=2 e=46.31mJ n=381 k=6 us=83220
+TX seq=5457 arm=2 e=46.26mJ n=371 k=7 us=83289
+TX seq=5458 arm=2 e=46.39mJ n=381 k=8 us=83219
+TX seq=5459 arm=2 e=46.12mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5460 arm=4 e=80.61mJ n=494 k=0 us=107803
+TX seq=5461 arm=4 e=80.77mJ n=494 k=1 us=107804
+TX seq=5462 arm=4 e=80.73mJ n=494 k=2 us=107804
+TX seq=5463 arm=4 e=80.52mJ n=494 k=3 us=107804
+TX seq=5464 arm=4 e=80.55mJ n=494 k=4 us=107804
+TX seq=5465 arm=4 e=80.74mJ n=494 k=5 us=107804
+TX seq=5466 arm=4 e=80.80mJ n=494 k=6 us=107804
+TX seq=5467 arm=4 e=80.52mJ n=494 k=7 us=107804
+TX seq=5468 arm=4 e=80.58mJ n=494 k=8 us=107804
+TX seq=5469 arm=4 e=80.68mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=5460
+REWARD pdr=0.90 e_rata=80.65mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=5470 arm=1 e=42.54mJ n=381 k=0 us=83216
+TX seq=5471 arm=1 e=42.53mJ n=371 k=1 us=83289
+TX seq=5472 arm=1 e=42.65mJ n=381 k=2 us=83222
+TX seq=5473 arm=1 e=42.52mJ n=371 k=3 us=83289
+TX seq=5474 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=5475 arm=1 e=42.54mJ n=371 k=5 us=83289
+TX seq=5476 arm=1 e=42.66mJ n=381 k=6 us=83221
+TX seq=5477 arm=1 e=42.54mJ n=371 k=7 us=83287
+TX seq=5478 arm=1 e=42.56mJ n=381 k=8 us=83220
+TX seq=5479 arm=1 e=42.43mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5480 arm=3 e=59.58mJ n=457 k=0 us=99744
+TX seq=5481 arm=3 e=59.33mJ n=444 k=1 us=99590
+TX seq=5482 arm=3 e=59.54mJ n=457 k=2 us=99742
+TX seq=5483 arm=3 e=59.44mJ n=444 k=3 us=99590
+TX seq=5484 arm=3 e=59.69mJ n=457 k=4 us=99742
+TX seq=5485 arm=3 e=59.40mJ n=444 k=5 us=99590
+TX seq=5486 arm=3 e=59.61mJ n=457 k=6 us=99742
+TX seq=5487 arm=3 e=59.31mJ n=444 k=7 us=99591
+TX seq=5488 arm=3 e=59.59mJ n=457 k=8 us=99742
+TX seq=5489 arm=3 e=59.27mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=138 urutan=4,3,2,1
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=5490 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5490 arm=4 e=80.57mJ n=494 k=0 us=107893
+TX seq=5491 arm=4 e=80.67mJ n=494 k=1 us=107797
+TX seq=5492 arm=4 e=80.59mJ n=494 k=2 us=107780
+TX seq=5493 arm=4 e=80.37mJ n=494 k=3 us=107805
+TX seq=5494 arm=4 e=80.42mJ n=494 k=4 us=107805
+TX seq=5495 arm=4 e=80.67mJ n=494 k=5 us=107805
+TX seq=5496 arm=4 e=80.55mJ n=494 k=6 us=107805
+TX seq=5497 arm=4 e=80.37mJ n=494 k=7 us=107805
+TX seq=5498 arm=4 e=80.43mJ n=494 k=8 us=107805
+TX seq=5499 arm=4 e=80.54mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=5490
+REWARD pdr=0.80 e_rata=80.52mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+TX seq=5500 arm=3 e=59.42mJ n=457 k=0 us=99743
+TX seq=5501 arm=3 e=59.20mJ n=444 k=1 us=99590
+TX seq=5502 arm=3 e=59.45mJ n=457 k=2 us=99742
+TX seq=5503 arm=3 e=59.16mJ n=444 k=3 us=99590
+TX seq=5504 arm=3 e=59.49mJ n=457 k=4 us=99742
+TX seq=5505 arm=3 e=59.25mJ n=444 k=5 us=99590
+TX seq=5506 arm=3 e=59.59mJ n=457 k=6 us=99742
+TX seq=5507 arm=3 e=59.23mJ n=444 k=7 us=99590
+TX seq=5508 arm=3 e=59.42mJ n=457 k=8 us=99742
+TX seq=5509 arm=3 e=59.18mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=5510 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5510 arm=2 e=46.39mJ n=381 k=0 us=83327
+TX seq=5511 arm=2 e=46.22mJ n=371 k=1 us=83281
+TX seq=5512 arm=2 e=46.40mJ n=381 k=2 us=83222
+TX seq=5513 arm=2 e=46.27mJ n=371 k=3 us=83286
+TX seq=5514 arm=2 e=46.39mJ n=381 k=4 us=83220
+TX seq=5515 arm=2 e=46.31mJ n=371 k=5 us=83287
+TX seq=5516 arm=2 e=46.41mJ n=381 k=6 us=83219
+TX seq=5517 arm=2 e=46.27mJ n=371 k=7 us=83286
+TX seq=5518 arm=2 e=46.39mJ n=381 k=8 us=83219
+TX seq=5519 arm=2 e=46.30mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5520 arm=1 e=42.66mJ n=381 k=0 us=83222
+TX seq=5521 arm=1 e=42.54mJ n=371 k=1 us=83286
+TX seq=5522 arm=1 e=42.66mJ n=381 k=2 us=83220
+TX seq=5523 arm=1 e=42.54mJ n=371 k=3 us=83286
+TX seq=5524 arm=1 e=42.62mJ n=381 k=4 us=83221
+TX seq=5525 arm=1 e=42.54mJ n=371 k=5 us=83287
+TX seq=5526 arm=1 e=42.67mJ n=381 k=6 us=83220
+TX seq=5527 arm=1 e=42.52mJ n=371 k=7 us=83271
+TX seq=5528 arm=1 e=42.67mJ n=381 k=8 us=83219
+TX seq=5529 arm=1 e=42.65mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=139 urutan=1,2,4,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5530 arm=1 e=42.60mJ n=381 k=0 us=83212
+TX seq=5531 arm=1 e=42.67mJ n=371 k=1 us=83286
+TX seq=5532 arm=1 e=42.79mJ n=381 k=2 us=83220
+TX seq=5533 arm=1 e=42.51mJ n=371 k=3 us=83272
+TX seq=5534 arm=1 e=42.65mJ n=381 k=4 us=83219
+TX seq=5535 arm=1 e=42.53mJ n=371 k=5 us=83287
+TX seq=5536 arm=1 e=42.68mJ n=381 k=6 us=83219
+TX seq=5537 arm=1 e=42.52mJ n=371 k=7 us=83286
+TX seq=5538 arm=1 e=42.64mJ n=381 k=8 us=83219
+TX seq=5539 arm=1 e=42.56mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5540 arm=2 e=46.25mJ n=381 k=0 us=83211
+TX seq=5541 arm=2 e=46.33mJ n=371 k=1 us=83286
+TX seq=5542 arm=2 e=46.44mJ n=381 k=2 us=83221
+TX seq=5543 arm=2 e=46.32mJ n=371 k=3 us=83287
+TX seq=5544 arm=2 e=46.41mJ n=381 k=4 us=83221
+TX seq=5545 arm=2 e=46.30mJ n=371 k=5 us=83272
+TX seq=5546 arm=2 e=46.42mJ n=381 k=6 us=83219
+TX seq=5547 arm=2 e=46.22mJ n=371 k=7 us=83286
+TX seq=5548 arm=2 e=46.30mJ n=381 k=8 us=83219
+TX seq=5549 arm=2 e=46.22mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5550 arm=4 e=80.74mJ n=494 k=0 us=107773
+TX seq=5551 arm=4 e=80.84mJ n=494 k=1 us=107804
+TX seq=5552 arm=4 e=80.71mJ n=494 k=2 us=107804
+TX seq=5553 arm=4 e=80.64mJ n=494 k=3 us=107804
+TX seq=5554 arm=4 e=80.86mJ n=494 k=4 us=107804
+TX seq=5555 arm=4 e=80.80mJ n=494 k=5 us=107804
+TX seq=5556 arm=4 e=80.69mJ n=494 k=6 us=107804
+TX seq=5557 arm=4 e=80.64mJ n=494 k=7 us=107804
+TX seq=5558 arm=4 e=80.76mJ n=494 k=8 us=107804
+TX seq=5559 arm=4 e=80.81mJ n=494 k=9 us=107804
+ACK_TERIMA n=7 penanda=5550
+REWARD pdr=0.70 e_rata=80.75mJ e_norm=1.000 r=-0.300 rssi=-108
+UPD,t=0,arm=4,r=-0.300000
+TX seq=5560 arm=3 e=59.61mJ n=457 k=0 us=99749
+TX seq=5561 arm=3 e=59.50mJ n=444 k=1 us=99589
+TX seq=5562 arm=3 e=59.70mJ n=457 k=2 us=99742
+TX seq=5563 arm=3 e=59.35mJ n=444 k=3 us=99590
+TX seq=5564 arm=3 e=59.62mJ n=457 k=4 us=99741
+TX seq=5565 arm=3 e=59.51mJ n=444 k=5 us=99590
+TX seq=5566 arm=3 e=59.77mJ n=457 k=6 us=99741
+TX seq=5567 arm=3 e=59.49mJ n=444 k=7 us=99589
+TX seq=5568 arm=3 e=59.71mJ n=457 k=8 us=99740
+TX seq=5569 arm=3 e=59.41mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=140 urutan=1,3,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5570 arm=1 e=42.68mJ n=381 k=0 us=83226
+TX seq=5571 arm=1 e=42.59mJ n=371 k=1 us=83286
+TX seq=5572 arm=1 e=42.72mJ n=381 k=2 us=83220
+TX seq=5573 arm=1 e=42.58mJ n=371 k=3 us=83286
+TX seq=5574 arm=1 e=42.77mJ n=381 k=4 us=83221
+TX seq=5575 arm=1 e=42.62mJ n=371 k=5 us=83286
+TX seq=5576 arm=1 e=42.75mJ n=381 k=6 us=83220
+TX seq=5577 arm=1 e=42.62mJ n=371 k=7 us=83286
+TX seq=5578 arm=1 e=42.74mJ n=381 k=8 us=83222
+TX seq=5579 arm=1 e=42.57mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5580 arm=3 e=59.76mJ n=457 k=0 us=99742
+TX seq=5581 arm=3 e=59.41mJ n=444 k=1 us=99589
+TX seq=5582 arm=3 e=59.71mJ n=457 k=2 us=99742
+TX seq=5583 arm=3 e=59.53mJ n=444 k=3 us=99590
+TX seq=5584 arm=3 e=59.74mJ n=457 k=4 us=99741
+TX seq=5585 arm=3 e=59.47mJ n=444 k=5 us=99590
+TX seq=5586 arm=3 e=59.70mJ n=457 k=6 us=99740
+TX seq=5587 arm=3 e=59.43mJ n=444 k=7 us=99590
+TX seq=5588 arm=3 e=59.65mJ n=457 k=8 us=99740
+TX seq=5589 arm=3 e=59.48mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5590 arm=4 e=80.72mJ n=494 k=0 us=107792
+TX seq=5591 arm=4 e=80.76mJ n=494 k=1 us=107804
+TX seq=5592 arm=4 e=80.78mJ n=494 k=2 us=107804
+TX seq=5593 arm=4 e=80.82mJ n=494 k=3 us=107804
+TX seq=5594 arm=4 e=80.79mJ n=494 k=4 us=107804
+TX seq=5595 arm=4 e=80.74mJ n=494 k=5 us=107804
+TX seq=5596 arm=4 e=80.76mJ n=494 k=6 us=107804
+TX seq=5597 arm=4 e=80.81mJ n=494 k=7 us=107804
+TX seq=5598 arm=4 e=80.79mJ n=494 k=8 us=107804
+TX seq=5599 arm=4 e=80.74mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=5600 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5600 arm=2 e=46.26mJ n=381 k=0 us=83326
+TX seq=5601 arm=2 e=46.12mJ n=371 k=1 us=83278
+TX seq=5602 arm=2 e=46.21mJ n=381 k=2 us=83221
+TX seq=5603 arm=2 e=46.08mJ n=371 k=3 us=83286
+TX seq=5604 arm=2 e=46.24mJ n=381 k=4 us=83219
+TX seq=5605 arm=2 e=46.15mJ n=371 k=5 us=83286
+TX seq=5606 arm=2 e=46.27mJ n=381 k=6 us=83219
+TX seq=5607 arm=2 e=46.16mJ n=371 k=7 us=83286
+TX seq=5608 arm=2 e=46.29mJ n=381 k=8 us=83219
+TX seq=5609 arm=2 e=46.16mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=141 urutan=3,2,1,4
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5610 arm=3 e=59.57mJ n=457 k=0 us=99744
+TX seq=5611 arm=3 e=59.35mJ n=444 k=1 us=99590
+TX seq=5612 arm=3 e=59.61mJ n=457 k=2 us=99742
+TX seq=5613 arm=3 e=59.33mJ n=444 k=3 us=99589
+TX seq=5614 arm=3 e=59.59mJ n=457 k=4 us=99741
+TX seq=5615 arm=3 e=59.26mJ n=444 k=5 us=99590
+TX seq=5616 arm=3 e=59.43mJ n=457 k=6 us=99741
+TX seq=5617 arm=3 e=59.26mJ n=444 k=7 us=99589
+TX seq=5618 arm=3 e=59.61mJ n=457 k=8 us=99741
+TX seq=5619 arm=3 e=59.33mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5620 arm=2 e=46.07mJ n=381 k=0 us=83229
+TX seq=5621 arm=2 e=46.20mJ n=371 k=1 us=83286
+TX seq=5622 arm=2 e=46.30mJ n=381 k=2 us=83222
+TX seq=5623 arm=2 e=46.09mJ n=371 k=3 us=83271
+TX seq=5624 arm=2 e=46.19mJ n=381 k=4 us=83219
+TX seq=5625 arm=2 e=46.07mJ n=371 k=5 us=83286
+TX seq=5626 arm=2 e=46.16mJ n=381 k=6 us=83219
+TX seq=5627 arm=2 e=46.13mJ n=371 k=7 us=83287
+TX seq=5628 arm=2 e=46.17mJ n=381 k=8 us=83221
+TX seq=5629 arm=2 e=46.15mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5630 arm=1 e=42.48mJ n=381 k=0 us=83212
+TX seq=5631 arm=1 e=42.51mJ n=371 k=1 us=83286
+TX seq=5632 arm=1 e=42.66mJ n=381 k=2 us=83219
+TX seq=5633 arm=1 e=42.48mJ n=371 k=3 us=83286
+TX seq=5634 arm=1 e=42.59mJ n=381 k=4 us=83219
+TX seq=5635 arm=1 e=42.49mJ n=371 k=5 us=83287
+TX seq=5636 arm=1 e=42.46mJ n=381 k=6 us=83219
+TX seq=5637 arm=1 e=42.33mJ n=371 k=7 us=83286
+TX seq=5638 arm=1 e=42.47mJ n=381 k=8 us=83219
+TX seq=5639 arm=1 e=42.36mJ n=371 k=9 us=83271
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5640 arm=4 e=80.44mJ n=494 k=0 us=107803
+TX seq=5641 arm=4 e=80.68mJ n=494 k=1 us=107804
+TX seq=5642 arm=4 e=80.51mJ n=494 k=2 us=107804
+TX seq=5643 arm=4 e=80.49mJ n=494 k=3 us=107804
+TX seq=5644 arm=4 e=80.64mJ n=494 k=4 us=107804
+TX seq=5645 arm=4 e=80.67mJ n=494 k=5 us=107804
+TX seq=5646 arm=4 e=80.43mJ n=494 k=6 us=107804
+TX seq=5647 arm=4 e=80.47mJ n=494 k=7 us=107804
+TX seq=5648 arm=4 e=80.56mJ n=494 k=8 us=107804
+TX seq=5649 arm=4 e=80.71mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=5640
+REWARD pdr=1.00 e_rata=80.56mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=142 urutan=3,4,1,2
+TX seq=5650 arm=3 e=59.59mJ n=457 k=0 us=99759
+TX seq=5651 arm=3 e=59.33mJ n=444 k=1 us=99585
+TX seq=5652 arm=3 e=59.60mJ n=457 k=2 us=99741
+TX seq=5653 arm=3 e=59.34mJ n=444 k=3 us=99590
+TX seq=5654 arm=3 e=59.55mJ n=457 k=4 us=99742
+TX seq=5655 arm=3 e=59.20mJ n=444 k=5 us=99590
+TX seq=5656 arm=3 e=59.49mJ n=457 k=6 us=99742
+TX seq=5657 arm=3 e=59.20mJ n=444 k=7 us=99590
+TX seq=5658 arm=3 e=59.59mJ n=457 k=8 us=99741
+TX seq=5659 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5660 arm=4 e=80.32mJ n=494 k=0 us=107794
+TX seq=5661 arm=4 e=80.51mJ n=494 k=1 us=107804
+TX seq=5662 arm=4 e=80.48mJ n=494 k=2 us=107804
+TX seq=5663 arm=4 e=80.65mJ n=494 k=3 us=107804
+TX seq=5664 arm=4 e=80.70mJ n=494 k=4 us=107804
+TX seq=5665 arm=4 e=80.41mJ n=494 k=5 us=107804
+TX seq=5666 arm=4 e=80.46mJ n=494 k=6 us=107804
+TX seq=5667 arm=4 e=80.61mJ n=494 k=7 us=107779
+TX seq=5668 arm=4 e=80.68mJ n=494 k=8 us=107804
+TX seq=5669 arm=4 e=80.48mJ n=494 k=9 us=107804
+ACK_TERIMA n=5 penanda=5660
+REWARD pdr=0.50 e_rata=80.53mJ e_norm=1.000 r=-0.500 rssi=-108
+UPD,t=0,arm=4,r=-0.500000
+TX seq=5670 arm=1 e=42.57mJ n=381 k=0 us=83233
+TX seq=5671 arm=1 e=42.34mJ n=371 k=1 us=83286
+TX seq=5672 arm=1 e=42.48mJ n=381 k=2 us=83221
+TX seq=5673 arm=1 e=42.37mJ n=371 k=3 us=83286
+TX seq=5674 arm=1 e=42.49mJ n=381 k=4 us=83219
+TX seq=5675 arm=1 e=42.37mJ n=371 k=5 us=83286
+TX seq=5676 arm=1 e=42.48mJ n=381 k=6 us=83221
+TX seq=5677 arm=1 e=42.41mJ n=371 k=7 us=83287
+TX seq=5678 arm=1 e=42.52mJ n=381 k=8 us=83221
+TX seq=5679 arm=1 e=42.42mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5680 arm=2 e=46.14mJ n=381 k=0 us=83225
+TX seq=5681 arm=2 e=46.19mJ n=371 k=1 us=83287
+TX seq=5682 arm=2 e=46.30mJ n=381 k=2 us=83219
+TX seq=5683 arm=2 e=46.11mJ n=371 k=3 us=83286
+TX seq=5684 arm=2 e=46.19mJ n=381 k=4 us=83219
+TX seq=5685 arm=2 e=46.08mJ n=371 k=5 us=83286
+TX seq=5686 arm=2 e=46.19mJ n=381 k=6 us=83222
+TX seq=5687 arm=2 e=46.04mJ n=371 k=7 us=83286
+TX seq=5688 arm=2 e=46.21mJ n=381 k=8 us=83219
+TX seq=5689 arm=2 e=46.14mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=143 urutan=4,3,2,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5690 arm=4 e=80.43mJ n=494 k=0 us=107793
+TX seq=5691 arm=4 e=80.64mJ n=494 k=1 us=107804
+TX seq=5692 arm=4 e=80.49mJ n=494 k=2 us=107804
+TX seq=5693 arm=4 e=80.60mJ n=494 k=3 us=107804
+TX seq=5694 arm=4 e=80.56mJ n=494 k=4 us=107804
+TX seq=5695 arm=4 e=80.66mJ n=494 k=5 us=107804
+TX seq=5696 arm=4 e=80.48mJ n=494 k=6 us=107804
+TX seq=5697 arm=4 e=80.57mJ n=494 k=7 us=107804
+TX seq=5698 arm=4 e=80.63mJ n=494 k=8 us=107804
+TX seq=5699 arm=4 e=80.69mJ n=494 k=9 us=107804
+ACK_TERIMA n=7 penanda=5690
+REWARD pdr=0.70 e_rata=80.57mJ e_norm=1.000 r=-0.300 rssi=-108
+UPD,t=0,arm=4,r=-0.300000
+TX seq=5700 arm=3 e=59.54mJ n=457 k=0 us=99747
+TX seq=5701 arm=3 e=59.35mJ n=444 k=1 us=99589
+TX seq=5702 arm=3 e=59.59mJ n=457 k=2 us=99743
+TX seq=5703 arm=3 e=59.36mJ n=444 k=3 us=99590
+TX seq=5704 arm=3 e=59.58mJ n=457 k=4 us=99741
+TX seq=5705 arm=3 e=59.21mJ n=444 k=5 us=99589
+TX seq=5706 arm=3 e=59.43mJ n=457 k=6 us=99741
+TX seq=5707 arm=3 e=59.36mJ n=444 k=7 us=99589
+TX seq=5708 arm=3 e=59.64mJ n=457 k=8 us=99742
+TX seq=5709 arm=3 e=59.36mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5710 arm=2 e=46.12mJ n=381 k=0 us=83227
+TX seq=5711 arm=2 e=46.24mJ n=371 k=1 us=83286
+TX seq=5712 arm=2 e=46.30mJ n=381 k=2 us=83221
+TX seq=5713 arm=2 e=46.19mJ n=371 k=3 us=83286
+TX seq=5714 arm=2 e=46.33mJ n=381 k=4 us=83219
+TX seq=5715 arm=2 e=46.04mJ n=371 k=5 us=83287
+TX seq=5716 arm=2 e=46.15mJ n=381 k=6 us=83219
+TX seq=5717 arm=2 e=46.08mJ n=371 k=7 us=83286
+TX seq=5718 arm=2 e=46.16mJ n=381 k=8 us=83219
+TX seq=5719 arm=2 e=46.06mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5720 arm=1 e=42.49mJ n=381 k=0 us=83226
+TX seq=5721 arm=1 e=42.47mJ n=371 k=1 us=83287
+TX seq=5722 arm=1 e=42.61mJ n=381 k=2 us=83222
+TX seq=5723 arm=1 e=42.52mJ n=371 k=3 us=83287
+TX seq=5724 arm=1 e=42.61mJ n=381 k=4 us=83219
+TX seq=5725 arm=1 e=42.50mJ n=371 k=5 us=83286
+TX seq=5726 arm=1 e=42.54mJ n=381 k=6 us=83219
+TX seq=5727 arm=1 e=42.36mJ n=371 k=7 us=83286
+TX seq=5728 arm=1 e=42.46mJ n=381 k=8 us=83219
+TX seq=5729 arm=1 e=42.34mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=144 urutan=2,4,1,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=5730 arm=2 e=46.16mJ n=381 k=0 us=83212
+TX seq=5731 arm=2 e=46.15mJ n=371 k=1 us=83286
+TX seq=5732 arm=2 e=46.25mJ n=381 k=2 us=83219
+TX seq=5733 arm=2 e=46.19mJ n=371 k=3 us=83286
+TX seq=5734 arm=2 e=46.27mJ n=381 k=4 us=83219
+TX seq=5735 arm=2 e=46.21mJ n=371 k=5 us=83287
+TX seq=5736 arm=2 e=46.31mJ n=381 k=6 us=83219
+TX seq=5737 arm=2 e=46.14mJ n=371 k=7 us=83286
+TX seq=5738 arm=2 e=46.21mJ n=381 k=8 us=83219
+TX seq=5739 arm=2 e=46.18mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5740 arm=4 e=80.50mJ n=494 k=0 us=107785
+TX seq=5741 arm=4 e=80.57mJ n=494 k=1 us=107779
+TX seq=5742 arm=4 e=80.72mJ n=494 k=2 us=107804
+TX seq=5743 arm=4 e=80.41mJ n=494 k=3 us=107804
+TX seq=5744 arm=4 e=80.46mJ n=494 k=4 us=107804
+TX seq=5745 arm=4 e=80.69mJ n=494 k=5 us=107804
+TX seq=5746 arm=4 e=80.57mJ n=494 k=6 us=107804
+TX seq=5747 arm=4 e=80.41mJ n=494 k=7 us=107804
+TX seq=5748 arm=4 e=80.45mJ n=494 k=8 us=107779
+TX seq=5749 arm=4 e=80.63mJ n=494 k=9 us=107804
+ACK_TERIMA n=5 penanda=5740
+REWARD pdr=0.50 e_rata=80.54mJ e_norm=1.000 r=-0.500 rssi=-108
+UPD,t=0,arm=4,r=-0.500000
+TX seq=5750 arm=1 e=42.53mJ n=381 k=0 us=83225
+TX seq=5751 arm=1 e=42.46mJ n=371 k=1 us=83286
+TX seq=5752 arm=1 e=42.61mJ n=381 k=2 us=83219
+TX seq=5753 arm=1 e=42.51mJ n=371 k=3 us=83286
+TX seq=5754 arm=1 e=42.55mJ n=381 k=4 us=83219
+TX seq=5755 arm=1 e=42.46mJ n=371 k=5 us=83287
+TX seq=5756 arm=1 e=42.63mJ n=381 k=6 us=83219
+TX seq=5757 arm=1 e=42.37mJ n=371 k=7 us=83286
+TX seq=5758 arm=1 e=42.48mJ n=381 k=8 us=83219
+TX seq=5759 arm=1 e=42.37mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5760 arm=3 e=59.46mJ n=457 k=0 us=99739
+TX seq=5761 arm=3 e=59.22mJ n=444 k=1 us=99589
+TX seq=5762 arm=3 e=59.50mJ n=457 k=2 us=99741
+TX seq=5763 arm=3 e=59.20mJ n=444 k=3 us=99590
+TX seq=5764 arm=3 e=59.58mJ n=457 k=4 us=99741
+TX seq=5765 arm=3 e=59.39mJ n=444 k=5 us=99589
+TX seq=5766 arm=3 e=59.62mJ n=457 k=6 us=99740
+TX seq=5767 arm=3 e=59.27mJ n=444 k=7 us=99590
+TX seq=5768 arm=3 e=59.43mJ n=457 k=8 us=99741
+TX seq=5769 arm=3 e=59.23mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=145 urutan=3,1,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5770 arm=3 e=59.54mJ n=457 k=0 us=99744
+TX seq=5771 arm=3 e=59.20mJ n=444 k=1 us=99590
+TX seq=5772 arm=3 e=59.56mJ n=457 k=2 us=99741
+TX seq=5773 arm=3 e=59.32mJ n=444 k=3 us=99589
+TX seq=5774 arm=3 e=59.57mJ n=457 k=4 us=99741
+TX seq=5775 arm=3 e=59.26mJ n=444 k=5 us=99589
+TX seq=5776 arm=3 e=59.52mJ n=457 k=6 us=99742
+TX seq=5777 arm=3 e=59.22mJ n=444 k=7 us=99590
+TX seq=5778 arm=3 e=59.44mJ n=457 k=8 us=99741
+TX seq=5779 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5780 arm=1 e=42.54mJ n=381 k=0 us=83213
+TX seq=5781 arm=1 e=42.37mJ n=371 k=1 us=83286
+TX seq=5782 arm=1 e=42.53mJ n=381 k=2 us=83221
+TX seq=5783 arm=1 e=42.38mJ n=371 k=3 us=83286
+TX seq=5784 arm=1 e=42.51mJ n=381 k=4 us=83219
+TX seq=5785 arm=1 e=42.40mJ n=371 k=5 us=83286
+TX seq=5786 arm=1 e=42.56mJ n=381 k=6 us=83220
+TX seq=5787 arm=1 e=42.43mJ n=371 k=7 us=83286
+TX seq=5788 arm=1 e=42.53mJ n=381 k=8 us=83219
+TX seq=5789 arm=1 e=42.47mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5790 arm=4 e=80.17mJ n=494 k=0 us=107790
+TX seq=5791 arm=4 e=80.53mJ n=494 k=1 us=107804
+TX seq=5792 arm=4 e=80.59mJ n=494 k=2 us=107804
+TX seq=5793 arm=4 e=80.61mJ n=494 k=3 us=107804
+TX seq=5794 arm=4 e=80.58mJ n=494 k=4 us=107804
+TX seq=5795 arm=4 e=80.51mJ n=494 k=5 us=107804
+TX seq=5796 arm=4 e=80.56mJ n=494 k=6 us=107805
+TX seq=5797 arm=4 e=80.67mJ n=494 k=7 us=107804
+TX seq=5798 arm=4 e=80.65mJ n=494 k=8 us=107804
+TX seq=5799 arm=4 e=80.53mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=5790
+REWARD pdr=1.00 e_rata=80.54mJ e_norm=1.000 r=0.000 rssi=-109
+UPD,t=0,arm=4,r=0.000000
+TX seq=5800 arm=2 e=46.17mJ n=381 k=0 us=83217
+TX seq=5801 arm=2 e=46.12mJ n=371 k=1 us=83287
+TX seq=5802 arm=2 e=46.26mJ n=381 k=2 us=83221
+TX seq=5803 arm=2 e=46.13mJ n=371 k=3 us=83287
+TX seq=5804 arm=2 e=46.24mJ n=381 k=4 us=83221
+TX seq=5805 arm=2 e=46.21mJ n=371 k=5 us=83286
+TX seq=5806 arm=2 e=46.27mJ n=381 k=6 us=83219
+TX seq=5807 arm=2 e=46.19mJ n=371 k=7 us=83286
+TX seq=5808 arm=2 e=46.26mJ n=381 k=8 us=83221
+TX seq=5809 arm=2 e=46.18mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=146 urutan=2,1,4,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5810 arm=2 e=46.23mJ n=381 k=0 us=83212
+TX seq=5811 arm=2 e=46.11mJ n=371 k=1 us=83286
+TX seq=5812 arm=2 e=46.19mJ n=381 k=2 us=83219
+TX seq=5813 arm=2 e=46.10mJ n=371 k=3 us=83286
+TX seq=5814 arm=2 e=46.20mJ n=381 k=4 us=83219
+TX seq=5815 arm=2 e=46.13mJ n=371 k=5 us=83287
+TX seq=5816 arm=2 e=46.23mJ n=381 k=6 us=83219
+TX seq=5817 arm=2 e=46.13mJ n=371 k=7 us=83287
+TX seq=5818 arm=2 e=46.25mJ n=381 k=8 us=83219
+TX seq=5819 arm=2 e=46.21mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5820 arm=1 e=42.53mJ n=381 k=0 us=83226
+TX seq=5821 arm=1 e=42.40mJ n=371 k=1 us=83286
+TX seq=5822 arm=1 e=42.54mJ n=381 k=2 us=83219
+TX seq=5823 arm=1 e=42.34mJ n=371 k=3 us=83287
+TX seq=5824 arm=1 e=42.53mJ n=381 k=4 us=83219
+TX seq=5825 arm=1 e=42.39mJ n=371 k=5 us=83286
+TX seq=5826 arm=1 e=42.55mJ n=381 k=6 us=83219
+TX seq=5827 arm=1 e=42.43mJ n=371 k=7 us=83271
+TX seq=5828 arm=1 e=42.57mJ n=381 k=8 us=83220
+TX seq=5829 arm=1 e=42.46mJ n=371 k=9 us=83271
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5830 arm=4 e=80.48mJ n=494 k=0 us=107787
+TX seq=5831 arm=4 e=80.52mJ n=494 k=1 us=107804
+TX seq=5832 arm=4 e=80.60mJ n=494 k=2 us=107804
+TX seq=5833 arm=4 e=80.67mJ n=494 k=3 us=107804
+TX seq=5834 arm=4 e=80.46mJ n=494 k=4 us=107804
+TX seq=5835 arm=4 e=80.43mJ n=494 k=5 us=107804
+TX seq=5836 arm=4 e=80.57mJ n=494 k=6 us=107804
+TX seq=5837 arm=4 e=80.63mJ n=494 k=7 us=107804
+TX seq=5838 arm=4 e=80.36mJ n=494 k=8 us=107804
+TX seq=5839 arm=4 e=80.49mJ n=494 k=9 us=107804
+ACK_TERIMA n=8 penanda=5830
+REWARD pdr=0.80 e_rata=80.52mJ e_norm=1.000 r=-0.200 rssi=-109
+UPD,t=0,arm=4,r=-0.200000
+TX seq=5840 arm=3 e=59.48mJ n=457 k=0 us=99750
+TX seq=5841 arm=3 e=59.23mJ n=444 k=1 us=99589
+TX seq=5842 arm=3 e=59.48mJ n=457 k=2 us=99741
+TX seq=5843 arm=3 e=59.31mJ n=444 k=3 us=99590
+TX seq=5844 arm=3 e=59.63mJ n=457 k=4 us=99742
+TX seq=5845 arm=3 e=59.34mJ n=444 k=5 us=99589
+TX seq=5846 arm=3 e=59.55mJ n=457 k=6 us=99742
+TX seq=5847 arm=3 e=59.26mJ n=444 k=7 us=99589
+TX seq=5848 arm=3 e=59.50mJ n=457 k=8 us=99742
+TX seq=5849 arm=3 e=59.20mJ n=444 k=9 us=99589
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=147 urutan=4,2,3,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5850 arm=4 e=80.58mJ n=494 k=0 us=107800
+TX seq=5851 arm=4 e=80.64mJ n=494 k=1 us=107804
+TX seq=5852 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=5853 arm=4 e=80.51mJ n=494 k=3 us=107804
+TX seq=5854 arm=4 e=80.56mJ n=494 k=4 us=107804
+TX seq=5855 arm=4 e=80.69mJ n=494 k=5 us=107804
+TX seq=5856 arm=4 e=80.63mJ n=494 k=6 us=107804
+TX seq=5857 arm=4 e=80.52mJ n=494 k=7 us=107804
+TX seq=5858 arm=4 e=80.52mJ n=494 k=8 us=107804
+TX seq=5859 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=5850
+REWARD pdr=0.90 e_rata=80.60mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=5860 arm=2 e=46.18mJ n=381 k=0 us=83229
+TX seq=5861 arm=2 e=46.07mJ n=371 k=1 us=83286
+TX seq=5862 arm=2 e=46.21mJ n=381 k=2 us=83219
+TX seq=5863 arm=2 e=46.11mJ n=371 k=3 us=83286
+TX seq=5864 arm=2 e=46.23mJ n=381 k=4 us=83221
+TX seq=5865 arm=2 e=46.11mJ n=371 k=5 us=83286
+TX seq=5866 arm=2 e=46.24mJ n=381 k=6 us=83219
+TX seq=5867 arm=2 e=46.19mJ n=371 k=7 us=83287
+TX seq=5868 arm=2 e=46.23mJ n=381 k=8 us=83220
+TX seq=5869 arm=2 e=46.16mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5870 arm=3 e=59.54mJ n=457 k=0 us=99744
+TX seq=5871 arm=3 e=59.33mJ n=444 k=1 us=99589
+TX seq=5872 arm=3 e=59.65mJ n=457 k=2 us=99742
+TX seq=5873 arm=3 e=59.37mJ n=444 k=3 us=99591
+TX seq=5874 arm=3 e=59.50mJ n=457 k=4 us=99742
+TX seq=5875 arm=3 e=59.27mJ n=444 k=5 us=99589
+TX seq=5876 arm=3 e=59.54mJ n=457 k=6 us=99742
+TX seq=5877 arm=3 e=59.21mJ n=444 k=7 us=99590
+TX seq=5878 arm=3 e=59.52mJ n=457 k=8 us=99742
+TX seq=5879 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=5880 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5880 arm=1 e=42.58mJ n=381 k=0 us=83327
+TX seq=5881 arm=1 e=42.48mJ n=371 k=1 us=83281
+TX seq=5882 arm=1 e=42.63mJ n=381 k=2 us=83220
+TX seq=5883 arm=1 e=42.51mJ n=371 k=3 us=83289
+TX seq=5884 arm=1 e=42.66mJ n=381 k=4 us=83220
+TX seq=5885 arm=1 e=42.50mJ n=371 k=5 us=83289
+TX seq=5886 arm=1 e=42.64mJ n=381 k=6 us=83222
+TX seq=5887 arm=1 e=42.52mJ n=371 k=7 us=83289
+TX seq=5888 arm=1 e=42.62mJ n=381 k=8 us=83222
+TX seq=5889 arm=1 e=42.53mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=148 urutan=4,3,2,1
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5890 arm=4 e=80.57mJ n=494 k=0 us=107789
+TX seq=5891 arm=4 e=80.70mJ n=494 k=1 us=107805
+TX seq=5892 arm=4 e=80.76mJ n=494 k=2 us=107805
+TX seq=5893 arm=4 e=80.55mJ n=494 k=3 us=107805
+TX seq=5894 arm=4 e=80.58mJ n=494 k=4 us=107805
+TX seq=5895 arm=4 e=80.68mJ n=494 k=5 us=107805
+TX seq=5896 arm=4 e=80.82mJ n=494 k=6 us=107805
+TX seq=5897 arm=4 e=80.53mJ n=494 k=7 us=107805
+TX seq=5898 arm=4 e=80.50mJ n=494 k=8 us=107804
+TX seq=5899 arm=4 e=80.72mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=5890
+REWARD pdr=0.80 e_rata=80.64mJ e_norm=1.000 r=-0.200 rssi=-108
+UPD,t=0,arm=4,r=-0.200000
+TX seq=5900 arm=3 e=59.56mJ n=457 k=0 us=99751
+TX seq=5901 arm=3 e=59.33mJ n=444 k=1 us=99590
+TX seq=5902 arm=3 e=59.48mJ n=457 k=2 us=99741
+TX seq=5903 arm=3 e=59.31mJ n=444 k=3 us=99590
+TX seq=5904 arm=3 e=59.58mJ n=457 k=4 us=99742
+TX seq=5905 arm=3 e=59.35mJ n=444 k=5 us=99590
+TX seq=5906 arm=3 e=59.67mJ n=457 k=6 us=99742
+TX seq=5907 arm=3 e=59.44mJ n=444 k=7 us=99590
+TX seq=5908 arm=3 e=59.64mJ n=457 k=8 us=99741
+TX seq=5909 arm=3 e=59.35mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5910 arm=2 e=46.28mJ n=381 k=0 us=83215
+TX seq=5911 arm=2 e=46.19mJ n=371 k=1 us=83286
+TX seq=5912 arm=2 e=46.26mJ n=381 k=2 us=83220
+TX seq=5913 arm=2 e=46.23mJ n=371 k=3 us=83289
+TX seq=5914 arm=2 e=46.38mJ n=381 k=4 us=83220
+TX seq=5915 arm=2 e=46.24mJ n=371 k=5 us=83289
+TX seq=5916 arm=2 e=46.36mJ n=381 k=6 us=83220
+TX seq=5917 arm=2 e=46.24mJ n=371 k=7 us=83289
+TX seq=5918 arm=2 e=46.31mJ n=381 k=8 us=83222
+TX seq=5919 arm=2 e=46.26mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5920 arm=1 e=42.57mJ n=381 k=0 us=83226
+TX seq=5921 arm=1 e=42.48mJ n=371 k=1 us=83289
+TX seq=5922 arm=1 e=42.60mJ n=381 k=2 us=83222
+TX seq=5923 arm=1 e=42.50mJ n=371 k=3 us=83289
+TX seq=5924 arm=1 e=42.63mJ n=381 k=4 us=83222
+TX seq=5925 arm=1 e=42.53mJ n=371 k=5 us=83286
+TX seq=5926 arm=1 e=42.65mJ n=381 k=6 us=83220
+TX seq=5927 arm=1 e=42.56mJ n=371 k=7 us=83277
+TX seq=5928 arm=1 e=42.65mJ n=381 k=8 us=83220
+TX seq=5929 arm=1 e=42.50mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=149 urutan=2,3,1,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5930 arm=2 e=46.26mJ n=381 k=0 us=83226
+TX seq=5931 arm=2 e=46.11mJ n=371 k=1 us=83289
+TX seq=5932 arm=2 e=46.30mJ n=381 k=2 us=83220
+TX seq=5933 arm=2 e=46.19mJ n=371 k=3 us=83289
+TX seq=5934 arm=2 e=46.32mJ n=381 k=4 us=83222
+TX seq=5935 arm=2 e=46.21mJ n=371 k=5 us=83286
+TX seq=5936 arm=2 e=46.30mJ n=381 k=6 us=83220
+TX seq=5937 arm=2 e=46.20mJ n=371 k=7 us=83289
+TX seq=5938 arm=2 e=46.36mJ n=381 k=8 us=83222
+TX seq=5939 arm=2 e=46.24mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5940 arm=3 e=59.66mJ n=457 k=0 us=99744
+TX seq=5941 arm=3 e=59.27mJ n=444 k=1 us=99590
+TX seq=5942 arm=3 e=59.64mJ n=457 k=2 us=99741
+TX seq=5943 arm=3 e=59.45mJ n=444 k=3 us=99590
+TX seq=5944 arm=3 e=59.68mJ n=457 k=4 us=99742
+TX seq=5945 arm=3 e=59.32mJ n=444 k=5 us=99590
+TX seq=5946 arm=3 e=59.55mJ n=457 k=6 us=99742
+TX seq=5947 arm=3 e=59.35mJ n=444 k=7 us=99590
+TX seq=5948 arm=3 e=59.56mJ n=457 k=8 us=99742
+TX seq=5949 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5950 arm=1 e=42.60mJ n=381 k=0 us=83234
+TX seq=5951 arm=1 e=42.43mJ n=371 k=1 us=83289
+TX seq=5952 arm=1 e=42.55mJ n=381 k=2 us=83220
+TX seq=5953 arm=1 e=42.45mJ n=371 k=3 us=83289
+TX seq=5954 arm=1 e=42.57mJ n=381 k=4 us=83222
+TX seq=5955 arm=1 e=42.46mJ n=371 k=5 us=83286
+TX seq=5956 arm=1 e=42.60mJ n=381 k=6 us=83220
+TX seq=5957 arm=1 e=42.46mJ n=371 k=7 us=83277
+TX seq=5958 arm=1 e=42.62mJ n=381 k=8 us=83220
+TX seq=5959 arm=1 e=42.51mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-107 t=0
+TX seq=5960 arm=4 e=80.28mJ n=494 k=0 us=107774
+TX seq=5961 arm=4 e=80.60mJ n=494 k=1 us=107805
+TX seq=5962 arm=4 e=80.67mJ n=494 k=2 us=107804
+TX seq=5963 arm=4 e=80.72mJ n=494 k=3 us=107805
+TX seq=5964 arm=4 e=80.76mJ n=494 k=4 us=107805
+TX seq=5965 arm=4 e=80.56mJ n=494 k=5 us=107805
+TX seq=5966 arm=4 e=80.62mJ n=494 k=6 us=107805
+TX seq=5967 arm=4 e=80.78mJ n=494 k=7 us=107804
+TX seq=5968 arm=4 e=80.51mJ n=494 k=8 us=107805
+TX seq=5969 arm=4 e=80.53mJ n=494 k=9 us=107805
+ACK_TERIMA n=7 penanda=5960
+REWARD pdr=0.70 e_rata=80.60mJ e_norm=1.000 r=-0.300 rssi=-108
+UPD,t=0,arm=4,r=-0.300000
+SWEEP_PUTARAN p=150 urutan=4,1,2,3
+TX seq=5970 arm=4 e=80.71mJ n=494 k=0 us=107791
+TX seq=5971 arm=4 e=80.74mJ n=494 k=1 us=107801
+TX seq=5972 arm=4 e=80.48mJ n=494 k=2 us=107804
+TX seq=5973 arm=4 e=80.53mJ n=494 k=3 us=107805
+TX seq=5974 arm=4 e=80.76mJ n=494 k=4 us=107805
+TX seq=5975 arm=4 e=80.68mJ n=494 k=5 us=107805
+TX seq=5976 arm=4 e=80.48mJ n=494 k=6 us=107805
+TX seq=5977 arm=4 e=80.64mJ n=494 k=7 us=107805
+TX seq=5978 arm=4 e=80.72mJ n=494 k=8 us=107805
+TX seq=5979 arm=4 e=80.62mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=5970
+REWARD pdr=0.80 e_rata=80.63mJ e_norm=1.000 r=-0.200 rssi=-109
+UPD,t=0,arm=4,r=-0.200000
+TX seq=5980 arm=1 e=42.59mJ n=381 k=0 us=83222
+TX seq=5981 arm=1 e=42.51mJ n=371 k=1 us=83289
+TX seq=5982 arm=1 e=42.62mJ n=381 k=2 us=83220
+TX seq=5983 arm=1 e=42.54mJ n=371 k=3 us=83289
+TX seq=5984 arm=1 e=42.67mJ n=381 k=4 us=83222
+TX seq=5985 arm=1 e=42.47mJ n=371 k=5 us=83289
+TX seq=5986 arm=1 e=42.67mJ n=381 k=6 us=83220
+TX seq=5987 arm=1 e=42.46mJ n=371 k=7 us=83289
+TX seq=5988 arm=1 e=42.52mJ n=381 k=8 us=83220
+TX seq=5989 arm=1 e=42.47mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=5990 arm=2 e=46.27mJ n=381 k=0 us=83226
+TX seq=5991 arm=2 e=46.21mJ n=371 k=1 us=83289
+TX seq=5992 arm=2 e=46.35mJ n=381 k=2 us=83222
+TX seq=5993 arm=2 e=46.22mJ n=371 k=3 us=83289
+TX seq=5994 arm=2 e=46.37mJ n=381 k=4 us=83222
+TX seq=5995 arm=2 e=46.23mJ n=371 k=5 us=83289
+TX seq=5996 arm=2 e=46.31mJ n=381 k=6 us=83222
+TX seq=5997 arm=2 e=46.21mJ n=371 k=7 us=83289
+TX seq=5998 arm=2 e=46.21mJ n=381 k=8 us=83220
+TX seq=5999 arm=2 e=46.09mJ n=371 k=9 us=83277
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6000 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6000 arm=3 e=59.45mJ n=456 k=0 us=99622
+TX seq=6001 arm=3 e=59.53mJ n=457 k=1 us=99763
+TX seq=6002 arm=3 e=59.23mJ n=444 k=2 us=99589
+TX seq=6003 arm=3 e=59.68mJ n=457 k=3 us=99741
+TX seq=6004 arm=3 e=59.39mJ n=444 k=4 us=99590
+TX seq=6005 arm=3 e=59.61mJ n=457 k=5 us=99742
+TX seq=6006 arm=3 e=59.40mJ n=444 k=6 us=99589
+TX seq=6007 arm=3 e=59.61mJ n=457 k=7 us=99741
+TX seq=6008 arm=3 e=59.26mJ n=444 k=8 us=99584
+TX seq=6009 arm=3 e=59.49mJ n=457 k=9 us=99741
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=151 urutan=3,1,4,2
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6010 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6010 arm=3 e=59.48mJ n=456 k=0 us=99636
+TX seq=6011 arm=3 e=59.54mJ n=457 k=1 us=99763
+TX seq=6012 arm=3 e=59.22mJ n=444 k=2 us=99590
+TX seq=6013 arm=3 e=59.63mJ n=457 k=3 us=99741
+TX seq=6014 arm=3 e=59.40mJ n=444 k=4 us=99590
+TX seq=6015 arm=3 e=59.62mJ n=457 k=5 us=99741
+TX seq=6016 arm=3 e=59.40mJ n=444 k=6 us=99590
+TX seq=6017 arm=3 e=59.56mJ n=457 k=7 us=99741
+TX seq=6018 arm=3 e=59.24mJ n=444 k=8 us=99590
+TX seq=6019 arm=3 e=59.46mJ n=457 k=9 us=99741
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6020 vbatt=4.07V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6020 arm=1 e=42.56mJ n=381 k=0 us=83311
+TX seq=6021 arm=1 e=42.46mJ n=371 k=1 us=83279
+TX seq=6022 arm=1 e=42.56mJ n=381 k=2 us=83220
+TX seq=6023 arm=1 e=42.47mJ n=371 k=3 us=83286
+TX seq=6024 arm=1 e=42.62mJ n=381 k=4 us=83222
+TX seq=6025 arm=1 e=42.45mJ n=371 k=5 us=83278
+TX seq=6026 arm=1 e=42.64mJ n=381 k=6 us=83221
+TX seq=6027 arm=1 e=42.51mJ n=371 k=7 us=83286
+TX seq=6028 arm=1 e=42.60mJ n=381 k=8 us=83222
+TX seq=6029 arm=1 e=42.44mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6030 arm=4 e=80.47mJ n=494 k=0 us=107798
+TX seq=6031 arm=4 e=80.68mJ n=494 k=1 us=107781
+TX seq=6032 arm=4 e=80.60mJ n=494 k=2 us=107804
+TX seq=6033 arm=4 e=80.47mJ n=494 k=3 us=107805
+TX seq=6034 arm=4 e=80.52mJ n=494 k=4 us=107804
+TX seq=6035 arm=4 e=80.74mJ n=494 k=5 us=107804
+TX seq=6036 arm=4 e=80.64mJ n=494 k=6 us=107805
+TX seq=6037 arm=4 e=80.45mJ n=494 k=7 us=107805
+TX seq=6038 arm=4 e=80.62mJ n=494 k=8 us=107804
+TX seq=6039 arm=4 e=80.66mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=6030
+REWARD pdr=1.00 e_rata=80.59mJ e_norm=1.000 r=0.000 rssi=-108
+UPD,t=0,arm=4,r=0.000000
+TX seq=6040 arm=2 e=46.25mJ n=381 k=0 us=83224
+TX seq=6041 arm=2 e=46.25mJ n=371 k=1 us=83286
+TX seq=6042 arm=2 e=46.31mJ n=381 k=2 us=83219
+TX seq=6043 arm=2 e=46.21mJ n=371 k=3 us=83289
+TX seq=6044 arm=2 e=46.20mJ n=381 k=4 us=83220
+TX seq=6045 arm=2 e=46.10mJ n=371 k=5 us=83286
+TX seq=6046 arm=2 e=46.21mJ n=381 k=6 us=83220
+TX seq=6047 arm=2 e=46.12mJ n=371 k=7 us=83287
+TX seq=6048 arm=2 e=46.19mJ n=381 k=8 us=83219
+TX seq=6049 arm=2 e=46.15mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=152 urutan=4,2,1,3
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6050 arm=4 e=80.39mJ n=494 k=0 us=107803
+TX seq=6051 arm=4 e=80.77mJ n=494 k=1 us=107805
+TX seq=6052 arm=4 e=80.59mJ n=494 k=2 us=107805
+TX seq=6053 arm=4 e=80.64mJ n=494 k=3 us=107804
+TX seq=6054 arm=4 e=80.69mJ n=494 k=4 us=107805
+TX seq=6055 arm=4 e=80.49mJ n=494 k=5 us=107804
+TX seq=6056 arm=4 e=80.54mJ n=494 k=6 us=107805
+TX seq=6057 arm=4 e=80.63mJ n=494 k=7 us=107805
+TX seq=6058 arm=4 e=80.66mJ n=494 k=8 us=107804
+TX seq=6059 arm=4 e=80.45mJ n=494 k=9 us=107804
+ACK_TERIMA n=3 penanda=6050
+REWARD pdr=0.30 e_rata=80.58mJ e_norm=1.000 r=-0.700 rssi=-108
+UPD,t=0,arm=4,r=-0.700000
+TX seq=6060 arm=2 e=46.25mJ n=381 k=0 us=83224
+TX seq=6061 arm=2 e=46.14mJ n=371 k=1 us=83289
+TX seq=6062 arm=2 e=46.23mJ n=381 k=2 us=83219
+TX seq=6063 arm=2 e=46.09mJ n=371 k=3 us=83286
+TX seq=6064 arm=2 e=46.24mJ n=381 k=4 us=83222
+TX seq=6065 arm=2 e=46.18mJ n=371 k=5 us=83289
+TX seq=6066 arm=2 e=46.25mJ n=381 k=6 us=83219
+TX seq=6067 arm=2 e=46.20mJ n=371 k=7 us=83287
+TX seq=6068 arm=2 e=46.29mJ n=381 k=8 us=83220
+TX seq=6069 arm=2 e=46.17mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6070 arm=1 e=42.56mJ n=381 k=0 us=83211
+TX seq=6071 arm=1 e=42.44mJ n=371 k=1 us=83289
+TX seq=6072 arm=1 e=42.54mJ n=381 k=2 us=83221
+TX seq=6073 arm=1 e=42.43mJ n=371 k=3 us=83289
+TX seq=6074 arm=1 e=42.55mJ n=381 k=4 us=83221
+TX seq=6075 arm=1 e=42.45mJ n=371 k=5 us=83289
+TX seq=6076 arm=1 e=42.59mJ n=381 k=6 us=83220
+TX seq=6077 arm=1 e=42.47mJ n=371 k=7 us=83287
+TX seq=6078 arm=1 e=42.63mJ n=381 k=8 us=83221
+TX seq=6079 arm=1 e=42.49mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6080 arm=3 e=59.57mJ n=457 k=0 us=99750
+TX seq=6081 arm=3 e=59.42mJ n=444 k=1 us=99591
+TX seq=6082 arm=3 e=59.72mJ n=457 k=2 us=99742
+TX seq=6083 arm=3 e=59.38mJ n=444 k=3 us=99590
+TX seq=6084 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=6085 arm=3 e=59.31mJ n=444 k=5 us=99590
+TX seq=6086 arm=3 e=59.55mJ n=457 k=6 us=99742
+TX seq=6087 arm=3 e=59.23mJ n=444 k=7 us=99590
+TX seq=6088 arm=3 e=59.63mJ n=457 k=8 us=99742
+TX seq=6089 arm=3 e=59.40mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=153 urutan=1,3,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6090 arm=1 e=42.50mJ n=381 k=0 us=83226
+TX seq=6091 arm=1 e=42.47mJ n=371 k=1 us=83287
+TX seq=6092 arm=1 e=42.56mJ n=381 k=2 us=83222
+TX seq=6093 arm=1 e=42.45mJ n=371 k=3 us=83287
+TX seq=6094 arm=1 e=42.56mJ n=381 k=4 us=83220
+TX seq=6095 arm=1 e=42.41mJ n=371 k=5 us=83289
+TX seq=6096 arm=1 e=42.56mJ n=381 k=6 us=83220
+TX seq=6097 arm=1 e=42.44mJ n=371 k=7 us=83289
+TX seq=6098 arm=1 e=42.60mJ n=381 k=8 us=83220
+TX seq=6099 arm=1 e=42.48mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6100 arm=3 e=59.45mJ n=457 k=0 us=99744
+TX seq=6101 arm=3 e=59.41mJ n=444 k=1 us=99584
+TX seq=6102 arm=3 e=59.65mJ n=457 k=2 us=99741
+TX seq=6103 arm=3 e=59.34mJ n=444 k=3 us=99590
+TX seq=6104 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=6105 arm=3 e=59.28mJ n=444 k=5 us=99590
+TX seq=6106 arm=3 e=59.49mJ n=457 k=6 us=99741
+TX seq=6107 arm=3 e=59.25mJ n=444 k=7 us=99590
+TX seq=6108 arm=3 e=59.68mJ n=457 k=8 us=99742
+TX seq=6109 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6110 arm=4 e=80.41mJ n=494 k=0 us=107768
+TX seq=6111 arm=4 e=80.52mJ n=494 k=1 us=107805
+TX seq=6112 arm=4 e=80.65mJ n=494 k=2 us=107804
+TX seq=6113 arm=4 e=80.75mJ n=494 k=3 us=107805
+TX seq=6114 arm=4 e=80.54mJ n=494 k=4 us=107780
+TX seq=6115 arm=4 e=80.47mJ n=494 k=5 us=107780
+TX seq=6116 arm=4 e=80.64mJ n=494 k=6 us=107780
+TX seq=6117 arm=4 e=80.66mJ n=494 k=7 us=107804
+TX seq=6118 arm=4 e=80.53mJ n=494 k=8 us=107804
+TX seq=6119 arm=4 e=80.56mJ n=494 k=9 us=107805
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6120 arm=2 e=46.17mJ n=381 k=0 us=83226
+TX seq=6121 arm=2 e=46.24mJ n=371 k=1 us=83289
+TX seq=6122 arm=2 e=46.31mJ n=381 k=2 us=83221
+TX seq=6123 arm=2 e=46.24mJ n=371 k=3 us=83286
+TX seq=6124 arm=2 e=46.24mJ n=381 k=4 us=83219
+TX seq=6125 arm=2 e=46.12mJ n=371 k=5 us=83289
+TX seq=6126 arm=2 e=46.21mJ n=381 k=6 us=83221
+TX seq=6127 arm=2 e=46.12mJ n=371 k=7 us=83289
+TX seq=6128 arm=2 e=46.24mJ n=381 k=8 us=83220
+TX seq=6129 arm=2 e=46.17mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=154 urutan=1,2,3,4
+CONTACT_WINDOW masuk rssi=-106 t=0
+TX seq=6130 arm=1 e=42.53mJ n=381 k=0 us=83211
+TX seq=6131 arm=1 e=42.56mJ n=371 k=1 us=83289
+TX seq=6132 arm=1 e=42.67mJ n=381 k=2 us=83221
+TX seq=6133 arm=1 e=42.48mJ n=371 k=3 us=83289
+TX seq=6134 arm=1 e=42.57mJ n=381 k=4 us=83219
+TX seq=6135 arm=1 e=42.45mJ n=371 k=5 us=83287
+TX seq=6136 arm=1 e=42.54mJ n=381 k=6 us=83220
+TX seq=6137 arm=1 e=42.46mJ n=371 k=7 us=83287
+TX seq=6138 arm=1 e=42.50mJ n=381 k=8 us=83219
+TX seq=6139 arm=1 e=42.47mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6140 arm=2 e=46.18mJ n=381 k=0 us=83212
+TX seq=6141 arm=2 e=46.21mJ n=371 k=1 us=83286
+TX seq=6142 arm=2 e=46.28mJ n=381 k=2 us=83220
+TX seq=6143 arm=2 e=46.21mJ n=371 k=3 us=83287
+TX seq=6144 arm=2 e=46.22mJ n=381 k=4 us=83220
+TX seq=6145 arm=2 e=46.12mJ n=371 k=5 us=83286
+TX seq=6146 arm=2 e=46.26mJ n=381 k=6 us=83219
+TX seq=6147 arm=2 e=46.09mJ n=371 k=7 us=83287
+TX seq=6148 arm=2 e=46.22mJ n=381 k=8 us=83222
+TX seq=6149 arm=2 e=46.14mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6150 arm=3 e=59.50mJ n=457 k=0 us=99744
+TX seq=6151 arm=3 e=59.36mJ n=444 k=1 us=99590
+TX seq=6152 arm=3 e=59.62mJ n=457 k=2 us=99742
+TX seq=6153 arm=3 e=59.33mJ n=444 k=3 us=99590
+TX seq=6154 arm=3 e=59.47mJ n=457 k=4 us=99742
+TX seq=6155 arm=3 e=59.29mJ n=444 k=5 us=99590
+TX seq=6156 arm=3 e=59.55mJ n=457 k=6 us=99741
+TX seq=6157 arm=3 e=59.34mJ n=444 k=7 us=99590
+TX seq=6158 arm=3 e=59.64mJ n=457 k=8 us=99742
+TX seq=6159 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=6160 arm=4 e=80.42mJ n=494 k=0 us=107801
+TX seq=6161 arm=4 e=80.73mJ n=494 k=1 us=107805
+TX seq=6162 arm=4 e=80.61mJ n=494 k=2 us=107805
+TX seq=6163 arm=4 e=80.68mJ n=494 k=3 us=107805
+TX seq=6164 arm=4 e=80.71mJ n=494 k=4 us=107804
+TX seq=6165 arm=4 e=80.49mJ n=494 k=5 us=107805
+TX seq=6166 arm=4 e=80.49mJ n=494 k=6 us=107805
+TX seq=6167 arm=4 e=80.71mJ n=494 k=7 us=107805
+TX seq=6168 arm=4 e=80.62mJ n=494 k=8 us=107805
+TX seq=6169 arm=4 e=80.51mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=6160
+REWARD pdr=0.90 e_rata=80.60mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+SWEEP_PUTARAN p=155 urutan=3,2,1,4
+TX seq=6170 arm=3 e=59.58mJ n=457 k=0 us=99739
+TX seq=6171 arm=3 e=59.31mJ n=444 k=1 us=99586
+TX seq=6172 arm=3 e=59.53mJ n=457 k=2 us=99742
+TX seq=6173 arm=3 e=59.38mJ n=444 k=3 us=99590
+TX seq=6174 arm=3 e=59.66mJ n=457 k=4 us=99742
+TX seq=6175 arm=3 e=59.39mJ n=444 k=5 us=99590
+TX seq=6176 arm=3 e=59.67mJ n=457 k=6 us=99742
+TX seq=6177 arm=3 e=59.32mJ n=444 k=7 us=99590
+TX seq=6178 arm=3 e=59.52mJ n=457 k=8 us=99742
+TX seq=6179 arm=3 e=59.30mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6180 vbatt=4.07V
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6180 arm=2 e=46.29mJ n=381 k=0 us=83326
+TX seq=6181 arm=2 e=46.14mJ n=371 k=1 us=83281
+TX seq=6182 arm=2 e=46.28mJ n=381 k=2 us=83222
+TX seq=6183 arm=2 e=46.20mJ n=371 k=3 us=83286
+TX seq=6184 arm=2 e=46.32mJ n=381 k=4 us=83220
+TX seq=6185 arm=2 e=46.21mJ n=371 k=5 us=83289
+TX seq=6186 arm=2 e=46.31mJ n=381 k=6 us=83221
+TX seq=6187 arm=2 e=46.17mJ n=371 k=7 us=83286
+TX seq=6188 arm=2 e=46.27mJ n=381 k=8 us=83222
+TX seq=6189 arm=2 e=46.08mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6190 arm=1 e=42.60mJ n=381 k=0 us=83228
+TX seq=6191 arm=1 e=42.47mJ n=371 k=1 us=83287
+TX seq=6192 arm=1 e=42.63mJ n=381 k=2 us=83220
+TX seq=6193 arm=1 e=42.50mJ n=371 k=3 us=83289
+TX seq=6194 arm=1 e=42.66mJ n=381 k=4 us=83220
+TX seq=6195 arm=1 e=42.56mJ n=371 k=5 us=83286
+TX seq=6196 arm=1 e=42.63mJ n=381 k=6 us=83220
+TX seq=6197 arm=1 e=42.51mJ n=371 k=7 us=83289
+TX seq=6198 arm=1 e=42.66mJ n=381 k=8 us=83222
+TX seq=6199 arm=1 e=42.44mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6200 arm=4 e=80.60mJ n=494 k=0 us=107788
+TX seq=6201 arm=4 e=80.71mJ n=494 k=1 us=107804
+TX seq=6202 arm=4 e=80.72mJ n=494 k=2 us=107804
+TX seq=6203 arm=4 e=80.55mJ n=494 k=3 us=107804
+TX seq=6204 arm=4 e=80.69mJ n=494 k=4 us=107805
+TX seq=6205 arm=4 e=80.74mJ n=494 k=5 us=107805
+TX seq=6206 arm=4 e=80.54mJ n=494 k=6 us=107804
+TX seq=6207 arm=4 e=80.49mJ n=494 k=7 us=107804
+TX seq=6208 arm=4 e=80.75mJ n=494 k=8 us=107804
+TX seq=6209 arm=4 e=80.66mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+SWEEP_PUTARAN p=156 urutan=1,3,4,2
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6210 arm=1 e=42.60mJ n=381 k=0 us=83223
+TX seq=6211 arm=1 e=42.47mJ n=371 k=1 us=83286
+TX seq=6212 arm=1 e=42.60mJ n=381 k=2 us=83222
+TX seq=6213 arm=1 e=42.51mJ n=371 k=3 us=83289
+TX seq=6214 arm=1 e=42.65mJ n=381 k=4 us=83220
+TX seq=6215 arm=1 e=42.54mJ n=371 k=5 us=83286
+TX seq=6216 arm=1 e=42.66mJ n=381 k=6 us=83220
+TX seq=6217 arm=1 e=42.53mJ n=371 k=7 us=83286
+TX seq=6218 arm=1 e=42.67mJ n=381 k=8 us=83220
+TX seq=6219 arm=1 e=42.44mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6220 arm=3 e=59.56mJ n=457 k=0 us=99733
+TX seq=6221 arm=3 e=59.25mJ n=444 k=1 us=99590
+TX seq=6222 arm=3 e=59.56mJ n=457 k=2 us=99742
+TX seq=6223 arm=3 e=59.29mJ n=444 k=3 us=99584
+TX seq=6224 arm=3 e=59.60mJ n=457 k=4 us=99741
+TX seq=6225 arm=3 e=59.40mJ n=444 k=5 us=99590
+TX seq=6226 arm=3 e=59.61mJ n=457 k=6 us=99741
+TX seq=6227 arm=3 e=59.41mJ n=444 k=7 us=99590
+TX seq=6228 arm=3 e=59.60mJ n=457 k=8 us=99742
+TX seq=6229 arm=3 e=59.31mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6230 arm=4 e=80.64mJ n=494 k=0 us=107784
+TX seq=6231 arm=4 e=80.66mJ n=494 k=1 us=107805
+TX seq=6232 arm=4 e=80.75mJ n=494 k=2 us=107804
+TX seq=6233 arm=4 e=80.63mJ n=494 k=3 us=107804
+TX seq=6234 arm=4 e=80.69mJ n=494 k=4 us=107805
+TX seq=6235 arm=4 e=80.77mJ n=494 k=5 us=107805
+TX seq=6236 arm=4 e=80.55mJ n=494 k=6 us=107804
+TX seq=6237 arm=4 e=80.53mJ n=494 k=7 us=107804
+TX seq=6238 arm=4 e=80.76mJ n=494 k=8 us=107780
+TX seq=6239 arm=4 e=80.66mJ n=494 k=9 us=107805
+ACK_TERIMA n=3 penanda=6230
+REWARD pdr=0.30 e_rata=80.66mJ e_norm=1.000 r=-0.700 rssi=-107
+UPD,t=0,arm=4,r=-0.700000
+TX seq=6240 arm=2 e=46.22mJ n=381 k=0 us=83258
+TX seq=6241 arm=2 e=46.22mJ n=371 k=1 us=83286
+TX seq=6242 arm=2 e=46.35mJ n=381 k=2 us=83220
+TX seq=6243 arm=2 e=46.27mJ n=371 k=3 us=83287
+TX seq=6244 arm=2 e=46.34mJ n=381 k=4 us=83222
+TX seq=6245 arm=2 e=46.22mJ n=371 k=5 us=83286
+TX seq=6246 arm=2 e=46.20mJ n=381 k=6 us=83220
+TX seq=6247 arm=2 e=46.14mJ n=371 k=7 us=83289
+TX seq=6248 arm=2 e=46.29mJ n=381 k=8 us=83220
+TX seq=6249 arm=2 e=46.10mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=157 urutan=2,1,4,3
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=6250 arm=2 e=46.27mJ n=381 k=0 us=83229
+TX seq=6251 arm=2 e=46.25mJ n=371 k=1 us=83289
+TX seq=6252 arm=2 e=46.36mJ n=381 k=2 us=83222
+TX seq=6253 arm=2 e=46.21mJ n=371 k=3 us=83286
+TX seq=6254 arm=2 e=46.30mJ n=381 k=4 us=83221
+TX seq=6255 arm=2 e=46.13mJ n=371 k=5 us=83286
+TX seq=6256 arm=2 e=46.20mJ n=381 k=6 us=83220
+TX seq=6257 arm=2 e=46.18mJ n=371 k=7 us=83289
+TX seq=6258 arm=2 e=46.23mJ n=381 k=8 us=83221
+TX seq=6259 arm=2 e=46.11mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-114 t=0
+TX seq=6260 arm=1 e=42.53mJ n=381 k=0 us=83235
+TX seq=6261 arm=1 e=42.56mJ n=371 k=1 us=83286
+TX seq=6262 arm=1 e=42.64mJ n=381 k=2 us=83221
+TX seq=6263 arm=1 e=42.52mJ n=371 k=3 us=83286
+TX seq=6264 arm=1 e=42.56mJ n=381 k=4 us=83221
+TX seq=6265 arm=1 e=42.39mJ n=371 k=5 us=83289
+TX seq=6266 arm=1 e=42.55mJ n=381 k=6 us=83220
+TX seq=6267 arm=1 e=42.40mJ n=371 k=7 us=83286
+TX seq=6268 arm=1 e=42.50mJ n=381 k=8 us=83220
+TX seq=6269 arm=1 e=42.48mJ n=371 k=9 us=83290
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6270 arm=4 e=80.33mJ n=494 k=0 us=107789
+TX seq=6271 arm=4 e=80.48mJ n=494 k=1 us=107804
+TX seq=6272 arm=4 e=80.71mJ n=494 k=2 us=107805
+TX seq=6273 arm=4 e=80.74mJ n=494 k=3 us=107805
+TX seq=6274 arm=4 e=80.62mJ n=494 k=4 us=107805
+TX seq=6275 arm=4 e=80.55mJ n=494 k=5 us=107805
+TX seq=6276 arm=4 e=80.68mJ n=494 k=6 us=107804
+TX seq=6277 arm=4 e=80.61mJ n=494 k=7 us=107804
+TX seq=6278 arm=4 e=80.74mJ n=494 k=8 us=107805
+TX seq=6279 arm=4 e=80.54mJ n=494 k=9 us=107804
+ACK_TERIMA n=9 penanda=6270
+REWARD pdr=0.90 e_rata=80.60mJ e_norm=1.000 r=-0.100 rssi=-108
+UPD,t=0,arm=4,r=-0.100000
+TX seq=6280 arm=3 e=59.47mJ n=457 k=0 us=99741
+TX seq=6281 arm=3 e=59.27mJ n=444 k=1 us=99590
+TX seq=6282 arm=3 e=59.58mJ n=457 k=2 us=99742
+TX seq=6283 arm=3 e=59.30mJ n=444 k=3 us=99590
+TX seq=6284 arm=3 e=59.71mJ n=457 k=4 us=99742
+TX seq=6285 arm=3 e=59.37mJ n=444 k=5 us=99590
+TX seq=6286 arm=3 e=59.62mJ n=457 k=6 us=99742
+TX seq=6287 arm=3 e=59.28mJ n=444 k=7 us=99590
+TX seq=6288 arm=3 e=59.50mJ n=457 k=8 us=99741
+TX seq=6289 arm=3 e=59.25mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+SWEEP_PUTARAN p=158 urutan=3,1,2,4
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6290 arm=3 e=59.49mJ n=457 k=0 us=99741
+TX seq=6291 arm=3 e=59.30mJ n=444 k=1 us=99590
+TX seq=6292 arm=3 e=59.59mJ n=457 k=2 us=99742
+TX seq=6293 arm=3 e=59.41mJ n=444 k=3 us=99590
+TX seq=6294 arm=3 e=59.65mJ n=457 k=4 us=99742
+TX seq=6295 arm=3 e=59.37mJ n=444 k=5 us=99590
+TX seq=6296 arm=3 e=59.57mJ n=457 k=6 us=99741
+TX seq=6297 arm=3 e=59.27mJ n=444 k=7 us=99590
+TX seq=6298 arm=3 e=59.49mJ n=457 k=8 us=99742
+TX seq=6299 arm=3 e=59.28mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6300 arm=1 e=42.59mJ n=381 k=0 us=83235
+TX seq=6301 arm=1 e=42.46mJ n=371 k=1 us=83289
+TX seq=6302 arm=1 e=42.61mJ n=381 k=2 us=83220
+TX seq=6303 arm=1 e=42.51mJ n=371 k=3 us=83289
+TX seq=6304 arm=1 e=42.63mJ n=381 k=4 us=83220
+TX seq=6305 arm=1 e=42.54mJ n=371 k=5 us=83286
+TX seq=6306 arm=1 e=42.66mJ n=381 k=6 us=83221
+TX seq=6307 arm=1 e=42.54mJ n=371 k=7 us=83289
+TX seq=6308 arm=1 e=42.59mJ n=381 k=8 us=83220
+TX seq=6309 arm=1 e=42.43mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6310 arm=2 e=46.30mJ n=381 k=0 us=83228
+TX seq=6311 arm=2 e=46.18mJ n=371 k=1 us=83286
+TX seq=6312 arm=2 e=46.35mJ n=381 k=2 us=83220
+TX seq=6313 arm=2 e=46.20mJ n=371 k=3 us=83286
+TX seq=6314 arm=2 e=46.34mJ n=381 k=4 us=83220
+TX seq=6315 arm=2 e=46.24mJ n=371 k=5 us=83286
+TX seq=6316 arm=2 e=46.32mJ n=381 k=6 us=83221
+TX seq=6317 arm=2 e=46.18mJ n=371 k=7 us=83286
+TX seq=6318 arm=2 e=46.21mJ n=381 k=8 us=83220
+TX seq=6319 arm=2 e=46.10mJ n=371 k=9 us=83286
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+CONTACT_WINDOW masuk rssi=-113 t=0
+TX seq=6320 arm=4 e=80.54mJ n=494 k=0 us=107803
+TX seq=6321 arm=4 e=80.79mJ n=494 k=1 us=107805
+TX seq=6322 arm=4 e=80.50mJ n=494 k=2 us=107805
+TX seq=6323 arm=4 e=80.55mJ n=494 k=3 us=107805
+TX seq=6324 arm=4 e=80.76mJ n=494 k=4 us=107804
+TX seq=6325 arm=4 e=80.65mJ n=494 k=5 us=107804
+TX seq=6326 arm=4 e=80.57mJ n=494 k=6 us=107804
+TX seq=6327 arm=4 e=80.63mJ n=494 k=7 us=107804
+TX seq=6328 arm=4 e=80.66mJ n=494 k=8 us=107805
+TX seq=6329 arm=4 e=80.76mJ n=494 k=9 us=107804
+ACK_TERIMA n=1 penanda=6320
+REWARD pdr=0.10 e_rata=80.64mJ e_norm=1.000 r=-0.900 rssi=-108
+UPD,t=0,arm=4,r=-0.900000
+SWEEP_PUTARAN p=159 urutan=3,1,4,2
+TX seq=6330 arm=3 e=59.55mJ n=457 k=0 us=99740
+TX seq=6331 arm=3 e=59.45mJ n=444 k=1 us=99587
+TX seq=6332 arm=3 e=59.68mJ n=457 k=2 us=99741
+TX seq=6333 arm=3 e=59.35mJ n=444 k=3 us=99590
+TX seq=6334 arm=3 e=59.55mJ n=457 k=4 us=99742
+TX seq=6335 arm=3 e=59.29mJ n=444 k=5 us=99590
+TX seq=6336 arm=3 e=59.51mJ n=457 k=6 us=99742
+TX seq=6337 arm=3 e=59.43mJ n=444 k=7 us=99590
+TX seq=6338 arm=3 e=59.68mJ n=457 k=8 us=99741
+TX seq=6339 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6340 vbatt=4.07V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=6340 vbatt=4.08V
+CONTACT_WINDOW masuk rssi=-106 t=0
+TX seq=6340 arm=1 e=42.56mJ n=381 k=0 us=83324
+TX seq=6341 arm=1 e=42.45mJ n=371 k=1 us=83280
+TX seq=6342 arm=1 e=42.59mJ n=381 k=2 us=83222
+TX seq=6343 arm=1 e=42.51mJ n=371 k=3 us=83290
+TX seq=6344 arm=1 e=42.61mJ n=381 k=4 us=83222
+TX seq=6345 arm=1 e=42.50mJ n=371 k=5 us=83288
+TX seq=6346 arm=1 e=42.61mJ n=381 k=6 us=83222
+TX seq=6347 arm=1 e=42.45mJ n=371 k=7 us=83288
+TX seq=6348 arm=1 e=42.66mJ n=381 k=8 us=83222
+TX seq=6349 arm=1 e=42.39mJ n=371 k=9 us=83288
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+# rekam selesai 2026-12-06 19:09:46 baris=4148

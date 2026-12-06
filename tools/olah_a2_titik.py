@@ -73,7 +73,8 @@ def baca_node(berkas):
 def olah(nama, jarak, f_gw, f_node, rng):
     data, ack_pen = baca_gateway(f_gw)
     kep, beacon = baca_node(f_node)
-    s_maks = max([d["seq"] for d in data] + list(ack_pen)) if (data or ack_pen) else -1
+    # gateway tanpa DATA dan ACK sama sekali: tidak ada batas seq, semua keputusan node dipakai
+    s_maks = max([d["seq"] for d in data] + list(ack_pen)) if (data or ack_pen) else float("inf")
     dipakai = [k for k in kep if k["tx"] and min(s for s, _ in k["tx"]) <= s_maks]
     dibuang = len(kep) - len(dipakai)
     hasil = dict(nama=nama, jarak=jarak, gateway=f_gw, node=f_node, keputusan=len(dipakai), dibuang=dibuang)
@@ -138,7 +139,11 @@ def olah(nama, jarak, f_gw, f_node, rng):
     hasil["ci_selisih"] = ci
     setara = [a for a, c in ci.items() if c and c[0] <= 0 <= c[1]]
     hasil["arm_setara"] = setara
-    hasil["kelas"] = "KUAT" if (terbaik == 1 or 1 in setara) else "LEMAH"
+    if all(d == 0 for d, _ in pdr.values()):
+        # tidak ada paket satu arm pun yang sampai: semua reward -1, arm terbaik tidak terdefinisi
+        hasil["kelas"] = "TIDAK TERSAMBUNG (uplink nol di semua arm)"
+    else:
+        hasil["kelas"] = "KUAT" if (terbaik == 1 or 1 in setara) else "LEMAH"
 
     hasil["beacon"] = dict(n=len(beacon), med=st.median(beacon) if beacon else None,
                            min=min(beacon) if beacon else None, maks=max(beacon) if beacon else None)
@@ -163,7 +168,9 @@ def tulis(h, L):
         p = "%d/%d (%.1f %%)" % (d, n, 100.0 * d / n) if n else "-"
         rs = "%.1f" % h["rssi_med"][a] if h["rssi_med"][a] is not None else "-"
         sn = "%.1f" % h["snr_med"][a] if h["snr_med"][a] is not None else "-"
-        if a == h["arm_terbaik"]:
+        if h["kelas"].startswith("TIDAK"):
+            c = "-"
+        elif a == h["arm_terbaik"]:
             c = "ARM TERBAIK"
         elif h["ci_selisih"].get(a):
             lo, hi, nb = h["ci_selisih"][a]
@@ -172,9 +179,12 @@ def tulis(h, L):
             c = "-"
         L.append("  %d | %d | %s | %s | %s | %s | %s" % (a, h["n_keputusan_arm"][a],
                                                         "%.3f" % r if r is not None else "-", p, rs, sn, c))
-    L.append("  KELAS A.2: %s (arm terbaik %d%s)" % (h["kelas"], h["arm_terbaik"],
-                                                    ", setara: " + ",".join(map(str, h["arm_setara"]))
-                                                    if h["arm_setara"] else ""))
+    if h["kelas"].startswith("TIDAK"):
+        L.append("  KELAS A.2: %s" % h["kelas"])
+    else:
+        L.append("  KELAS A.2: %s (arm terbaik %d%s)" % (h["kelas"], h["arm_terbaik"],
+                                                        ", setara: " + ",".join(map(str, h["arm_setara"]))
+                                                        if h["arm_setara"] else ""))
     L.append("")
 
 
@@ -184,9 +194,9 @@ def ambang(hasil, L):
     if 150.0 in p and 180.0 in p:
         x0, x1 = math.log10(150), math.log10(180)
         y = p[150.0] + (p[180.0] - p[150.0]) * (math.log10(167) - x0) / (x1 - x0)
-        det = math.floor(y)
+        det = math.ceil(y)   # SOP: ambang deteksi >= median 167 m, jadi dibulatkan ke atas
         L.append("  beacon med 150 m %.1f, 180 m %.1f -> 167 m %.2f dBm" % (p[150.0], p[180.0], y))
-        L.append("  ambang deteksi %d dBm (dibulatkan ke bawah), ambang keluar %d dBm" % (det, det - 5))
+        L.append("  ambang deteksi %d dBm (dibulatkan ke atas, syarat >= median 167 m), ambang keluar %d dBm" % (det, det - 5))
     else:
         L.append("  belum dapat dihitung: perlu titik sah 150 m dan 180 m (tersedia: %s)" %
                  ", ".join("%g m" % k for k in sorted(p)))

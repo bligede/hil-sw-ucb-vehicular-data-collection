@@ -1,0 +1,5 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-06 19:25:19 port=COM11
+# id_window=T45_150_HAL_1 diterima, berlaku pada siklus berikutnya
+# id_window=T45_150_HAL_1 berlaku
+# rekam dihentikan 2026-12-06 19:43:18: 0 DATA dan 0 ACK sejak 19:25:19. Pemantau laptop N 19:42: keputusan 19 (semua ACK timeout), masuk window 20, beacon -113 dBm. Uplink tidak tersambung di semua arm; beacon terdengar. Halangan: tembok pagar beton, bangunan kafe, pepohonan.

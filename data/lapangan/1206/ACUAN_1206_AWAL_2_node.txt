@@ -1,0 +1,2 @@
+# rekam mulai 2026-12-06 18:01:46 port=COM5
+# rekam selesai 2026-12-06 18:06:47 baris=0

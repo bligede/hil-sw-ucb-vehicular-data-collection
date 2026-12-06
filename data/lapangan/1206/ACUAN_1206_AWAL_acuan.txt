@@ -1,0 +1,25 @@
+BLOK ACUAN  data/lapangan/1206/ACUAN_1206_AWAL_gateway.csv
+Node: , mode , ambang deteksi/keluar 
+Durasi DATA 397 s, keputusan 0 (ACK timeout 0)
+vbatt awal 4.19 V, akhir 4.18 V, min 4.17 V
+Paket hilang 0 dari 15 (0.00 %), sumber log node (seq 0..603)
+  per arm: Arm 1 0/9, Arm 2 0/6, Arm 3 0/0, Arm 4 0/0
+
+Arm | n DATA | RSSI uplink med (min..maks) | SNR med | E med mJ (dev thd 21 Nov) | reward rata | PDR ACK rata
+1 | 153 | -80.0 (-92..-75) | 10.5 | 41.79 (-1.53 %) << | - | -
+2 | 150 | -76.0 (-83..-71) | 11.0 | 45.45 (-1.68 %) << | - | -
+3 | 151 | -72.0 (-80..-66) | 11.8 | - | - | -
+4 | 150 | -67.0 (-78..-61) | 12.0 | - | - | -
+Cek energi +-1 % terhadap acuan 21 Nov: TIDAK LULUS pada Arm 1, 2
+
+Pembanding hari pertama: data/lapangan/1205/ACUAN_1205_AWAL_S2
+  geser uplink Arm 1: -6.0 dB
+  geser uplink Arm 2: -5.0 dB
+  geser uplink Arm 3: -6.0 dB
+  geser uplink Arm 4: -6.0 dB
+STATUS: SESI DITANDAI (butir 13)
+  - RSSI uplink Arm 1 bergeser -6.0 dB dari hari pertama
+  - RSSI uplink Arm 2 bergeser -5.0 dB dari hari pertama
+  - RSSI uplink Arm 3 bergeser -6.0 dB dari hari pertama
+  - RSSI uplink Arm 4 bergeser -6.0 dB dari hari pertama
+  - RSSI downlink tidak dapat dibandingkan: log node blok ini tidak ada
