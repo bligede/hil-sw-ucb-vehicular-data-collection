@@ -1,0 +1,26 @@
+Biner ambang hasil Tahap 4.5, dibangun 6 Des 2026 dari commit d33e825 (env sweep_kuat, swucb_kuat, sweep_lemah,
+swucb_lemah di node/platformio.ini). Usulan B5 bagian 3 (dua ambang), menunggu persetujuan Pembimbing I.
+1b6e872c9fff71311f39aaa4ae40108a24b83c3254f1d6d4cc5c76b27d51767a  node-1.3-sweep_kuat_d33e825_firmware.bin
+af9117b17c853b630df0caa791c719ffcb2fda47f66d46bc92e2f4f7c774ad84  node-1.3-swucb_kuat_d33e825_firmware.bin
+4a265d52b8498d2ccc00e6a168b28ce4d692f89563acda5e176426d39db00b03  node-1.3-sweep_lemah_d33e825_firmware.bin
+a6ae7bb7d5d142a3a58d60ac6a88e5f287e8327c783c1563dfdfa0e33bfe9074  node-1.3-swucb_lemah_d33e825_firmware.bin
+
+Isi: env sweep dan esp32dev (biner node-1.3-sweep_73ee956 dan node-1.3-swucb_73ee956) ditambah konstanta ambang
+lewat jalur #ifndef yang sama dengan env sweep_kal45:
+- kuat:  -DRSSI_DETECT=-103 -DRSSI_EXIT=-108 (beacon median 60 m, interpolasi log jarak 50-100 m)
+- lemah: -DRSSI_DETECT=-111 -DRSSI_EXIT=-116 (beacon median 167 m, interpolasi log jarak 150-180 m, SOP Bagian 7)
+Sumber: data/lapangan/A2_KLASIFIKASI_TAHAP45.txt. Kode sumber node tidak berubah sejak 73ee956; params.h tidak diubah.
+
+Pemeriksaan pada hari yang sama:
+- Ukuran sama dengan biner pasangannya: sweep_* 320832 byte (= sweep_73ee956), swucb_* 320784 byte (= swucb_73ee956).
+- Perbandingan byte terhadap arsip 73ee956: 76-78 byte berbeda, yaitu 32 byte di 0xb0 (sidik SHA-256 ELF pada
+  deskriptor aplikasi), 14 byte string tanggal/jam kompilasi inti Arduino (0x14a2 sweep, 0x140e swucb), konstanta
+  ambang 4 + 1 + 1 byte (sweep 0x21bc6, 0x22162, 0x223f1; swucb 0x21b7e, 0x221aa, 0x2248d), dan 33 byte di akhir
+  (checksum dan SHA-256 biner).
+- Bangun ulang env sweep tanpa perubahan hari ini memberi 47c015d3..., bukan 34632003... seperti arsip 3 Des.
+  Bedanya hanya string tanggal kompilasi (Arduino core "Software Info"), jadi pembanding hash tetap biner arsip.
+- Banner tetap "node-1.3-sweep" atau "node-1.3-swucb" dan "(DEFAULT - belum dikalibrasi)", karena RSSI_TERKALIBRASI
+  sengaja tidak diubah (mengubahnya menggeser tata letak biner). Pembedanya baris "RSSI detect=... exit=...".
+
+Belum dilakukan (menunggu persetujuan B5 dan Wahyu, langkah perangkat keras): write_flash ke node, verify_flash,
+uji meja 10 menit dengan replay indeks.
