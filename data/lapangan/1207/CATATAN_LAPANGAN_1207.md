@@ -50,3 +50,5 @@ Lama kontak per lintasan 22-77 s; pada 5-9 km/jam itu sekitar 60-110 m panjang z
 - Kecepatan 5 km/jam sulit dijaga dengan motor bermesin; usulan lapangan: motor didorong dengan mesin mati.
 
 Tegangan sel node sesudah sakelar dimatikan (multimeter, sekitar 17:55): 4,103 V.
+
+Posisi node: node.gpx (GPS HP diam di samping node 17:46:48-17:53:18, saat ACUAN_1207_AKHIR; 391 titik, sebaran 5 m; median -8.79358265, 115.1723633). Kolom desc di berkas tertulis "Gateway" karena salah beri nama (keterangan Wahyu); HP berada di node. Berkas GPX tidak diubah.
