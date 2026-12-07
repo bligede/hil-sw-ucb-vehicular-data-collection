@@ -1,0 +1,32 @@
+ZONA KONTAK DARI GPS  gateway data/lapangan/1207/K05_SWP_1207_2_gateway.csv
+  GPX data/lapangan/1207/K05.gpx: 4181 titik, 16:28:31 s/d 17:39:31 (UTC+8)
+  jam gateway -> jam PC: selisih terkecil dari 21 kontak (sebaran 1.5 s)
+  sumbu jalan: ujung putar balik s = -162 m dan 155 m (panjang 316 m), lateral median 4.6 m
+  titik node: koordinat node (s = 30 m); taksiran dari puncak RSSI s = 38 m (selisih 8 m)
+
+  Kontak | arah | lama s | keputusan (ACK) | R masuk m | R keluar m | panjang zona m | kec. km/jam | RSSI puncak
+  1 | turun | 44 | 8 | 38 | 59 | 97 | 7.9 | -62
+  2 | naik | 66 | 12 | 49 | 57 | 107 | 5.8 | -74
+  3 | turun | 58 | 9 | 41 | 71 | 113 | 7.0 | -74
+  4 | naik | 61 | 11 | 53 | 63 | 116 | 6.8 | -75
+  5 | turun | 65 | 11 | 42 | 80 | 122 | 6.8 | -68
+  6 | naik | 56 | 10 | 49 | 61 | 110 | 7.1 | -74
+  7 | turun | 22 | 4 | 47 | -11 | 36 | 5.8 | -66
+  8 | naik | 59 | 10 | 63 | 53 | 115 | 7.1 | -72
+  9 | turun | 77 | 14 | 60 | 81 | 141 | 6.6 | -68
+  10 | naik | 44 | 8 | 61 | 22 | 84 | 6.8 | -80
+  11 | turun | 39 | 7 | 44 | 34 | 78 | 7.3 | -67
+  12 | naik | 66 | 12 | 55 | 61 | 116 | 6.3 | -75
+  13 | turun | 62 | 11 | 49 | 74 | 123 | 7.2 | -72
+  14 | naik | 56 | 10 | 67 | 29 | 96 | 6.2 | -81
+  15 | turun | 61 | 11 | 51 | 73 | 124 | 7.3 | -65
+  16 | naik | 56 | 10 | 62 | 45 | 107 | 6.9 | -77
+  17 | turun | 67 | 12 | 50 | 79 | 129 | 7.0 | -73
+  18 | naik | 56 | 10 | 64 | 52 | 116 | 7.5 | -74
+  19 | turun | 43 | 8 | 52 | 37 | 88 | 7.5 | -63
+  20 | naik | 58 | 10 | 56 | 48 | 104 | 6.5 | -73
+  21 | turun | 44 | 7 | 47 | -11 | 35 | 2.9 | -67
+
+  R masuk (m sebelum node): median 51 (38..67); R keluar (m sesudah node): median 57 (-12..81)
+  panjang zona median 110 m; kecepatan selama kontak median 6.9 km/jam (2.9..7.9)
+  batas masuk (s mutlak, median kontak >= 60 m): arah naik -29 m, arah turun 79 m; tengahnya s = 25 m -> bila zona simetris terhadap node: R deteksi sekitar 54 m per sisi
