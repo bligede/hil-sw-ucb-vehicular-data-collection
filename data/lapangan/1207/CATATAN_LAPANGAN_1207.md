@@ -48,3 +48,5 @@ Lama kontak per lintasan 22-77 s; pada 5-9 km/jam itu sekitar 60-110 m panjang z
 - Dengan laptop jauh, node tetap dalam window di patok 150 m (K05_SWP_1207_1).
 - Laju turun sel di 3 m (mengirim terus) sekitar 0,1 V per jam; selama lintasan K05 sekitar 0,065 V per jam.
 - Kecepatan 5 km/jam sulit dijaga dengan motor bermesin; usulan lapangan: motor didorong dengan mesin mati.
+
+Tegangan sel node sesudah sakelar dimatikan (multimeter, sekitar 17:55): 4,103 V.
