@@ -1,0 +1,24 @@
+BLOK ACUAN  data/lapangan/1208/ACUAN_1208_AKHIR_gateway.csv
+Node: , mode , ambang deteksi/keluar 
+Durasi DATA 318 s, keputusan 64 (ACK timeout 0)
+vbatt awal 4.06 V, akhir 4.06 V, min 4.05 V  << di bawah syarat mulai sesi 4.15 V
+Paket hilang 2 dari 462 (0.43 %), sumber log node (seq 9259..9720)
+  per arm: Arm 1 0/113, Arm 2 1/120, Arm 3 1/119, Arm 4 0/110
+
+Arm | n DATA | RSSI uplink med (min..maks) | SNR med | E med mJ (dev thd 21 Nov) | reward rata | PDR ACK rata
+1 | 113 | -76.0 (-83..-71) | 11.0 | 42.40 (-0.09 %) | 0.473 | 1.00
+2 | 119 | -72.0 (-80..-68) | 11.5 | 45.96 (-0.58 %) | 0.423 | 0.99
+3 | 118 | -69.0 (-74..-63) | 11.8 | 59.04 (-0.59 %) | 0.261 | 0.99
+4 | 110 | -65.0 (-71..-59) | 12.0 | 79.88 (-0.77 %) | 0.008 | 1.00
+RSSI downlink (ACK di node): med -75.0 (-85..-69), n 64
+RSSI beacon saat masuk window: med -85.5, n 2, nilai [-84, -87]
+Cek energi +-1 % terhadap acuan 21 Nov: LULUS
+
+Pembanding hari pertama: data/lapangan/1205/ACUAN_1205_AWAL_S2
+  geser uplink Arm 1: -2.0 dB
+  geser uplink Arm 2: -1.0 dB
+  geser uplink Arm 3: -3.0 dB
+  geser uplink Arm 4: -4.0 dB
+  geser downlink ACK: -1.0 dB
+STATUS: SESI DITANDAI (butir 13)
+  - RSSI uplink Arm 4 bergeser -4.0 dB dari hari pertama

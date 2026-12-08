@@ -1,0 +1,149 @@
+{
+ "gateway": "data/lapangan/1208/ACUAN_1208_AKHIR_gateway.csv",
+ "node": "data/lapangan/1208/ACUAN_1208_AKHIR_node.txt",
+ "peringatan": [],
+ "info_node": {
+  "versi": "",
+  "mode": "",
+  "ambang": ""
+ },
+ "kejadian_gateway": {
+  "GATEWAY_BOOT": 0,
+  "FATAL": 0,
+  "RADIO_REINIT": 0,
+  "TOLAK": 0,
+  "NODE_RESET": 0
+ },
+ "kejadian_node": {
+  "ACK timeout": 0,
+  "BATTERY_GUARD": 0,
+  "RESET AGEN": 0,
+  "rst:": 0,
+  "CONTACT_WINDOW masuk": 2,
+  "timeout_window": 2,
+  "rssi ACK=": 0
+ },
+ "durasi_s": 317.6,
+ "keputusan": 64,
+ "ack_timeout": 0,
+ "sumber_hilang": "log node (seq 9259..9720)",
+ "kirim": 462,
+ "hilang": 2,
+ "hilang_persen": 0.43,
+ "hilang_per_arm": {
+  "1": [
+   0,
+   113
+  ],
+  "2": [
+   1,
+   120
+  ],
+  "3": [
+   1,
+   119
+  ],
+  "4": [
+   0,
+   110
+  ]
+ },
+ "uplink": {
+  "1": {
+   "n": 113,
+   "rssi_med": -76,
+   "rssi_min": -83,
+   "rssi_maks": -71,
+   "snr_med": 11.0
+  },
+  "2": {
+   "n": 119,
+   "rssi_med": -72,
+   "rssi_min": -80,
+   "rssi_maks": -68,
+   "snr_med": 11.5
+  },
+  "3": {
+   "n": 118,
+   "rssi_med": -69.0,
+   "rssi_min": -74,
+   "rssi_maks": -63,
+   "snr_med": 11.8
+  },
+  "4": {
+   "n": 110,
+   "rssi_med": -65.0,
+   "rssi_min": -71,
+   "rssi_maks": -59,
+   "snr_med": 12.0
+  }
+ },
+ "downlink_ack": {
+  "n": 64,
+  "rssi_med": -75.0,
+  "rssi_min": -85,
+  "rssi_maks": -69
+ },
+ "beacon": {
+  "n": 2,
+  "rssi_med": -85.5,
+  "nilai": [
+   -84,
+   -87
+  ]
+ },
+ "energi": {
+  "1": {
+   "n": 161,
+   "med": 42.4,
+   "acuan": 42.44,
+   "dev_persen": -0.09
+  },
+  "2": {
+   "n": 160,
+   "med": 45.96,
+   "acuan": 46.23,
+   "dev_persen": -0.58
+  },
+  "3": {
+   "n": 170,
+   "med": 59.04,
+   "acuan": 59.39,
+   "dev_persen": -0.59
+  },
+  "4": {
+   "n": 153,
+   "med": 79.88,
+   "acuan": 80.5,
+   "dev_persen": -0.77
+  }
+ },
+ "reward": {
+  "1": {
+   "n": 15,
+   "rata": 0.4734,
+   "pdr_rata": 1.0
+  },
+  "2": {
+   "n": 16,
+   "rata": 0.4231,
+   "pdr_rata": 0.9938
+  },
+  "3": {
+   "n": 17,
+   "rata": 0.2606,
+   "pdr_rata": 0.9941
+  },
+  "4": {
+   "n": 16,
+   "rata": 0.0081,
+   "pdr_rata": 1.0
+  }
+ },
+ "vbatt_awal": 4.06,
+ "vbatt_akhir": 4.06,
+ "vbatt_min": 4.05,
+ "ditandai": [
+  "RSSI uplink Arm 4 bergeser -4.0 dB dari hari pertama"
+ ]
+}
