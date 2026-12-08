@@ -46,6 +46,24 @@ Rincian di A2_L05_SWP_1208_1.txt, A2_L15_SWP_1208_1.txt, A2_L30_SWP_1208_1.txt.
   belum diketahui.
 - Energi blok pertama sesudah node dinyalakan tidak lulus (AWAL -0,99..-1,47 %), blok berikutnya lulus. Pola
   sama dengan ACUAN_1207_AWAL_4; ACUAN_1207_AWAL (juga blok pertama) lulus. Sebabnya belum diketahui.
-- Lama kontak L05 111-162 s, L15 37-67 s, L30 10-39 s. Panjang zona dan kecepatan per lintasan dihitung dari GPX
-  (belum disalin).
+- Lama kontak L05 111-162 s, L15 37-67 s, L30 10-39 s.
+
+## Zona dan kecepatan dari GPS (GPS_L05/L15/L30_SWP_1208_1.txt)
+
+GPX dari HP: "20261208-160603 - L05.gpx", "20261208-170326 - L15.gpx", "20261208-180128 - L30.gpx",
+"20261208-190712 - Node.gpx" (HP di node 19:07-19:09, 124 titik; median berselisih 11,4 m dari posisi node 7 Des).
+Posisi node yang dipakai: node.gpx 7 Des (-8.79358265, 115.1723633), titik node sama. GPX L15 memuat detik pecahan;
+tools/olah_lintasan_gps.py diperbaiki agar dapat membacanya.
+
+| Rekaman | Ujung putar balik dari node | Jarak masuk zona, median | Jarak keluar zona, median | Panjang zona, median | Kecepatan selama kontak | Lintasan utuh dalam batas ±20 % |
+|---|---|---|---|---|---|---|
+| L05 | -218 / +218 m | 144 m | 72 m | 208 m | median 5,8 (5,1-6,7) km/jam | 7 dari 10 (6,1; 6,5; 6,7 di atas 6) |
+| L15 | -227 / +217 m | 136 m | 43 m | 185 m | median 14,0 (13,5-15,4) km/jam | 22 dari 22 |
+| L30 | -251 / +221 m | 136 m | 39 m | 177 m | median 28,5 (25,1-31,5) km/jam | 35 dari 35 |
+
+Zona tidak simetris terhadap node: node masuk window sekitar 136-144 m sebelum node dan keluar sekitar 39-72 m
+sesudah node. Sebabnya belum diketahui.
+Menurut SOP 8.5 (lintasan di luar ±20 % target diulang), keputusan L05 dari lintasan dalam batas sekitar 172
+(taksiran dari proporsi ACK gateway 154/218 terhadap 244 keputusan node): kuota L05 belum terpenuhi.
+Kuota L30 juga belum terpenuhi (174 keputusan).
 - Laju turun sel: 4,18 V (15:50) ke 4,06 V (19:05).

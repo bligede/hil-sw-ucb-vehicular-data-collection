@@ -38,7 +38,9 @@ def baca_gpx(berkas):
     titik = []
     for p in akar.iter(ns + "trkpt"):
         w = p.find(ns + "time").text
-        t = dt.datetime.strptime(w.replace("Z", ""), "%Y-%m-%dT%H:%M:%S").replace(tzinfo=dt.timezone.utc)
+        w = w.replace("Z", "")
+        fmt = "%Y-%m-%dT%H:%M:%S.%f" if "." in w else "%Y-%m-%dT%H:%M:%S"   # sebagian GPX memuat detik pecahan
+        t = dt.datetime.strptime(w, fmt).replace(tzinfo=dt.timezone.utc)
         titik.append((t.timestamp(), float(p.get("lat")), float(p.get("lon"))))
     titik.sort()
     return titik

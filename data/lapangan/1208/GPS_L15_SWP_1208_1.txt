@@ -1,0 +1,33 @@
+ZONA KONTAK DARI GPS  gateway data/lapangan/1208/L15_SWP_1208_1_gateway.csv
+  GPX data/lapangan/1208/20261208-170326 - L15.gpx: 2910 titik, 17:03:26 s/d 17:58:45 (UTC+8)
+  jam gateway -> jam PC: selisih terkecil dari 22 kontak (sebaran 1.5 s)
+  sumbu jalan: ujung putar balik s = -242 m dan 202 m (panjang 444 m), lateral median 4.5 m
+  titik node: koordinat node (s = -15 m); taksiran dari puncak RSSI s = -6 m (selisih 9 m)
+
+  Kontak | arah | lama s | keputusan (ACK) | R masuk m | R keluar m | panjang zona m | kec. km/jam | RSSI puncak
+  1 | turun | 53 | 9 | 139 | 61 | 200 | 13.6 | -65
+  2 | naik | 52 | 9 | 127 | 71 | 197 | 13.7 | -77
+  3 | turun | 67 | 10 | 136 | 124 | 260 | 14.0 | -63
+  4 | naik | 50 | 9 | 137 | 50 | 187 | 13.5 | -79
+  5 | turun | 46 | 8 | 151 | 26 | 178 | 13.8 | -73
+  6 | naik | 42 | 8 | 127 | 37 | 164 | 14.0 | -76
+  7 | turun | 50 | 8 | 150 | 42 | 192 | 14.0 | -72
+  8 | naik | 41 | 6 | 113 | 43 | 156 | 13.8 | -81
+  9 | turun | 52 | 8 | 138 | 65 | 203 | 14.0 | -71
+  10 | naik | 43 | 8 | 125 | 39 | 165 | 13.6 | -72
+  11 | turun | 48 | 7 | 174 | 10 | 184 | 13.8 | -65
+  12 | naik | 50 | 9 | 141 | 57 | 198 | 14.2 | -81
+  13 | turun | 42 | 7 | 144 | 16 | 160 | 13.9 | -65
+  14 | naik | 42 | 7 | 135 | 41 | 176 | 15.2 | -84
+  15 | turun | 47 | 7 | 145 | 49 | 194 | 15.0 | -64
+  16 | naik | 48 | 8 | 126 | 68 | 193 | 14.4 | -80
+  17 | turun | 39 | 6 | 141 | 19 | 160 | 14.8 | -63
+  18 | naik | 37 | 6 | 110 | 43 | 153 | 15.0 | -75
+  19 | turun | 39 | 7 | 124 | 28 | 152 | 14.0 | -76
+  20 | naik | 44 | 8 | 126 | 59 | 186 | 15.3 | -73
+  21 | turun | 50 | 9 | 136 | 66 | 202 | 14.6 | -65
+  22 | naik | 39 | 7 | 136 | 30 | 166 | 15.4 | -72
+
+  R masuk (m sebelum node): median 136 (110..174); R keluar (m sesudah node): median 43 (10..124)
+  panjang zona median 185 m; kecepatan selama kontak median 14.0 km/jam (13.5..15.4)
+  batas masuk (s mutlak, median kontak >= 60 m): arah naik -142 m, arah turun 125 m; tengahnya s = -8 m -> bila zona simetris terhadap node: R deteksi sekitar 134 m per sisi

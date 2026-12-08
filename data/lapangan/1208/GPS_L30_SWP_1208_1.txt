@@ -1,0 +1,46 @@
+ZONA KONTAK DARI GPS  gateway data/lapangan/1208/L30_SWP_1208_1_gateway.csv
+  GPX data/lapangan/1208/20261208-180128 - L30.gpx: 2679 titik, 18:01:28 s/d 18:46:33 (UTC+8)
+  jam gateway -> jam PC: selisih terkecil dari 35 kontak (sebaran 1.4 s)
+  sumbu jalan: ujung putar balik s = -248 m dan 224 m (panjang 472 m), lateral median 5.2 m
+  titik node: koordinat node (s = 3 m); taksiran dari puncak RSSI s = 23 m (selisih 20 m)
+
+  Kontak | arah | lama s | keputusan (ACK) | R masuk m | R keluar m | panjang zona m | kec. km/jam | RSSI puncak
+  1 | turun | 39 | 7 | 174 | 115 | 289 | 26.9 | -79
+  2 | naik | 10 | 2 | 70 | 1 | 72 | 25.1 | -78
+  3 | turun | 29 | 5 | 180 | 39 | 219 | 26.9 | -76
+  4 | naik | 33 | 5 | 153 | 102 | 254 | 27.8 | -76
+  5 | turun | 23 | 5 | 133 | 36 | 169 | 26.6 | -71
+  6 | naik | 19 | 3 | 131 | 27 | 158 | 29.3 | -80
+  7 | turun | 25 | 4 | 154 | 33 | 187 | 27.2 | -66
+  8 | naik | 22 | 4 | 131 | 41 | 172 | 27.8 | -81
+  9 | turun | 25 | 4 | 163 | 32 | 195 | 28.4 | -69
+  10 | naik | 18 | 4 | 125 | 25 | 150 | 30.1 | -73
+  11 | turun | 22 | 4 | 142 | 33 | 175 | 29.0 | -73
+  12 | naik | 22 | 4 | 115 | 62 | 177 | 29.5 | -74
+  13 | turun | 23 | 4 | 153 | 16 | 169 | 26.5 | -64
+  14 | naik | 24 | 4 | 126 | 63 | 189 | 28.3 | -79
+  15 | turun | 25 | 4 | 168 | 37 | 205 | 29.1 | -72
+  16 | naik | 20 | 3 | 138 | 21 | 159 | 28.9 | -75
+  17 | turun | 21 | 4 | 139 | 23 | 163 | 28.0 | -75
+  18 | naik | 16 | 3 | 67 | 67 | 134 | 30.1 | -81
+  19 | turun | 15 | 3 | 124 | -4 | 120 | 28.1 | -76
+  20 | naik | 16 | 3 | 96 | 38 | 134 | 29.5 | -81
+  21 | turun | 22 | 4 | 136 | 29 | 165 | 26.6 | -76
+  22 | naik | 21 | 4 | 124 | 46 | 170 | 28.6 | -73
+  23 | turun | 20 | 4 | 146 | -4 | 143 | 25.9 | -68
+  24 | naik | 21 | 4 | 123 | 57 | 180 | 30.8 | -69
+  25 | turun | 26 | 5 | 139 | 63 | 202 | 27.5 | -62
+  26 | naik | 24 | 5 | 118 | 75 | 193 | 29.1 | -72
+  27 | turun | 23 | 4 | 157 | 26 | 183 | 28.6 | -66
+  28 | naik | 19 | 4 | 118 | 43 | 161 | 31.2 | -75
+  29 | turun | 27 | 5 | 156 | 68 | 224 | 29.7 | -67
+  30 | naik | 16 | 3 | 81 | 45 | 127 | 28.5 | -81
+  31 | turun | 23 | 3 | 137 | 43 | 180 | 27.7 | -77
+  32 | naik | 21 | 4 | 135 | 44 | 179 | 30.7 | -74
+  33 | turun | 21 | 4 | 158 | 30 | 188 | 31.5 | -64
+  34 | naik | 27 | 5 | 125 | 80 | 205 | 27.0 | -77
+  35 | turun | 33 | 5 | 150 | 124 | 273 | 29.4 | -71
+
+  R masuk (m sebelum node): median 136 (67..180); R keluar (m sesudah node): median 39 (-4..124)
+  panjang zona median 177 m; kecepatan selama kontak median 28.5 km/jam (25.1..31.5)
+  batas masuk (s mutlak, median kontak >= 60 m): arah naik -121 m, arah turun 154 m; tengahnya s = 17 m -> bila zona simetris terhadap node: R deteksi sekitar 137 m per sisi
