@@ -1,0 +1,20 @@
+BLOK ACUAN  data/lapangan/1208/ACUAN_1208_AKHIR_2_gateway.csv
+Node: -, mode -, ambang deteksi/keluar -
+Durasi DATA 323 s, keputusan 0 (ACK timeout 0)
+vbatt awal 4.06 V, akhir 4.06 V, min 4.04 V  << di bawah syarat mulai sesi 4.15 V
+Paket hilang 0 dari 472 (0.00 %), sumber celah seq gateway (seq 10053..10524)
+
+Arm | n DATA | RSSI uplink med (min..maks) | SNR med | E med mJ (dev thd 21 Nov) | reward rata | PDR ACK rata
+1 | 120 | -73.0 (-83..-71) | 11.5 | - | - | -
+2 | 120 | -70.0 (-78..-67) | 11.8 | - | - | -
+3 | 120 | -66.0 (-74..-64) | 11.8 | - | - | -
+4 | 112 | -59.0 (-66..-57) | 12.0 | - | - | -
+
+Pembanding hari pertama: data/lapangan/1205/ACUAN_1205_AWAL_S2
+  geser uplink Arm 1: +1.0 dB
+  geser uplink Arm 2: +1.0 dB
+  geser uplink Arm 3: +0.0 dB
+  geser uplink Arm 4: +2.0 dB
+PERINGATAN: log node tidak ada atau tanpa baris TX: RSSI downlink, energi, dan arm paket hilang tidak dapat dihitung
+STATUS: SESI DITANDAI (butir 13)
+  - RSSI downlink tidak dapat dibandingkan: log node blok ini tidak ada
