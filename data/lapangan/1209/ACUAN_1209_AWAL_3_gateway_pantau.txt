@@ -1,0 +1,3 @@
+# pantau mulai 2026-12-09 11:12:29
+2026-12-09 11:12:29 kontak 1 mulai (arm 4, RSSI -69 dBm)
+2026-12-09 11:15:05 kontak 2 mulai (arm 3, RSSI -74 dBm)

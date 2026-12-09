@@ -1,0 +1,17 @@
+KLASIFIKASI TITIK TAHAP 4.5 MENURUT A.2  (bootstrap 10000 ulangan, unit contact window, benih 20261205)
+reward = r pada baris UPD log node; ACK timeout = -1
+
+TITIK L05_SWP_1209_1  (jarak 0.0 m)
+  gateway data/lapangan/1209/L05_SWP_1209_1_gateway.csv
+  node    data/lapangan/1209/L05_SWP_1209_1_node.txt
+  keputusan dipakai 58 (dibuang sesudah gateway berhenti: 1), window 8, ACK timeout 7 (gateway sempat mengirim ACK pada 3)
+  RSSI beacon saat masuk window: med -109.0 dBm (min -110, maks -108, n 8)
+  Arm | keputusan | reward rata | PDR uplink | RSSI med | SNR med | selisih terbaik-arm, CI 95 %
+  1 | 15 | -0.078 | 82/150 (54.7 %) | -94.0 | -4.8 | [-0.196, +0.701]  setara
+  2 | 14 | 0.001 | 85/140 (60.7 %) | -94.0 | -4.0 | [-0.142, +0.534]  setara
+  3 | 14 | 0.048 | 121/140 (86.4 %) | -92.0 | -3.8 | ARM TERBAIK
+  4 | 15 | -0.213 | 133/146 (91.1 %) | -90.0 | 1.8 | [+0.047, +0.440]
+  KELAS A.2: KUAT (arm terbaik 3, setara: 1,2)
+
+AMBANG DETEKSI (beacon median 167 m, interpolasi log jarak 150-180 m)
+  belum dapat dihitung: perlu titik sah 150 m dan 180 m (tersedia: 0 m)

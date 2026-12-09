@@ -1,0 +1,2954 @@
+# rekam mulai 2026-12-09 11:50:49 port=COM5
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3238 vbatt=4.13V
+CONTACT_WINDOW masuk rssi=-109 t=0
+TX seq=3238 arm=1 e=42.67mJ n=381 k=0 us=83310
+TX seq=3239 arm=1 e=42.55mJ n=371 k=1 us=83280
+TX seq=3240 arm=1 e=42.72mJ n=381 k=2 us=83220
+TX seq=3241 arm=1 e=42.57mJ n=371 k=3 us=83290
+TX seq=3242 arm=1 e=42.69mJ n=381 k=4 us=83219
+TX seq=3243 arm=1 e=42.49mJ n=371 k=5 us=83277
+TX seq=3244 arm=1 e=42.71mJ n=381 k=6 us=83220
+TX seq=3245 arm=1 e=42.53mJ n=371 k=7 us=83288
+TX seq=3246 arm=1 e=42.71mJ n=381 k=8 us=83219
+TX seq=3247 arm=1 e=42.53mJ n=371 k=9 us=83276
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=82 urutan=2,4,1,3
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3248 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3248 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3248 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3248 vbatt=4.13V
+CONTACT_WINDOW masuk rssi=-108 t=0
+TX seq=3248 arm=2 e=46.28mJ n=381 k=0 us=83327
+TX seq=3249 arm=2 e=46.17mJ n=371 k=1 us=83281
+TX seq=3250 arm=2 e=46.27mJ n=381 k=2 us=83220
+TX seq=3251 arm=2 e=46.20mJ n=371 k=3 us=83286
+TX seq=3252 arm=2 e=46.33mJ n=381 k=4 us=83220
+TX seq=3253 arm=2 e=46.14mJ n=371 k=5 us=83286
+TX seq=3254 arm=2 e=46.25mJ n=381 k=6 us=83219
+TX seq=3255 arm=2 e=46.09mJ n=371 k=7 us=83286
+TX seq=3256 arm=2 e=46.28mJ n=381 k=8 us=83222
+TX seq=3257 arm=2 e=46.23mJ n=371 k=9 us=83289
+ACK_TERIMA n=1 penanda=3248
+REWARD pdr=0.10 e_rata=46.22mJ e_norm=0.574 r=-0.474 rssi=-106
+UPD,t=0,arm=2,r=-0.474185
+TX seq=3258 arm=4 e=80.41mJ n=494 k=0 us=107790
+TX seq=3259 arm=4 e=80.44mJ n=494 k=1 us=107804
+TX seq=3260 arm=4 e=80.56mJ n=494 k=2 us=107804
+TX seq=3261 arm=4 e=80.49mJ n=494 k=3 us=107805
+TX seq=3262 arm=4 e=80.51mJ n=494 k=4 us=107804
+TX seq=3263 arm=4 e=80.54mJ n=494 k=5 us=107804
+TX seq=3264 arm=4 e=80.46mJ n=494 k=6 us=107804
+TX seq=3265 arm=4 e=80.55mJ n=494 k=7 us=107804
+TX seq=3266 arm=4 e=80.59mJ n=494 k=8 us=107805
+TX seq=3267 arm=4 e=80.51mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=3258
+REWARD pdr=1.00 e_rata=80.51mJ e_norm=1.000 r=0.000 rssi=-103
+UPD,t=0,arm=4,r=0.000000
+TX seq=3268 arm=1 e=42.73mJ n=381 k=0 us=83234
+TX seq=3269 arm=1 e=42.58mJ n=371 k=1 us=83289
+TX seq=3270 arm=1 e=42.74mJ n=381 k=2 us=83222
+TX seq=3271 arm=1 e=42.56mJ n=371 k=3 us=83289
+TX seq=3272 arm=1 e=42.77mJ n=381 k=4 us=83220
+TX seq=3273 arm=1 e=42.55mJ n=371 k=5 us=83286
+TX seq=3274 arm=1 e=42.73mJ n=381 k=6 us=83219
+TX seq=3275 arm=1 e=42.61mJ n=371 k=7 us=83289
+TX seq=3276 arm=1 e=42.66mJ n=381 k=8 us=83219
+TX seq=3277 arm=1 e=42.68mJ n=371 k=9 us=83289
+ACK_TERIMA n=6 penanda=3268
+REWARD pdr=0.60 e_rata=42.66mJ e_norm=0.530 r=0.070 rssi=-94
+UPD,t=0,arm=1,r=0.070058
+TX seq=3278 arm=3 e=59.64mJ n=457 k=0 us=99764
+TX seq=3279 arm=3 e=59.38mJ n=444 k=1 us=99590
+TX seq=3280 arm=3 e=59.66mJ n=457 k=2 us=99741
+TX seq=3281 arm=3 e=59.32mJ n=444 k=3 us=99584
+TX seq=3282 arm=3 e=59.60mJ n=457 k=4 us=99742
+TX seq=3283 arm=3 e=59.40mJ n=444 k=5 us=99590
+TX seq=3284 arm=3 e=59.69mJ n=457 k=6 us=99742
+TX seq=3285 arm=3 e=59.41mJ n=444 k=7 us=99590
+TX seq=3286 arm=3 e=59.63mJ n=457 k=8 us=99741
+TX seq=3287 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=3278
+REWARD pdr=1.00 e_rata=59.51mJ e_norm=0.739 r=0.261 rssi=-102
+UPD,t=0,arm=3,r=0.260744
+SWEEP_PUTARAN p=83 urutan=2,1,3,4
+TX seq=3288 arm=2 e=46.31mJ n=381 k=0 us=83236
+TX seq=3289 arm=2 e=46.23mJ n=371 k=1 us=83285
+TX seq=3290 arm=2 e=46.32mJ n=381 k=2 us=83222
+TX seq=3291 arm=2 e=46.20mJ n=371 k=3 us=83289
+TX seq=3292 arm=2 e=46.32mJ n=381 k=4 us=83222
+TX seq=3293 arm=2 e=46.21mJ n=371 k=5 us=83289
+TX seq=3294 arm=2 e=46.31mJ n=381 k=6 us=83222
+TX seq=3295 arm=2 e=46.16mJ n=371 k=7 us=83286
+TX seq=3296 arm=2 e=46.32mJ n=381 k=8 us=83221
+TX seq=3297 arm=2 e=46.26mJ n=371 k=9 us=83289
+ACK_TERIMA n=9 penanda=3288
+REWARD pdr=0.90 e_rata=46.27mJ e_norm=0.575 r=0.325 rssi=-95
+UPD,t=0,arm=2,r=0.325257
+TX seq=3298 arm=1 e=42.74mJ n=381 k=0 us=83219
+TX seq=3299 arm=1 e=42.59mJ n=371 k=1 us=83287
+TX seq=3300 arm=1 e=42.73mJ n=381 k=2 us=83221
+TX seq=3301 arm=1 e=42.62mJ n=371 k=3 us=83289
+TX seq=3302 arm=1 e=42.73mJ n=381 k=4 us=83220
+TX seq=3303 arm=1 e=42.70mJ n=371 k=5 us=83286
+TX seq=3304 arm=1 e=42.75mJ n=381 k=6 us=83222
+TX seq=3305 arm=1 e=42.69mJ n=371 k=7 us=83289
+TX seq=3306 arm=1 e=42.69mJ n=381 k=8 us=83222
+TX seq=3307 arm=1 e=42.61mJ n=371 k=9 us=83289
+ACK_TERIMA n=9 penanda=3298
+REWARD pdr=0.90 e_rata=42.69mJ e_norm=0.530 r=0.370 rssi=-95
+UPD,t=0,arm=1,r=0.369728
+TX seq=3308 arm=3 e=59.61mJ n=457 k=0 us=99746
+TX seq=3309 arm=3 e=59.39mJ n=444 k=1 us=99590
+TX seq=3310 arm=3 e=59.72mJ n=457 k=2 us=99741
+TX seq=3311 arm=3 e=59.49mJ n=444 k=3 us=99590
+TX seq=3312 arm=3 e=59.70mJ n=457 k=4 us=99742
+TX seq=3313 arm=3 e=59.41mJ n=444 k=5 us=99590
+TX seq=3314 arm=3 e=59.71mJ n=457 k=6 us=99742
+TX seq=3315 arm=3 e=59.47mJ n=444 k=7 us=99590
+TX seq=3316 arm=3 e=59.79mJ n=457 k=8 us=99742
+TX seq=3317 arm=3 e=59.50mJ n=444 k=9 us=99590
+ACK_TERIMA n=8 penanda=3308
+REWARD pdr=0.80 e_rata=59.58mJ e_norm=0.740 r=0.060 rssi=-91
+UPD,t=0,arm=3,r=0.059901
+TX seq=3318 arm=4 e=80.47mJ n=494 k=0 us=107780
+TX seq=3319 arm=4 e=80.65mJ n=494 k=1 us=107804
+TX seq=3320 arm=4 e=80.46mJ n=494 k=2 us=107804
+TX seq=3321 arm=4 e=80.58mJ n=494 k=3 us=107805
+TX seq=3322 arm=4 e=80.54mJ n=494 k=4 us=107805
+TX seq=3323 arm=4 e=80.58mJ n=494 k=5 us=107804
+TX seq=3324 arm=4 e=80.67mJ n=494 k=6 us=107805
+TX seq=3325 arm=4 e=80.46mJ n=494 k=7 us=107805
+TX seq=3326 arm=4 e=80.59mJ n=494 k=8 us=107804
+TX seq=3327 arm=4 e=80.54mJ n=494 k=9 us=107779
+ACK_TERIMA n=10 penanda=3318
+REWARD pdr=1.00 e_rata=80.56mJ e_norm=1.000 r=0.000 rssi=-74
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=84 urutan=3,4,2,1
+TX seq=3328 arm=3 e=59.74mJ n=457 k=0 us=99749
+TX seq=3329 arm=3 e=59.46mJ n=444 k=1 us=99586
+TX seq=3330 arm=3 e=59.76mJ n=457 k=2 us=99742
+TX seq=3331 arm=3 e=59.52mJ n=444 k=3 us=99590
+TX seq=3332 arm=3 e=59.66mJ n=457 k=4 us=99742
+TX seq=3333 arm=3 e=59.44mJ n=444 k=5 us=99590
+TX seq=3334 arm=3 e=59.70mJ n=457 k=6 us=99741
+TX seq=3335 arm=3 e=59.48mJ n=444 k=7 us=99590
+TX seq=3336 arm=3 e=59.77mJ n=457 k=8 us=99742
+TX seq=3337 arm=3 e=59.41mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=3328
+REWARD pdr=1.00 e_rata=59.59mJ e_norm=0.740 r=0.260 rssi=-93
+UPD,t=0,arm=3,r=0.259718
+TX seq=3338 arm=4 e=80.43mJ n=494 k=0 us=107788
+TX seq=3339 arm=4 e=80.49mJ n=494 k=1 us=107804
+TX seq=3340 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=3341 arm=4 e=80.56mJ n=494 k=3 us=107804
+TX seq=3342 arm=4 e=80.61mJ n=494 k=4 us=107805
+TX seq=3343 arm=4 e=80.64mJ n=494 k=5 us=107805
+TX seq=3344 arm=4 e=80.58mJ n=494 k=6 us=107804
+TX seq=3345 arm=4 e=80.72mJ n=494 k=7 us=107805
+TX seq=3346 arm=4 e=80.49mJ n=494 k=8 us=107805
+TX seq=3347 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3338
+REWARD pdr=1.00 e_rata=80.58mJ e_norm=1.000 r=0.000 rssi=-98
+UPD,t=0,arm=4,r=0.000000
+TX seq=3348 arm=2 e=46.40mJ n=381 k=0 us=83247
+TX seq=3349 arm=2 e=46.23mJ n=371 k=1 us=83289
+TX seq=3350 arm=2 e=46.38mJ n=381 k=2 us=83219
+TX seq=3351 arm=2 e=46.28mJ n=371 k=3 us=83278
+TX seq=3352 arm=2 e=46.30mJ n=381 k=4 us=83219
+TX seq=3353 arm=2 e=46.26mJ n=371 k=5 us=83286
+TX seq=3354 arm=2 e=46.33mJ n=381 k=6 us=83222
+TX seq=3355 arm=2 e=46.30mJ n=371 k=7 us=83289
+TX seq=3356 arm=2 e=46.47mJ n=381 k=8 us=83222
+TX seq=3357 arm=2 e=46.24mJ n=371 k=9 us=83289
+ACK_TERIMA n=10 penanda=3348
+REWARD pdr=1.00 e_rata=46.32mJ e_norm=0.575 r=0.425 rssi=-98
+UPD,t=0,arm=2,r=0.424596
+TX seq=3358 arm=1 e=42.75mJ n=381 k=0 us=83221
+TX seq=3359 arm=1 e=42.65mJ n=371 k=1 us=83286
+TX seq=3360 arm=1 e=42.78mJ n=381 k=2 us=83222
+TX seq=3361 arm=1 e=42.66mJ n=371 k=3 us=83289
+TX seq=3362 arm=1 e=42.84mJ n=381 k=4 us=83222
+TX seq=3363 arm=1 e=42.67mJ n=371 k=5 us=83289
+TX seq=3364 arm=1 e=42.84mJ n=381 k=6 us=83222
+TX seq=3365 arm=1 e=42.60mJ n=371 k=7 us=83287
+TX seq=3366 arm=1 e=42.81mJ n=381 k=8 us=83220
+TX seq=3367 arm=1 e=42.66mJ n=371 k=9 us=83286
+ACK_TERIMA n=8 penanda=3358
+REWARD pdr=0.80 e_rata=42.73mJ e_norm=0.531 r=0.269 rssi=-101
+UPD,t=0,arm=1,r=0.269234
+SWEEP_PUTARAN p=85 urutan=3,2,1,4
+TX seq=3368 arm=3 e=59.76mJ n=457 k=0 us=99734
+TX seq=3369 arm=3 e=59.49mJ n=444 k=1 us=99586
+TX seq=3370 arm=3 e=59.68mJ n=457 k=2 us=99742
+TX seq=3371 arm=3 e=59.47mJ n=444 k=3 us=99590
+TX seq=3372 arm=3 e=59.70mJ n=457 k=4 us=99742
+TX seq=3373 arm=3 e=59.50mJ n=444 k=5 us=99590
+TX seq=3374 arm=3 e=59.78mJ n=457 k=6 us=99742
+TX seq=3375 arm=3 e=59.44mJ n=444 k=7 us=99590
+TX seq=3376 arm=3 e=59.73mJ n=457 k=8 us=99742
+TX seq=3377 arm=3 e=59.48mJ n=444 k=9 us=99590
+ACK_TERIMA n=9 penanda=3368
+REWARD pdr=0.90 e_rata=59.60mJ e_norm=0.740 r=0.160 rssi=-103
+UPD,t=0,arm=3,r=0.159573
+TX seq=3378 arm=2 e=46.41mJ n=381 k=0 us=83234
+TX seq=3379 arm=2 e=46.25mJ n=371 k=1 us=83278
+TX seq=3380 arm=2 e=46.47mJ n=381 k=2 us=83220
+TX seq=3381 arm=2 e=46.25mJ n=371 k=3 us=83286
+TX seq=3382 arm=2 e=46.45mJ n=381 k=4 us=83222
+TX seq=3383 arm=2 e=46.24mJ n=371 k=5 us=83286
+TX seq=3384 arm=2 e=46.35mJ n=381 k=6 us=83220
+TX seq=3385 arm=2 e=46.28mJ n=371 k=7 us=83289
+TX seq=3386 arm=2 e=46.30mJ n=381 k=8 us=83221
+TX seq=3387 arm=2 e=46.29mJ n=371 k=9 us=83289
+ACK_TERIMA n=4 penanda=3378
+REWARD pdr=0.40 e_rata=46.33mJ e_norm=0.576 r=-0.176 rssi=-104
+UPD,t=0,arm=2,r=-0.175522
+TX seq=3388 arm=1 e=42.80mJ n=381 k=0 us=83217
+TX seq=3389 arm=1 e=42.77mJ n=371 k=1 us=83289
+TX seq=3390 arm=1 e=42.83mJ n=381 k=2 us=83221
+TX seq=3391 arm=1 e=42.73mJ n=371 k=3 us=83286
+TX seq=3392 arm=1 e=42.82mJ n=381 k=4 us=83221
+TX seq=3393 arm=1 e=42.68mJ n=371 k=5 us=83286
+TX seq=3394 arm=1 e=42.82mJ n=381 k=6 us=83221
+TX seq=3395 arm=1 e=42.63mJ n=371 k=7 us=83289
+TX seq=3396 arm=1 e=42.82mJ n=381 k=8 us=83220
+TX seq=3397 arm=1 e=42.63mJ n=371 k=9 us=83285
+ACK_TERIMA n=1 penanda=3388
+REWARD pdr=0.10 e_rata=42.75mJ e_norm=0.531 r=-0.431 rssi=-102
+UPD,t=0,arm=1,r=-0.431099
+TX seq=3398 arm=4 e=80.61mJ n=494 k=0 us=107775
+TX seq=3399 arm=4 e=80.70mJ n=494 k=1 us=107805
+TX seq=3400 arm=4 e=80.62mJ n=494 k=2 us=107780
+TX seq=3401 arm=4 e=80.78mJ n=494 k=3 us=107805
+TX seq=3402 arm=4 e=80.49mJ n=494 k=4 us=107804
+TX seq=3403 arm=4 e=80.65mJ n=494 k=5 us=107805
+TX seq=3404 arm=4 e=80.63mJ n=494 k=6 us=107805
+TX seq=3405 arm=4 e=80.58mJ n=494 k=7 us=107779
+TX seq=3406 arm=4 e=80.68mJ n=494 k=8 us=107804
+TX seq=3407 arm=4 e=80.48mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+SWEEP_PUTARAN p=86 urutan=3,2,1,4
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3408 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3408 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3408 vbatt=4.13V
+CONTACT_WINDOW masuk rssi=-109 t=0
+TX seq=3408 arm=3 e=59.68mJ n=456 k=0 us=99637
+TX seq=3409 arm=3 e=59.77mJ n=457 k=1 us=99763
+TX seq=3410 arm=3 e=59.50mJ n=444 k=2 us=99591
+TX seq=3411 arm=3 e=59.80mJ n=457 k=3 us=99742
+TX seq=3412 arm=3 e=59.57mJ n=444 k=4 us=99590
+TX seq=3413 arm=3 e=59.73mJ n=457 k=5 us=99742
+TX seq=3414 arm=3 e=59.47mJ n=444 k=6 us=99590
+TX seq=3415 arm=3 e=59.69mJ n=457 k=7 us=99742
+TX seq=3416 arm=3 e=59.52mJ n=444 k=8 us=99590
+TX seq=3417 arm=3 e=59.81mJ n=457 k=9 us=99741
+ACK_TERIMA n=9 penanda=3408
+REWARD pdr=0.90 e_rata=59.66mJ e_norm=0.741 r=0.159 rssi=-106
+UPD,t=0,arm=3,r=0.158944
+TX seq=3418 arm=2 e=46.30mJ n=381 k=0 us=83216
+TX seq=3419 arm=2 e=46.27mJ n=371 k=1 us=83289
+TX seq=3420 arm=2 e=46.35mJ n=381 k=2 us=83221
+TX seq=3421 arm=2 e=46.23mJ n=371 k=3 us=83289
+TX seq=3422 arm=2 e=46.38mJ n=381 k=4 us=83221
+TX seq=3423 arm=2 e=46.25mJ n=371 k=5 us=83289
+TX seq=3424 arm=2 e=46.35mJ n=381 k=6 us=83221
+TX seq=3425 arm=2 e=46.29mJ n=371 k=7 us=83289
+TX seq=3426 arm=2 e=46.35mJ n=381 k=8 us=83221
+TX seq=3427 arm=2 e=46.33mJ n=371 k=9 us=83287
+ACK_TERIMA n=2 penanda=3418
+REWARD pdr=0.20 e_rata=46.31mJ e_norm=0.575 r=-0.375 rssi=-107
+UPD,t=0,arm=2,r=-0.375282
+TX seq=3428 arm=1 e=42.76mJ n=381 k=0 us=83225
+TX seq=3429 arm=1 e=42.74mJ n=371 k=1 us=83289
+TX seq=3430 arm=1 e=42.78mJ n=381 k=2 us=83219
+TX seq=3431 arm=1 e=42.69mJ n=371 k=3 us=83287
+TX seq=3432 arm=1 e=42.87mJ n=381 k=4 us=83220
+TX seq=3433 arm=1 e=42.70mJ n=371 k=5 us=83277
+TX seq=3434 arm=1 e=42.91mJ n=381 k=6 us=83219
+TX seq=3435 arm=1 e=42.70mJ n=371 k=7 us=83286
+TX seq=3436 arm=1 e=42.87mJ n=381 k=8 us=83222
+TX seq=3437 arm=1 e=42.79mJ n=371 k=9 us=83287
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3438 vbatt=4.13V
+CONTACT_WINDOW masuk rssi=-108 t=0
+TX seq=3438 arm=4 e=80.59mJ n=494 k=0 us=107898
+TX seq=3439 arm=4 e=80.58mJ n=494 k=1 us=107796
+TX seq=3440 arm=4 e=80.59mJ n=494 k=2 us=107804
+TX seq=3441 arm=4 e=80.55mJ n=494 k=3 us=107804
+TX seq=3442 arm=4 e=80.46mJ n=494 k=4 us=107804
+TX seq=3443 arm=4 e=80.66mJ n=494 k=5 us=107804
+TX seq=3444 arm=4 e=80.47mJ n=494 k=6 us=107804
+TX seq=3445 arm=4 e=80.62mJ n=494 k=7 us=107804
+TX seq=3446 arm=4 e=80.55mJ n=494 k=8 us=107804
+TX seq=3447 arm=4 e=80.66mJ n=494 k=9 us=107804
+ACK_TERIMA n=7 penanda=3438
+REWARD pdr=0.70 e_rata=80.57mJ e_norm=1.000 r=-0.300 rssi=-104
+UPD,t=0,arm=4,r=-0.300000
+SWEEP_PUTARAN p=87 urutan=4,3,1,2
+TX seq=3448 arm=4 e=80.52mJ n=494 k=0 us=107804
+TX seq=3449 arm=4 e=80.58mJ n=494 k=1 us=107800
+TX seq=3450 arm=4 e=80.70mJ n=494 k=2 us=107804
+TX seq=3451 arm=4 e=80.57mJ n=494 k=3 us=107804
+TX seq=3452 arm=4 e=80.64mJ n=494 k=4 us=107804
+TX seq=3453 arm=4 e=80.64mJ n=494 k=5 us=107804
+TX seq=3454 arm=4 e=80.61mJ n=494 k=6 us=107804
+TX seq=3455 arm=4 e=80.63mJ n=494 k=7 us=107804
+TX seq=3456 arm=4 e=80.50mJ n=494 k=8 us=107804
+TX seq=3457 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3448
+REWARD pdr=1.00 e_rata=80.60mJ e_norm=1.000 r=0.000 rssi=-99
+UPD,t=0,arm=4,r=0.000000
+TX seq=3458 arm=3 e=59.77mJ n=457 k=0 us=99749
+TX seq=3459 arm=3 e=59.47mJ n=444 k=1 us=99590
+TX seq=3460 arm=3 e=59.86mJ n=457 k=2 us=99740
+TX seq=3461 arm=3 e=59.56mJ n=444 k=3 us=99589
+TX seq=3462 arm=3 e=59.76mJ n=457 k=4 us=99742
+TX seq=3463 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=3464 arm=3 e=59.73mJ n=457 k=6 us=99741
+TX seq=3465 arm=3 e=59.50mJ n=444 k=7 us=99589
+TX seq=3466 arm=3 e=59.77mJ n=457 k=8 us=99741
+TX seq=3467 arm=3 e=59.51mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=3458
+REWARD pdr=1.00 e_rata=59.63mJ e_norm=0.741 r=0.259 rssi=-102
+UPD,t=0,arm=3,r=0.259217
+TX seq=3468 arm=1 e=42.81mJ n=381 k=0 us=83228
+TX seq=3469 arm=1 e=42.69mJ n=371 k=1 us=83288
+TX seq=3470 arm=1 e=42.83mJ n=381 k=2 us=83220
+TX seq=3471 arm=1 e=42.68mJ n=371 k=3 us=83287
+TX seq=3472 arm=1 e=42.84mJ n=381 k=4 us=83220
+TX seq=3473 arm=1 e=42.77mJ n=371 k=5 us=83286
+TX seq=3474 arm=1 e=42.79mJ n=381 k=6 us=83220
+TX seq=3475 arm=1 e=42.74mJ n=371 k=7 us=83286
+TX seq=3476 arm=1 e=42.72mJ n=381 k=8 us=83222
+TX seq=3477 arm=1 e=42.70mJ n=371 k=9 us=83290
+ACK_TERIMA n=9 penanda=3468
+REWARD pdr=0.90 e_rata=42.76mJ e_norm=0.531 r=0.369 rssi=-99
+UPD,t=0,arm=1,r=0.368836
+TX seq=3478 arm=2 e=46.36mJ n=381 k=0 us=83226
+TX seq=3479 arm=2 e=46.29mJ n=371 k=1 us=83285
+TX seq=3480 arm=2 e=46.38mJ n=381 k=2 us=83222
+TX seq=3481 arm=2 e=46.25mJ n=371 k=3 us=83289
+TX seq=3482 arm=2 e=46.39mJ n=381 k=4 us=83219
+TX seq=3483 arm=2 e=46.23mJ n=371 k=5 us=83286
+TX seq=3484 arm=2 e=46.41mJ n=381 k=6 us=83222
+TX seq=3485 arm=2 e=46.35mJ n=371 k=7 us=83285
+TX seq=3486 arm=2 e=46.32mJ n=381 k=8 us=83222
+TX seq=3487 arm=2 e=46.28mJ n=371 k=9 us=83285
+ACK_TERIMA n=9 penanda=3478
+REWARD pdr=0.90 e_rata=46.32mJ e_norm=0.575 r=0.325 rssi=-102
+UPD,t=0,arm=2,r=0.324537
+SWEEP_PUTARAN p=88 urutan=2,4,1,3
+TX seq=3488 arm=2 e=46.37mJ n=381 k=0 us=83224
+TX seq=3489 arm=2 e=46.31mJ n=371 k=1 us=83282
+TX seq=3490 arm=2 e=46.32mJ n=381 k=2 us=83219
+TX seq=3491 arm=2 e=46.28mJ n=371 k=3 us=83286
+TX seq=3492 arm=2 e=46.44mJ n=381 k=4 us=83220
+TX seq=3493 arm=2 e=46.25mJ n=371 k=5 us=83289
+TX seq=3494 arm=2 e=46.46mJ n=381 k=6 us=83221
+TX seq=3495 arm=2 e=46.33mJ n=371 k=7 us=83287
+TX seq=3496 arm=2 e=46.34mJ n=381 k=8 us=83220
+TX seq=3497 arm=2 e=46.30mJ n=371 k=9 us=83289
+ACK_TERIMA n=8 penanda=3488
+REWARD pdr=0.80 e_rata=46.34mJ e_norm=0.576 r=0.224 rssi=-100
+UPD,t=0,arm=2,r=0.224357
+TX seq=3498 arm=4 e=80.69mJ n=494 k=0 us=107783
+TX seq=3499 arm=4 e=80.62mJ n=494 k=1 us=107804
+TX seq=3500 arm=4 e=80.74mJ n=494 k=2 us=107804
+TX seq=3501 arm=4 e=80.70mJ n=494 k=3 us=107804
+TX seq=3502 arm=4 e=80.62mJ n=494 k=4 us=107804
+TX seq=3503 arm=4 e=80.56mJ n=494 k=5 us=107804
+TX seq=3504 arm=4 e=80.71mJ n=494 k=6 us=107804
+TX seq=3505 arm=4 e=80.63mJ n=494 k=7 us=107804
+TX seq=3506 arm=4 e=80.66mJ n=494 k=8 us=107804
+TX seq=3507 arm=4 e=80.63mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3498
+REWARD pdr=1.00 e_rata=80.66mJ e_norm=1.000 r=0.000 rssi=-101
+UPD,t=0,arm=4,r=0.000000
+TX seq=3508 arm=1 e=42.81mJ n=381 k=0 us=83213
+TX seq=3509 arm=1 e=42.71mJ n=371 k=1 us=83286
+TX seq=3510 arm=1 e=42.89mJ n=381 k=2 us=83221
+TX seq=3511 arm=1 e=42.71mJ n=371 k=3 us=83287
+TX seq=3512 arm=1 e=42.79mJ n=381 k=4 us=83222
+TX seq=3513 arm=1 e=42.75mJ n=371 k=5 us=83287
+TX seq=3514 arm=1 e=42.82mJ n=381 k=6 us=83222
+TX seq=3515 arm=1 e=42.71mJ n=371 k=7 us=83290
+TX seq=3516 arm=1 e=42.81mJ n=381 k=8 us=83220
+TX seq=3517 arm=1 e=42.71mJ n=371 k=9 us=83286
+ACK_TERIMA n=9 penanda=3508
+REWARD pdr=0.90 e_rata=42.77mJ e_norm=0.531 r=0.369 rssi=-94
+UPD,t=0,arm=1,r=0.368706
+TX seq=3518 arm=3 e=59.77mJ n=457 k=0 us=99735
+TX seq=3519 arm=3 e=59.51mJ n=444 k=1 us=99590
+TX seq=3520 arm=3 e=59.75mJ n=457 k=2 us=99742
+TX seq=3521 arm=3 e=59.53mJ n=444 k=3 us=99590
+TX seq=3522 arm=3 e=59.84mJ n=457 k=4 us=99740
+TX seq=3523 arm=3 e=59.62mJ n=444 k=5 us=99590
+TX seq=3524 arm=3 e=59.82mJ n=457 k=6 us=99741
+TX seq=3525 arm=3 e=59.45mJ n=444 k=7 us=99590
+TX seq=3526 arm=3 e=59.75mJ n=457 k=8 us=99742
+TX seq=3527 arm=3 e=59.51mJ n=444 k=9 us=99590
+ACK_TERIMA n=8 penanda=3518
+REWARD pdr=0.80 e_rata=59.65mJ e_norm=0.741 r=0.059 rssi=-93
+UPD,t=0,arm=3,r=0.058948
+SWEEP_PUTARAN p=89 urutan=4,3,2,1
+TX seq=3528 arm=4 e=80.64mJ n=494 k=0 us=107797
+TX seq=3529 arm=4 e=80.66mJ n=494 k=1 us=107800
+TX seq=3530 arm=4 e=80.57mJ n=494 k=2 us=107804
+TX seq=3531 arm=4 e=80.74mJ n=494 k=3 us=107804
+TX seq=3532 arm=4 e=80.58mJ n=494 k=4 us=107804
+TX seq=3533 arm=4 e=80.69mJ n=494 k=5 us=107804
+TX seq=3534 arm=4 e=80.64mJ n=494 k=6 us=107804
+TX seq=3535 arm=4 e=80.70mJ n=494 k=7 us=107804
+TX seq=3536 arm=4 e=80.55mJ n=494 k=8 us=107804
+TX seq=3537 arm=4 e=80.70mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3528
+REWARD pdr=1.00 e_rata=80.65mJ e_norm=1.000 r=0.000 rssi=-96
+UPD,t=0,arm=4,r=0.000000
+TX seq=3538 arm=3 e=59.83mJ n=457 k=0 us=99747
+TX seq=3539 arm=3 e=59.56mJ n=444 k=1 us=99590
+TX seq=3540 arm=3 e=59.82mJ n=457 k=2 us=99743
+TX seq=3541 arm=3 e=59.48mJ n=444 k=3 us=99590
+TX seq=3542 arm=3 e=59.77mJ n=457 k=4 us=99740
+TX seq=3543 arm=3 e=59.53mJ n=444 k=5 us=99605
+TX seq=3544 arm=3 e=59.87mJ n=457 k=6 us=99741
+TX seq=3545 arm=3 e=59.61mJ n=444 k=7 us=99590
+TX seq=3546 arm=3 e=59.81mJ n=457 k=8 us=99742
+TX seq=3547 arm=3 e=59.43mJ n=444 k=9 us=99584
+ACK_TERIMA n=10 penanda=3538
+REWARD pdr=1.00 e_rata=59.67mJ e_norm=0.741 r=0.259 rssi=-84
+UPD,t=0,arm=3,r=0.258736
+TX seq=3548 arm=2 e=46.46mJ n=381 k=0 us=83239
+TX seq=3549 arm=2 e=46.38mJ n=371 k=1 us=83285
+TX seq=3550 arm=2 e=46.42mJ n=381 k=2 us=83220
+TX seq=3551 arm=2 e=46.29mJ n=371 k=3 us=83287
+TX seq=3552 arm=2 e=46.43mJ n=381 k=4 us=83219
+TX seq=3553 arm=2 e=46.27mJ n=371 k=5 us=83288
+TX seq=3554 arm=2 e=46.43mJ n=381 k=6 us=83220
+TX seq=3555 arm=2 e=46.25mJ n=371 k=7 us=83287
+TX seq=3556 arm=2 e=46.42mJ n=381 k=8 us=83221
+TX seq=3557 arm=2 e=46.33mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=3548
+REWARD pdr=1.00 e_rata=46.37mJ e_norm=0.576 r=0.424 rssi=-90
+UPD,t=0,arm=2,r=0.423999
+TX seq=3558 arm=1 e=42.81mJ n=381 k=0 us=83228
+TX seq=3559 arm=1 e=42.78mJ n=371 k=1 us=83288
+TX seq=3560 arm=1 e=42.85mJ n=381 k=2 us=83219
+TX seq=3561 arm=1 e=42.77mJ n=371 k=3 us=83287
+TX seq=3562 arm=1 e=42.92mJ n=381 k=4 us=83222
+TX seq=3563 arm=1 e=42.72mJ n=371 k=5 us=83286
+TX seq=3564 arm=1 e=42.82mJ n=381 k=6 us=83222
+TX seq=3565 arm=1 e=42.70mJ n=371 k=7 us=83286
+TX seq=3566 arm=1 e=42.80mJ n=381 k=8 us=83221
+TX seq=3567 arm=1 e=42.71mJ n=371 k=9 us=83286
+ACK_TERIMA n=9 penanda=3558
+REWARD pdr=0.90 e_rata=42.79mJ e_norm=0.532 r=0.368 rssi=-93
+UPD,t=0,arm=1,r=0.368459
+SWEEP_PUTARAN p=90 urutan=4,1,2,3
+TX seq=3568 arm=4 e=80.75mJ n=494 k=0 us=107791
+TX seq=3569 arm=4 e=80.67mJ n=494 k=1 us=107801
+TX seq=3570 arm=4 e=80.81mJ n=494 k=2 us=107804
+TX seq=3571 arm=4 e=80.61mJ n=494 k=3 us=107804
+TX seq=3572 arm=4 e=80.75mJ n=494 k=4 us=107804
+TX seq=3573 arm=4 e=80.76mJ n=494 k=5 us=107804
+TX seq=3574 arm=4 e=80.73mJ n=494 k=6 us=107804
+TX seq=3575 arm=4 e=80.71mJ n=494 k=7 us=107804
+TX seq=3576 arm=4 e=80.63mJ n=494 k=8 us=107804
+TX seq=3577 arm=4 e=80.80mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3568
+REWARD pdr=1.00 e_rata=80.72mJ e_norm=1.000 r=0.000 rssi=-102
+UPD,t=0,arm=4,r=0.000000
+TX seq=3578 arm=1 e=42.86mJ n=381 k=0 us=83231
+TX seq=3579 arm=1 e=42.77mJ n=371 k=1 us=83286
+TX seq=3580 arm=1 e=42.86mJ n=381 k=2 us=83219
+TX seq=3581 arm=1 e=42.74mJ n=371 k=3 us=83285
+TX seq=3582 arm=1 e=42.88mJ n=381 k=4 us=83222
+TX seq=3583 arm=1 e=42.71mJ n=371 k=5 us=83286
+TX seq=3584 arm=1 e=42.86mJ n=381 k=6 us=83222
+TX seq=3585 arm=1 e=42.69mJ n=371 k=7 us=83287
+TX seq=3586 arm=1 e=42.82mJ n=381 k=8 us=83220
+TX seq=3587 arm=1 e=42.77mJ n=371 k=9 us=83285
+ACK_TERIMA n=2 penanda=3578
+REWARD pdr=0.20 e_rata=42.80mJ e_norm=0.532 r=-0.332 rssi=-104
+UPD,t=0,arm=1,r=-0.331615
+TX seq=3588 arm=2 e=46.45mJ n=381 k=0 us=83204
+TX seq=3589 arm=2 e=46.35mJ n=371 k=1 us=83286
+TX seq=3590 arm=2 e=46.43mJ n=381 k=2 us=83222
+TX seq=3591 arm=2 e=46.33mJ n=371 k=3 us=83286
+TX seq=3592 arm=2 e=46.40mJ n=381 k=4 us=83220
+TX seq=3593 arm=2 e=46.32mJ n=371 k=5 us=83286
+TX seq=3594 arm=2 e=46.41mJ n=381 k=6 us=83222
+TX seq=3595 arm=2 e=46.30mJ n=371 k=7 us=83286
+TX seq=3596 arm=2 e=46.48mJ n=381 k=8 us=83220
+TX seq=3597 arm=2 e=46.24mJ n=371 k=9 us=83286
+ACK_TERIMA n=8 penanda=3588
+REWARD pdr=0.80 e_rata=46.37mJ e_norm=0.576 r=0.224 rssi=-100
+UPD,t=0,arm=2,r=0.223956
+TX seq=3598 arm=3 e=59.81mJ n=457 k=0 us=99736
+TX seq=3599 arm=3 e=59.66mJ n=444 k=1 us=99590
+TX seq=3600 arm=3 e=59.89mJ n=457 k=2 us=99741
+TX seq=3601 arm=3 e=59.59mJ n=444 k=3 us=99590
+TX seq=3602 arm=3 e=59.82mJ n=457 k=4 us=99741
+TX seq=3603 arm=3 e=59.57mJ n=444 k=5 us=99589
+TX seq=3604 arm=3 e=59.83mJ n=457 k=6 us=99742
+TX seq=3605 arm=3 e=59.62mJ n=444 k=7 us=99590
+TX seq=3606 arm=3 e=59.80mJ n=457 k=8 us=99742
+TX seq=3607 arm=3 e=59.52mJ n=444 k=9 us=99590
+ACK_TERIMA n=6 penanda=3598
+REWARD pdr=0.60 e_rata=59.71mJ e_norm=0.742 r=-0.142 rssi=-107
+UPD,t=0,arm=3,r=-0.141751
+SWEEP_PUTARAN p=91 urutan=4,1,3,2
+TX seq=3608 arm=4 e=80.74mJ n=494 k=0 us=107792
+TX seq=3609 arm=4 e=80.66mJ n=494 k=1 us=107800
+TX seq=3610 arm=4 e=80.78mJ n=494 k=2 us=107804
+TX seq=3611 arm=4 e=80.71mJ n=494 k=3 us=107804
+TX seq=3612 arm=4 e=80.76mJ n=494 k=4 us=107804
+TX seq=3613 arm=4 e=80.77mJ n=494 k=5 us=107779
+TX seq=3614 arm=4 e=80.73mJ n=494 k=6 us=107804
+TX seq=3615 arm=4 e=80.73mJ n=494 k=7 us=107804
+TX seq=3616 arm=4 e=80.63mJ n=494 k=8 us=107779
+TX seq=3617 arm=4 e=80.84mJ n=494 k=9 us=107804
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=4,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3618 vbatt=4.12V
+CONTACT_WINDOW masuk rssi=-110 t=0
+TX seq=3618 arm=1 e=42.80mJ n=381 k=0 us=83314
+TX seq=3619 arm=1 e=42.60mJ n=371 k=1 us=83281
+TX seq=3620 arm=1 e=42.79mJ n=381 k=2 us=83220
+TX seq=3621 arm=1 e=42.60mJ n=371 k=3 us=83290
+TX seq=3622 arm=1 e=42.77mJ n=381 k=4 us=83221
+TX seq=3623 arm=1 e=42.67mJ n=371 k=5 us=83289
+TX seq=3624 arm=1 e=42.73mJ n=381 k=6 us=83220
+TX seq=3625 arm=1 e=42.68mJ n=371 k=7 us=83289
+TX seq=3626 arm=1 e=42.72mJ n=381 k=8 us=83222
+TX seq=3627 arm=1 e=42.63mJ n=371 k=9 us=83289
+ACK_TERIMA n=1 penanda=3618
+REWARD pdr=0.10 e_rata=42.70mJ e_norm=0.530 r=-0.430 rssi=-108
+UPD,t=0,arm=1,r=-0.430428
+TX seq=3628 arm=3 e=59.65mJ n=457 k=0 us=99747
+TX seq=3629 arm=3 e=59.43mJ n=444 k=1 us=99590
+TX seq=3630 arm=3 e=59.76mJ n=457 k=2 us=99742
+TX seq=3631 arm=3 e=59.35mJ n=444 k=3 us=99590
+TX seq=3632 arm=3 e=59.68mJ n=457 k=4 us=99741
+TX seq=3633 arm=3 e=59.42mJ n=444 k=5 us=99590
+TX seq=3634 arm=3 e=59.70mJ n=457 k=6 us=99741
+TX seq=3635 arm=3 e=59.49mJ n=444 k=7 us=99590
+TX seq=3636 arm=3 e=59.69mJ n=457 k=8 us=99741
+TX seq=3637 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK_TERIMA n=6 penanda=3628
+REWARD pdr=0.60 e_rata=59.56mJ e_norm=0.740 r=-0.140 rssi=-108
+UPD,t=0,arm=3,r=-0.139825
+TX seq=3638 arm=2 e=46.33mJ n=381 k=0 us=83230
+TX seq=3639 arm=2 e=46.25mJ n=371 k=1 us=83289
+TX seq=3640 arm=2 e=46.33mJ n=381 k=2 us=83219
+TX seq=3641 arm=2 e=46.19mJ n=371 k=3 us=83286
+TX seq=3642 arm=2 e=46.29mJ n=381 k=4 us=83222
+TX seq=3643 arm=2 e=46.20mJ n=371 k=5 us=83289
+TX seq=3644 arm=2 e=46.36mJ n=381 k=6 us=83220
+TX seq=3645 arm=2 e=46.26mJ n=371 k=7 us=83290
+TX seq=3646 arm=2 e=46.34mJ n=381 k=8 us=83222
+TX seq=3647 arm=2 e=46.31mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=2,r=-1.000000
+SWEEP_PUTARAN p=92 urutan=3,4,2,1
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3648 vbatt=4.11V
+CONTACT_WINDOW masuk rssi=-109 t=0
+TX seq=3648 arm=3 e=59.60mJ n=456 k=0 us=99621
+TX seq=3649 arm=3 e=59.70mJ n=457 k=1 us=99763
+TX seq=3650 arm=3 e=59.44mJ n=444 k=2 us=99590
+TX seq=3651 arm=3 e=59.77mJ n=457 k=3 us=99742
+TX seq=3652 arm=3 e=59.52mJ n=444 k=4 us=99590
+TX seq=3653 arm=3 e=59.71mJ n=457 k=5 us=99742
+TX seq=3654 arm=3 e=59.42mJ n=444 k=6 us=99590
+TX seq=3655 arm=3 e=59.66mJ n=457 k=7 us=99741
+TX seq=3656 arm=3 e=59.47mJ n=444 k=8 us=99590
+TX seq=3657 arm=3 e=59.70mJ n=457 k=9 us=99742
+ACK_TERIMA n=9 penanda=3648
+REWARD pdr=0.90 e_rata=59.60mJ e_norm=0.740 r=0.160 rssi=-108
+UPD,t=0,arm=3,r=0.159639
+TX seq=3658 arm=4 e=80.48mJ n=494 k=0 us=107778
+TX seq=3659 arm=4 e=80.63mJ n=494 k=1 us=107804
+TX seq=3660 arm=4 e=80.57mJ n=494 k=2 us=107805
+TX seq=3661 arm=4 e=80.69mJ n=494 k=3 us=107805
+TX seq=3662 arm=4 e=80.64mJ n=494 k=4 us=107805
+TX seq=3663 arm=4 e=80.62mJ n=494 k=5 us=107805
+TX seq=3664 arm=4 e=80.62mJ n=494 k=6 us=107805
+TX seq=3665 arm=4 e=80.48mJ n=494 k=7 us=107805
+TX seq=3666 arm=4 e=80.61mJ n=494 k=8 us=107805
+TX seq=3667 arm=4 e=80.48mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=3658
+REWARD pdr=1.00 e_rata=80.58mJ e_norm=1.000 r=0.000 rssi=-101
+UPD,t=0,arm=4,r=0.000000
+TX seq=3668 arm=2 e=46.34mJ n=381 k=0 us=83219
+TX seq=3669 arm=2 e=46.26mJ n=371 k=1 us=83289
+TX seq=3670 arm=2 e=46.37mJ n=381 k=2 us=83220
+TX seq=3671 arm=2 e=46.24mJ n=371 k=3 us=83289
+TX seq=3672 arm=2 e=46.36mJ n=381 k=4 us=83220
+TX seq=3673 arm=2 e=46.21mJ n=371 k=5 us=83289
+TX seq=3674 arm=2 e=46.35mJ n=381 k=6 us=83220
+TX seq=3675 arm=2 e=46.29mJ n=371 k=7 us=83289
+TX seq=3676 arm=2 e=46.34mJ n=381 k=8 us=83220
+TX seq=3677 arm=2 e=46.36mJ n=371 k=9 us=83289
+ACK_TERIMA n=6 penanda=3668
+REWARD pdr=0.60 e_rata=46.31mJ e_norm=0.575 r=0.025 rssi=-93
+UPD,t=0,arm=2,r=0.024693
+TX seq=3678 arm=1 e=42.81mJ n=381 k=0 us=83216
+TX seq=3679 arm=1 e=42.72mJ n=371 k=1 us=83289
+TX seq=3680 arm=1 e=42.78mJ n=381 k=2 us=83220
+TX seq=3681 arm=1 e=42.70mJ n=371 k=3 us=83286
+TX seq=3682 arm=1 e=42.76mJ n=381 k=4 us=83220
+TX seq=3683 arm=1 e=42.65mJ n=371 k=5 us=83287
+TX seq=3684 arm=1 e=42.75mJ n=381 k=6 us=83220
+TX seq=3685 arm=1 e=42.64mJ n=371 k=7 us=83286
+TX seq=3686 arm=1 e=42.78mJ n=381 k=8 us=83222
+TX seq=3687 arm=1 e=42.68mJ n=371 k=9 us=83289
+ACK_TERIMA n=10 penanda=3678
+REWARD pdr=1.00 e_rata=42.73mJ e_norm=0.531 r=0.469 rssi=-94
+UPD,t=0,arm=1,r=0.469241
+SWEEP_PUTARAN p=93 urutan=2,1,3,4
+TX seq=3688 arm=2 e=46.38mJ n=381 k=0 us=83230
+TX seq=3689 arm=2 e=46.24mJ n=371 k=1 us=83285
+TX seq=3690 arm=2 e=46.35mJ n=381 k=2 us=83220
+TX seq=3691 arm=2 e=46.25mJ n=371 k=3 us=83286
+TX seq=3692 arm=2 e=46.37mJ n=381 k=4 us=83220
+TX seq=3693 arm=2 e=46.25mJ n=371 k=5 us=83289
+TX seq=3694 arm=2 e=46.34mJ n=381 k=6 us=83220
+TX seq=3695 arm=2 e=46.24mJ n=371 k=7 us=83289
+TX seq=3696 arm=2 e=46.39mJ n=381 k=8 us=83220
+TX seq=3697 arm=2 e=46.30mJ n=371 k=9 us=83289
+ACK_TERIMA n=8 penanda=3688
+REWARD pdr=0.80 e_rata=46.31mJ e_norm=0.575 r=0.225 rssi=-98
+UPD,t=0,arm=2,r=0.224714
+TX seq=3698 arm=1 e=42.80mJ n=381 k=0 us=83222
+TX seq=3699 arm=1 e=42.72mJ n=371 k=1 us=83289
+TX seq=3700 arm=1 e=42.74mJ n=381 k=2 us=83220
+TX seq=3701 arm=1 e=42.71mJ n=371 k=3 us=83286
+TX seq=3702 arm=1 e=42.72mJ n=381 k=4 us=83220
+TX seq=3703 arm=1 e=42.70mJ n=371 k=5 us=83289
+TX seq=3704 arm=1 e=42.76mJ n=381 k=6 us=83220
+TX seq=3705 arm=1 e=42.69mJ n=371 k=7 us=83289
+TX seq=3706 arm=1 e=42.86mJ n=381 k=8 us=83220
+TX seq=3707 arm=1 e=42.66mJ n=371 k=9 us=83287
+ACK_TERIMA n=10 penanda=3698
+REWARD pdr=1.00 e_rata=42.74mJ e_norm=0.531 r=0.469 rssi=-89
+UPD,t=0,arm=1,r=0.469115
+TX seq=3708 arm=3 e=59.70mJ n=457 k=0 us=99767
+TX seq=3709 arm=3 e=59.44mJ n=444 k=1 us=99590
+TX seq=3710 arm=3 e=59.73mJ n=457 k=2 us=99742
+TX seq=3711 arm=3 e=59.48mJ n=444 k=3 us=99590
+TX seq=3712 arm=3 e=59.78mJ n=457 k=4 us=99742
+TX seq=3713 arm=3 e=59.56mJ n=444 k=5 us=99590
+TX seq=3714 arm=3 e=59.69mJ n=457 k=6 us=99742
+TX seq=3715 arm=3 e=59.48mJ n=444 k=7 us=99590
+TX seq=3716 arm=3 e=59.75mJ n=457 k=8 us=99741
+TX seq=3717 arm=3 e=59.54mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=3708
+REWARD pdr=1.00 e_rata=59.61mJ e_norm=0.741 r=0.259 rssi=-81
+UPD,t=0,arm=3,r=0.259443
+TX seq=3718 arm=4 e=80.54mJ n=494 k=0 us=107784
+TX seq=3719 arm=4 e=80.76mJ n=494 k=1 us=107805
+TX seq=3720 arm=4 e=80.55mJ n=494 k=2 us=107805
+TX seq=3721 arm=4 e=80.63mJ n=494 k=3 us=107805
+TX seq=3722 arm=4 e=80.62mJ n=494 k=4 us=107805
+TX seq=3723 arm=4 e=80.64mJ n=494 k=5 us=107805
+TX seq=3724 arm=4 e=80.65mJ n=494 k=6 us=107780
+TX seq=3725 arm=4 e=80.50mJ n=494 k=7 us=107805
+TX seq=3726 arm=4 e=80.72mJ n=494 k=8 us=107805
+TX seq=3727 arm=4 e=80.62mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=3718
+REWARD pdr=1.00 e_rata=80.62mJ e_norm=1.000 r=0.000 rssi=-84
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=94 urutan=1,4,3,2
+TX seq=3728 arm=1 e=42.82mJ n=381 k=0 us=83231
+TX seq=3729 arm=1 e=42.74mJ n=371 k=1 us=83285
+TX seq=3730 arm=1 e=42.82mJ n=381 k=2 us=83220
+TX seq=3731 arm=1 e=42.74mJ n=371 k=3 us=83286
+TX seq=3732 arm=1 e=42.86mJ n=381 k=4 us=83220
+TX seq=3733 arm=1 e=42.71mJ n=371 k=5 us=83289
+TX seq=3734 arm=1 e=42.85mJ n=381 k=6 us=83220
+TX seq=3735 arm=1 e=42.70mJ n=371 k=7 us=83289
+TX seq=3736 arm=1 e=42.87mJ n=381 k=8 us=83220
+TX seq=3737 arm=1 e=42.68mJ n=371 k=9 us=83289
+ACK_TERIMA n=8 penanda=3728
+REWARD pdr=0.80 e_rata=42.78mJ e_norm=0.531 r=0.269 rssi=-95
+UPD,t=0,arm=1,r=0.268591
+TX seq=3738 arm=4 e=80.72mJ n=494 k=0 us=107805
+TX seq=3739 arm=4 e=80.64mJ n=494 k=1 us=107805
+TX seq=3740 arm=4 e=80.72mJ n=494 k=2 us=107805
+TX seq=3741 arm=4 e=80.69mJ n=494 k=3 us=107805
+TX seq=3742 arm=4 e=80.56mJ n=494 k=4 us=107805
+TX seq=3743 arm=4 e=80.76mJ n=494 k=5 us=107805
+TX seq=3744 arm=4 e=80.64mJ n=494 k=6 us=107805
+TX seq=3745 arm=4 e=80.66mJ n=494 k=7 us=107804
+TX seq=3746 arm=4 e=80.61mJ n=494 k=8 us=107780
+TX seq=3747 arm=4 e=80.57mJ n=494 k=9 us=107805
+ACK_TERIMA n=7 penanda=3738
+REWARD pdr=0.70 e_rata=80.66mJ e_norm=1.000 r=-0.300 rssi=-103
+UPD,t=0,arm=4,r=-0.300000
+TX seq=3748 arm=3 e=59.78mJ n=457 k=0 us=99749
+TX seq=3749 arm=3 e=59.50mJ n=444 k=1 us=99590
+TX seq=3750 arm=3 e=59.74mJ n=457 k=2 us=99741
+TX seq=3751 arm=3 e=59.51mJ n=444 k=3 us=99590
+TX seq=3752 arm=3 e=59.75mJ n=457 k=4 us=99742
+TX seq=3753 arm=3 e=59.53mJ n=444 k=5 us=99590
+TX seq=3754 arm=3 e=59.74mJ n=457 k=6 us=99741
+TX seq=3755 arm=3 e=59.49mJ n=444 k=7 us=99590
+TX seq=3756 arm=3 e=59.71mJ n=457 k=8 us=99742
+TX seq=3757 arm=3 e=59.54mJ n=444 k=9 us=99590
+ACK_TERIMA n=8 penanda=3748
+REWARD pdr=0.80 e_rata=59.63mJ e_norm=0.741 r=0.059 rssi=-108
+UPD,t=0,arm=3,r=0.059264
+TX seq=3758 arm=2 e=46.37mJ n=381 k=0 us=83257
+TX seq=3759 arm=2 e=46.22mJ n=371 k=1 us=83289
+TX seq=3760 arm=2 e=46.42mJ n=381 k=2 us=83220
+TX seq=3761 arm=2 e=46.25mJ n=371 k=3 us=83277
+TX seq=3762 arm=2 e=46.38mJ n=381 k=4 us=83220
+TX seq=3763 arm=2 e=46.29mJ n=371 k=5 us=83277
+TX seq=3764 arm=2 e=46.41mJ n=381 k=6 us=83220
+TX seq=3765 arm=2 e=46.34mJ n=371 k=7 us=83289
+TX seq=3766 arm=2 e=46.40mJ n=381 k=8 us=83220
+TX seq=3767 arm=2 e=46.33mJ n=371 k=9 us=83289
+ACK_TERIMA n=6 penanda=3758
+REWARD pdr=0.60 e_rata=46.34mJ e_norm=0.576 r=0.024 rssi=-106
+UPD,t=0,arm=2,r=0.024330
+SWEEP_PUTARAN p=95 urutan=4,2,3,1
+TX seq=3768 arm=4 e=80.66mJ n=494 k=0 us=107791
+TX seq=3769 arm=4 e=80.56mJ n=494 k=1 us=107801
+TX seq=3770 arm=4 e=80.73mJ n=494 k=2 us=107805
+TX seq=3771 arm=4 e=80.57mJ n=494 k=3 us=107780
+TX seq=3772 arm=4 e=80.70mJ n=494 k=4 us=107805
+TX seq=3773 arm=4 e=80.73mJ n=494 k=5 us=107805
+TX seq=3774 arm=4 e=80.67mJ n=494 k=6 us=107805
+TX seq=3775 arm=4 e=80.74mJ n=494 k=7 us=107805
+TX seq=3776 arm=4 e=80.53mJ n=494 k=8 us=107805
+TX seq=3777 arm=4 e=80.67mJ n=494 k=9 us=107805
+ACK_TERIMA n=8 penanda=3768
+REWARD pdr=0.80 e_rata=80.66mJ e_norm=1.000 r=-0.200 rssi=-105
+UPD,t=0,arm=4,r=-0.200000
+TX seq=3778 arm=2 e=46.37mJ n=381 k=0 us=83217
+TX seq=3779 arm=2 e=46.28mJ n=371 k=1 us=83289
+TX seq=3780 arm=2 e=46.41mJ n=381 k=2 us=83220
+TX seq=3781 arm=2 e=46.32mJ n=371 k=3 us=83289
+TX seq=3782 arm=2 e=46.36mJ n=381 k=4 us=83220
+TX seq=3783 arm=2 e=46.34mJ n=371 k=5 us=83277
+TX seq=3784 arm=2 e=46.32mJ n=381 k=6 us=83220
+TX seq=3785 arm=2 e=46.33mJ n=371 k=7 us=83289
+TX seq=3786 arm=2 e=46.39mJ n=381 k=8 us=83221
+TX seq=3787 arm=2 e=46.27mJ n=371 k=9 us=83277
+ACK_TERIMA n=4 penanda=3778
+REWARD pdr=0.40 e_rata=46.34mJ e_norm=0.576 r=-0.176 rssi=-103
+UPD,t=0,arm=2,r=-0.175636
+TX seq=3788 arm=3 e=59.74mJ n=457 k=0 us=99736
+TX seq=3789 arm=3 e=59.58mJ n=444 k=1 us=99583
+TX seq=3790 arm=3 e=59.85mJ n=457 k=2 us=99742
+TX seq=3791 arm=3 e=59.47mJ n=444 k=3 us=99590
+TX seq=3792 arm=3 e=59.83mJ n=457 k=4 us=99742
+TX seq=3793 arm=3 e=59.59mJ n=444 k=5 us=99590
+TX seq=3794 arm=3 e=59.87mJ n=457 k=6 us=99741
+TX seq=3795 arm=3 e=59.62mJ n=444 k=7 us=99590
+TX seq=3796 arm=3 e=59.76mJ n=457 k=8 us=99742
+TX seq=3797 arm=3 e=59.57mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.11V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3798 vbatt=4.12V
+CONTACT_WINDOW masuk rssi=-110 t=0
+TX seq=3798 arm=1 e=42.99mJ n=381 k=0 us=83327
+TX seq=3799 arm=1 e=42.79mJ n=371 k=1 us=83281
+TX seq=3800 arm=1 e=42.96mJ n=381 k=2 us=83220
+TX seq=3801 arm=1 e=42.77mJ n=371 k=3 us=83289
+TX seq=3802 arm=1 e=42.94mJ n=381 k=4 us=83220
+TX seq=3803 arm=1 e=42.72mJ n=371 k=5 us=83289
+TX seq=3804 arm=1 e=42.88mJ n=381 k=6 us=83220
+TX seq=3805 arm=1 e=42.81mJ n=371 k=7 us=83289
+TX seq=3806 arm=1 e=42.82mJ n=381 k=8 us=83220
+TX seq=3807 arm=1 e=42.83mJ n=371 k=9 us=83289
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=1,r=-1.000000
+SWEEP_PUTARAN p=96 urutan=4,3,2,1
+CONTACT_WINDOW masuk rssi=-110 t=0
+TX seq=3808 arm=4 e=80.75mJ n=494 k=0 us=107777
+TX seq=3809 arm=4 e=80.71mJ n=494 k=1 us=107805
+TX seq=3810 arm=4 e=80.85mJ n=494 k=2 us=107805
+TX seq=3811 arm=4 e=80.70mJ n=494 k=3 us=107805
+TX seq=3812 arm=4 e=80.77mJ n=494 k=4 us=107780
+TX seq=3813 arm=4 e=80.85mJ n=494 k=5 us=107804
+TX seq=3814 arm=4 e=80.70mJ n=494 k=6 us=107805
+TX seq=3815 arm=4 e=80.83mJ n=494 k=7 us=107805
+TX seq=3816 arm=4 e=80.79mJ n=494 k=8 us=107805
+TX seq=3817 arm=4 e=80.85mJ n=494 k=9 us=107804
+ACK_TERIMA n=6 penanda=3808
+REWARD pdr=0.60 e_rata=80.78mJ e_norm=1.000 r=-0.400 rssi=-107
+UPD,t=0,arm=4,r=-0.400000
+TX seq=3818 arm=3 e=59.89mJ n=457 k=0 us=99754
+TX seq=3819 arm=3 e=59.65mJ n=444 k=1 us=99590
+TX seq=3820 arm=3 e=59.92mJ n=457 k=2 us=99742
+TX seq=3821 arm=3 e=59.62mJ n=444 k=3 us=99590
+TX seq=3822 arm=3 e=59.81mJ n=457 k=4 us=99742
+TX seq=3823 arm=3 e=59.57mJ n=444 k=5 us=99590
+TX seq=3824 arm=3 e=59.86mJ n=457 k=6 us=99742
+TX seq=3825 arm=3 e=59.68mJ n=444 k=7 us=99590
+TX seq=3826 arm=3 e=59.90mJ n=457 k=8 us=99742
+TX seq=3827 arm=3 e=59.56mJ n=444 k=9 us=99590
+ACK timeout -> penalti, keluar contact window
+UPD,t=0,arm=3,r=-1.000000
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.11V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=3828 vbatt=4.12V
+# rekam selesai 2026-12-09 12:08:20 baris=2952

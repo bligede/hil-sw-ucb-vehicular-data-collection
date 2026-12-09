@@ -1,0 +1,4 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-09 13:35:20 port=COM11
+W K30_SWP_1209_1
+# gateway tidak menjawab perintah ID (tidak ada baris id_window diterima dan tidak ada DATA sampai 13:35:58); rekam dihentikan untuk mencabut-colok gateway

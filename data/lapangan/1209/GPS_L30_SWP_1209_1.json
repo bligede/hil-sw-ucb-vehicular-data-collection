@@ -1,0 +1,96 @@
+{
+ "node_s": -14.392678554842613,
+ "node_cara": "koordinat node",
+ "node_puncak_s": -13.207288928892337,
+ "geser_jam": 1796785000.233,
+ "kontak": [
+  {
+   "kontak": 1,
+   "arah": "turun",
+   "lama_s": 11.8,
+   "keputusan_ack": 2,
+   "r_masuk_m": 48.4,
+   "r_keluar_m": 45.0,
+   "panjang_m": 93.4,
+   "kec_kmj": 28.4,
+   "rssi_puncak": -77
+  },
+  {
+   "kontak": 2,
+   "arah": "naik",
+   "lama_s": 18.7,
+   "keputusan_ack": 3,
+   "r_masuk_m": 102.7,
+   "r_keluar_m": 45.1,
+   "panjang_m": 147.7,
+   "kec_kmj": 28.5,
+   "rssi_puncak": -70
+  },
+  {
+   "kontak": 3,
+   "arah": "turun",
+   "lama_s": 18.2,
+   "keputusan_ack": 3,
+   "r_masuk_m": 123.7,
+   "r_keluar_m": 18.5,
+   "panjang_m": 142.3,
+   "kec_kmj": 28.1,
+   "rssi_puncak": -71
+  },
+  {
+   "kontak": 4,
+   "arah": "naik",
+   "lama_s": 22.2,
+   "keputusan_ack": 4,
+   "r_masuk_m": 139.0,
+   "r_keluar_m": 26.9,
+   "panjang_m": 165.9,
+   "kec_kmj": 26.9,
+   "rssi_puncak": -75
+  },
+  {
+   "kontak": 5,
+   "arah": "turun",
+   "lama_s": 30.8,
+   "keputusan_ack": 4,
+   "r_masuk_m": 123.7,
+   "r_keluar_m": 112.8,
+   "panjang_m": 236.5,
+   "kec_kmj": 27.7,
+   "rssi_puncak": -81
+  },
+  {
+   "kontak": 6,
+   "arah": "naik",
+   "lama_s": 26.5,
+   "keputusan_ack": 5,
+   "r_masuk_m": 124.4,
+   "r_keluar_m": 80.4,
+   "panjang_m": 204.8,
+   "kec_kmj": 27.8,
+   "rssi_puncak": -80
+  },
+  {
+   "kontak": 7,
+   "arah": "turun",
+   "lama_s": 26.6,
+   "keputusan_ack": 3,
+   "r_masuk_m": 83.7,
+   "r_keluar_m": 129.8,
+   "panjang_m": 213.5,
+   "kec_kmj": 28.9,
+   "rssi_puncak": -71
+  },
+  {
+   "kontak": 8,
+   "arah": "naik",
+   "lama_s": 21.7,
+   "keputusan_ack": 4,
+   "r_masuk_m": 139.1,
+   "r_keluar_m": 34.8,
+   "panjang_m": 173.9,
+   "kec_kmj": 28.9,
+   "rssi_puncak": -75
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+# pantau mulai 2026-12-09 12:21:32
+2026-12-09 12:22:17 gateway: NODE_RESET seq_sebelum=72 seq_baru=0 id_window=ACUAN_1209_TENGAH
+2026-12-09 12:22:17 kontak 1 mulai (arm 2, RSSI -76 dBm)
+2026-12-09 12:22:23 vbatt awal 4.12 V tidak di atas 4.15 V: sesi tidak memenuhi syarat mulai (butir 3)
+2026-12-09 12:27:18 kontak 2 mulai (arm 1, RSSI -78 dBm)

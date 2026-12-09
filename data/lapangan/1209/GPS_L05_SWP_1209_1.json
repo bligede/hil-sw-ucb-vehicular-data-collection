@@ -1,0 +1,52 @@
+{
+ "node_s": 5.537481884336985,
+ "node_cara": "koordinat node",
+ "node_puncak_s": -4.069423579931195,
+ "geser_jam": 1796785000.445,
+ "kontak": [
+  {
+   "kontak": 1,
+   "arah": "turun",
+   "lama_s": 109.8,
+   "keputusan_ack": 17,
+   "r_masuk_m": 66.1,
+   "r_keluar_m": 118.7,
+   "panjang_m": 184.7,
+   "kec_kmj": 6.1,
+   "rssi_puncak": -61
+  },
+  {
+   "kontak": 2,
+   "arah": "naik",
+   "lama_s": 99.8,
+   "keputusan_ack": 18,
+   "r_masuk_m": 130.6,
+   "r_keluar_m": 66.3,
+   "panjang_m": 196.8,
+   "kec_kmj": 7.1,
+   "rssi_puncak": -76
+  },
+  {
+   "kontak": 3,
+   "arah": "turun",
+   "lama_s": 106.8,
+   "keputusan_ack": 17,
+   "r_masuk_m": 120.5,
+   "r_keluar_m": 71.4,
+   "panjang_m": 191.9,
+   "kec_kmj": 6.5,
+   "rssi_puncak": -61
+  },
+  {
+   "kontak": 4,
+   "arah": "turun",
+   "lama_s": 3.0,
+   "keputusan_ack": 0,
+   "r_masuk_m": -130.9,
+   "r_keluar_m": 137.4,
+   "panjang_m": 6.5,
+   "kec_kmj": 7.6,
+   "rssi_puncak": -93
+  }
+ ]
+}

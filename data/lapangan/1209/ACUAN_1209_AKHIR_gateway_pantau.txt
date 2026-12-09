@@ -1,0 +1,4 @@
+# pantau mulai 2026-12-09 14:57:44
+2026-12-09 14:57:53 kontak 1 mulai (arm 2, RSSI -73 dBm)
+2026-12-09 14:57:58 vbatt awal 4.05 V tidak di atas 4.15 V: sesi tidak memenuhi syarat mulai (butir 3)
+2026-12-09 15:02:54 kontak 2 mulai (arm 2, RSSI -71 dBm)

@@ -1,0 +1,73 @@
+{
+ "gateway": "data/lapangan/1209/ACUAN_1209_AWAL_4_gateway.csv",
+ "node": null,
+ "peringatan": [
+  "log node tidak ada atau tanpa baris TX: RSSI downlink, energi, dan arm paket hilang tidak dapat dihitung"
+ ],
+ "info_node": {},
+ "kejadian_gateway": {
+  "GATEWAY_BOOT": 0,
+  "FATAL": 0,
+  "RADIO_REINIT": 0,
+  "TOLAK": 0,
+  "NODE_RESET": 0
+ },
+ "kejadian_node": {},
+ "durasi_s": 118.4,
+ "keputusan": 0,
+ "ack_timeout": 0,
+ "sumber_hilang": "celah seq gateway (seq 1511..1724)",
+ "kirim": 214,
+ "hilang": 2,
+ "hilang_persen": 0.93,
+ "hilang_per_arm": null,
+ "uplink": {
+  "1": {
+   "n": 52,
+   "rssi_med": -75.0,
+   "rssi_min": -82,
+   "rssi_maks": -73,
+   "snr_med": 11.5
+  },
+  "2": {
+   "n": 50,
+   "rssi_med": -71.0,
+   "rssi_min": -78,
+   "rssi_maks": -70,
+   "snr_med": 11.2
+  },
+  "3": {
+   "n": 60,
+   "rssi_med": -67.0,
+   "rssi_min": -75,
+   "rssi_maks": -65,
+   "snr_med": 12.0
+  },
+  "4": {
+   "n": 50,
+   "rssi_med": -62.0,
+   "rssi_min": -68,
+   "rssi_maks": -60,
+   "snr_med": 12.2
+  }
+ },
+ "downlink_ack": {
+  "n": 0,
+  "rssi_med": null,
+  "rssi_min": null,
+  "rssi_maks": null
+ },
+ "beacon": {
+  "n": 0,
+  "rssi_med": null,
+  "nilai": []
+ },
+ "energi": {},
+ "reward": {},
+ "vbatt_awal": 4.17,
+ "vbatt_akhir": 4.17,
+ "vbatt_min": 4.16,
+ "ditandai": [
+  "RSSI downlink tidak dapat dibandingkan: log node blok ini tidak ada"
+ ]
+}

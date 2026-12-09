@@ -1,0 +1,147 @@
+{
+ "gateway": "data/lapangan/1209/ACUAN_1209_AWAL_5_gateway.csv",
+ "node": "data/lapangan/1209/ACUAN_1209_AWAL_5_node.txt",
+ "peringatan": [],
+ "info_node": {
+  "versi": "",
+  "mode": "",
+  "ambang": ""
+ },
+ "kejadian_gateway": {
+  "GATEWAY_BOOT": 0,
+  "FATAL": 0,
+  "RADIO_REINIT": 0,
+  "TOLAK": 0,
+  "NODE_RESET": 0
+ },
+ "kejadian_node": {
+  "ACK timeout": 0,
+  "BATTERY_GUARD": 0,
+  "RESET AGEN": 0,
+  "rst:": 0,
+  "CONTACT_WINDOW masuk": 2,
+  "timeout_window": 1,
+  "rssi ACK=": 0
+ },
+ "durasi_s": 323.7,
+ "keputusan": 47,
+ "ack_timeout": 0,
+ "sumber_hilang": "log node (seq 1725..2197)",
+ "kirim": 473,
+ "hilang": 0,
+ "hilang_persen": 0.0,
+ "hilang_per_arm": {
+  "1": [
+   0,
+   121
+  ],
+  "2": [
+   0,
+   120
+  ],
+  "3": [
+   0,
+   120
+  ],
+  "4": [
+   0,
+   112
+  ]
+ },
+ "uplink": {
+  "1": {
+   "n": 121,
+   "rssi_med": -75,
+   "rssi_min": -79,
+   "rssi_maks": -71,
+   "snr_med": 11.5
+  },
+  "2": {
+   "n": 120,
+   "rssi_med": -71.0,
+   "rssi_min": -72,
+   "rssi_maks": -70,
+   "snr_med": 11.5
+  },
+  "3": {
+   "n": 120,
+   "rssi_med": -67.0,
+   "rssi_min": -77,
+   "rssi_maks": -65,
+   "snr_med": 12.0
+  },
+  "4": {
+   "n": 112,
+   "rssi_med": -61.0,
+   "rssi_min": -65,
+   "rssi_maks": -60,
+   "snr_med": 12.2
+  }
+ },
+ "downlink_ack": {
+  "n": 47,
+  "rssi_med": -75,
+  "rssi_min": -79,
+  "rssi_maks": -74
+ },
+ "beacon": {
+  "n": 2,
+  "rssi_med": -84.0,
+  "nilai": [
+   -84,
+   -84
+  ]
+ },
+ "energi": {
+  "1": {
+   "n": 121,
+   "med": 42.67,
+   "acuan": 42.44,
+   "dev_persen": 0.54
+  },
+  "2": {
+   "n": 120,
+   "med": 46.26,
+   "acuan": 46.23,
+   "dev_persen": 0.06
+  },
+  "3": {
+   "n": 120,
+   "med": 59.525,
+   "acuan": 59.39,
+   "dev_persen": 0.23
+  },
+  "4": {
+   "n": 112,
+   "med": 80.5,
+   "acuan": 80.5,
+   "dev_persen": 0.0
+  }
+ },
+ "reward": {
+  "1": {
+   "n": 12,
+   "rata": 0.4699,
+   "pdr_rata": 1.0
+  },
+  "2": {
+   "n": 12,
+   "rata": 0.4255,
+   "pdr_rata": 1.0
+  },
+  "3": {
+   "n": 12,
+   "rata": 0.2607,
+   "pdr_rata": 1.0
+  },
+  "4": {
+   "n": 11,
+   "rata": 0.0004,
+   "pdr_rata": 1.0
+  }
+ },
+ "vbatt_awal": 4.17,
+ "vbatt_akhir": 4.16,
+ "vbatt_min": 4.15,
+ "ditandai": []
+}
