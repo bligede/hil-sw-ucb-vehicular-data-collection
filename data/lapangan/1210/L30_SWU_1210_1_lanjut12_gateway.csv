@@ -1,0 +1,5 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-10 14:47:35 port=COM11
+# id_window=L30_SWU_1210_1 diterima, berlaku pada siklus berikutnya
+# id_window=L30_SWU_1210_1 berlaku
+# rekam putus (SerialException), berkas terakhir ditulis 14:47:36; disambung otomatis ke L30_SWU_1210_1_lanjut13 pada 14:47:57

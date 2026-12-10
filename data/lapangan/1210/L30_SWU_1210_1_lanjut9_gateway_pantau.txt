@@ -1,0 +1,2 @@
+# pantau mulai 2026-12-10 14:40:35
+2026-12-10 14:40:35 kontak 1 mulai (arm 1, RSSI -86 dBm)

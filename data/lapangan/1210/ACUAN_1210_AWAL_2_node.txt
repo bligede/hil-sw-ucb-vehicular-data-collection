@@ -1,0 +1,647 @@
+# rekam mulai 2026-12-10 10:54:06 port=COM5
+ACK_TERIMA n=10 penanda=461
+REWARD pdr=1.00 e_rata=42.53mJ e_norm=0.528 r=0.472 rssi=-71
+UPD,t=0,arm=1,r=0.471727
+TX seq=471 arm=4 e=80.72mJ n=494 k=0 us=107780
+TX seq=472 arm=4 e=80.58mJ n=494 k=1 us=107805
+TX seq=473 arm=4 e=80.51mJ n=494 k=2 us=107805
+TX seq=474 arm=4 e=80.52mJ n=494 k=3 us=107805
+TX seq=475 arm=4 e=80.35mJ n=494 k=4 us=107805
+TX seq=476 arm=4 e=80.62mJ n=494 k=5 us=107805
+TX seq=477 arm=4 e=80.48mJ n=494 k=6 us=107805
+TX seq=478 arm=4 e=80.67mJ n=494 k=7 us=107805
+TX seq=479 arm=4 e=80.70mJ n=494 k=8 us=107805
+TX seq=480 arm=4 e=80.65mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=471
+REWARD pdr=1.00 e_rata=80.58mJ e_norm=1.000 r=0.000 rssi=-73
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=13 urutan=4,2,1,3
+TX seq=481 arm=4 e=80.59mJ n=494 k=0 us=107775
+TX seq=482 arm=4 e=80.63mJ n=494 k=1 us=107801
+TX seq=483 arm=4 e=80.63mJ n=494 k=2 us=107805
+TX seq=484 arm=4 e=80.52mJ n=494 k=3 us=107805
+TX seq=485 arm=4 e=80.59mJ n=494 k=4 us=107805
+TX seq=486 arm=4 e=80.49mJ n=494 k=5 us=107805
+TX seq=487 arm=4 e=80.54mJ n=494 k=6 us=107805
+TX seq=488 arm=4 e=80.50mJ n=494 k=7 us=107805
+TX seq=489 arm=4 e=80.67mJ n=494 k=8 us=107805
+TX seq=490 arm=4 e=80.57mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=481
+REWARD pdr=1.00 e_rata=80.57mJ e_norm=1.000 r=0.000 rssi=-73
+UPD,t=0,arm=4,r=0.000000
+TX seq=491 arm=2 e=46.17mJ n=381 k=0 us=83216
+TX seq=492 arm=2 e=46.11mJ n=371 k=1 us=83286
+TX seq=493 arm=2 e=46.18mJ n=381 k=2 us=83220
+TX seq=494 arm=2 e=46.15mJ n=371 k=3 us=83288
+TX seq=495 arm=2 e=46.19mJ n=381 k=4 us=83220
+TX seq=496 arm=2 e=46.11mJ n=371 k=5 us=83286
+TX seq=497 arm=2 e=46.20mJ n=381 k=6 us=83221
+TX seq=498 arm=2 e=46.09mJ n=371 k=7 us=83288
+TX seq=499 arm=2 e=46.21mJ n=381 k=8 us=83219
+TX seq=500 arm=2 e=46.06mJ n=371 k=9 us=83290
+ACK_TERIMA n=10 penanda=491
+REWARD pdr=1.00 e_rata=46.15mJ e_norm=0.573 r=0.427 rssi=-68
+UPD,t=0,arm=2,r=0.426758
+TX seq=501 arm=1 e=42.61mJ n=381 k=0 us=83220
+TX seq=502 arm=1 e=42.55mJ n=371 k=1 us=83286
+TX seq=503 arm=1 e=42.59mJ n=381 k=2 us=83221
+TX seq=504 arm=1 e=42.50mJ n=371 k=3 us=83288
+TX seq=505 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=506 arm=1 e=42.50mJ n=371 k=5 us=83288
+TX seq=507 arm=1 e=42.62mJ n=381 k=6 us=83220
+TX seq=508 arm=1 e=42.50mJ n=371 k=7 us=83286
+TX seq=509 arm=1 e=42.66mJ n=381 k=8 us=83219
+TX seq=510 arm=1 e=42.49mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=501
+REWARD pdr=1.00 e_rata=42.57mJ e_norm=0.529 r=0.471 rssi=-68
+UPD,t=0,arm=1,r=0.471147
+TX seq=511 arm=3 e=59.41mJ n=457 k=0 us=99749
+TX seq=512 arm=3 e=59.26mJ n=444 k=1 us=99590
+TX seq=513 arm=3 e=59.44mJ n=457 k=2 us=99741
+TX seq=514 arm=3 e=59.25mJ n=444 k=3 us=99590
+TX seq=515 arm=3 e=59.49mJ n=457 k=4 us=99742
+TX seq=516 arm=3 e=59.25mJ n=444 k=5 us=99590
+TX seq=517 arm=3 e=59.49mJ n=457 k=6 us=99742
+TX seq=518 arm=3 e=59.25mJ n=444 k=7 us=99590
+TX seq=519 arm=3 e=59.50mJ n=457 k=8 us=99741
+TX seq=520 arm=3 e=59.30mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=511
+REWARD pdr=1.00 e_rata=59.37mJ e_norm=0.737 r=0.263 rssi=-73
+UPD,t=0,arm=3,r=0.262544
+SWEEP_PUTARAN p=14 urutan=2,3,4,1
+TX seq=521 arm=2 e=46.26mJ n=381 k=0 us=83214
+TX seq=522 arm=2 e=46.08mJ n=371 k=1 us=83282
+TX seq=523 arm=2 e=46.23mJ n=381 k=2 us=83220
+TX seq=524 arm=2 e=46.16mJ n=371 k=3 us=83286
+TX seq=525 arm=2 e=46.12mJ n=381 k=4 us=83220
+TX seq=526 arm=2 e=46.04mJ n=371 k=5 us=83288
+TX seq=527 arm=2 e=46.22mJ n=381 k=6 us=83221
+TX seq=528 arm=2 e=46.11mJ n=371 k=7 us=83288
+TX seq=529 arm=2 e=46.22mJ n=381 k=8 us=83219
+TX seq=530 arm=2 e=46.08mJ n=371 k=9 us=83276
+ACK_TERIMA n=10 penanda=521
+REWARD pdr=1.00 e_rata=46.15mJ e_norm=0.573 r=0.427 rssi=-71
+UPD,t=0,arm=2,r=0.426704
+TX seq=531 arm=3 e=59.42mJ n=457 k=0 us=99759
+TX seq=532 arm=3 e=59.18mJ n=444 k=1 us=99590
+TX seq=533 arm=3 e=59.56mJ n=457 k=2 us=99741
+TX seq=534 arm=3 e=59.14mJ n=444 k=3 us=99590
+TX seq=535 arm=3 e=59.55mJ n=457 k=4 us=99741
+TX seq=536 arm=3 e=59.23mJ n=444 k=5 us=99590
+TX seq=537 arm=3 e=59.55mJ n=457 k=6 us=99741
+TX seq=538 arm=3 e=59.19mJ n=444 k=7 us=99590
+TX seq=539 arm=3 e=59.56mJ n=457 k=8 us=99741
+TX seq=540 arm=3 e=59.19mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=531
+REWARD pdr=1.00 e_rata=59.36mJ e_norm=0.737 r=0.263 rssi=-67
+UPD,t=0,arm=3,r=0.262636
+TX seq=541 arm=4 e=80.59mJ n=494 k=0 us=107795
+TX seq=542 arm=4 e=80.56mJ n=494 k=1 us=107805
+TX seq=543 arm=4 e=80.65mJ n=494 k=2 us=107805
+TX seq=544 arm=4 e=80.46mJ n=494 k=3 us=107805
+TX seq=545 arm=4 e=80.58mJ n=494 k=4 us=107805
+TX seq=546 arm=4 e=80.48mJ n=494 k=5 us=107805
+TX seq=547 arm=4 e=80.51mJ n=494 k=6 us=107805
+TX seq=548 arm=4 e=80.47mJ n=494 k=7 us=107805
+TX seq=549 arm=4 e=80.59mJ n=494 k=8 us=107804
+TX seq=550 arm=4 e=80.57mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=541
+REWARD pdr=1.00 e_rata=80.55mJ e_norm=1.000 r=0.000 rssi=-67
+UPD,t=0,arm=4,r=0.000000
+TX seq=551 arm=1 e=42.60mJ n=381 k=0 us=83221
+TX seq=552 arm=1 e=42.53mJ n=371 k=1 us=83288
+TX seq=553 arm=1 e=42.60mJ n=381 k=2 us=83219
+TX seq=554 arm=1 e=42.51mJ n=371 k=3 us=83286
+TX seq=555 arm=1 e=42.63mJ n=381 k=4 us=83219
+TX seq=556 arm=1 e=42.47mJ n=371 k=5 us=83286
+TX seq=557 arm=1 e=42.64mJ n=381 k=6 us=83219
+TX seq=558 arm=1 e=42.57mJ n=371 k=7 us=83286
+TX seq=559 arm=1 e=42.65mJ n=381 k=8 us=83222
+TX seq=560 arm=1 e=42.47mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=551
+REWARD pdr=1.00 e_rata=42.57mJ e_norm=0.529 r=0.471 rssi=-68
+UPD,t=0,arm=1,r=0.471210
+SWEEP_PUTARAN p=15 urutan=2,3,4,1
+TX seq=561 arm=2 e=46.26mJ n=381 k=0 us=83232
+TX seq=562 arm=2 e=46.11mJ n=371 k=1 us=83286
+TX seq=563 arm=2 e=46.28mJ n=381 k=2 us=83221
+TX seq=564 arm=2 e=46.11mJ n=371 k=3 us=83290
+TX seq=565 arm=2 e=46.16mJ n=381 k=4 us=83221
+TX seq=566 arm=2 e=46.15mJ n=371 k=5 us=83288
+TX seq=567 arm=2 e=46.21mJ n=381 k=6 us=83219
+TX seq=568 arm=2 e=46.10mJ n=371 k=7 us=83288
+TX seq=569 arm=2 e=46.19mJ n=381 k=8 us=83220
+TX seq=570 arm=2 e=46.14mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=561
+REWARD pdr=1.00 e_rata=46.17mJ e_norm=0.574 r=0.426 rssi=-69
+UPD,t=0,arm=2,r=0.426464
+TX seq=571 arm=3 e=59.50mJ n=457 k=0 us=99737
+TX seq=572 arm=3 e=59.27mJ n=444 k=1 us=99589
+TX seq=573 arm=3 e=59.53mJ n=457 k=2 us=99741
+TX seq=574 arm=3 e=59.26mJ n=444 k=3 us=99589
+TX seq=575 arm=3 e=59.54mJ n=457 k=4 us=99742
+TX seq=576 arm=3 e=59.25mJ n=444 k=5 us=99590
+TX seq=577 arm=3 e=59.48mJ n=457 k=6 us=99742
+TX seq=578 arm=3 e=59.30mJ n=444 k=7 us=99589
+TX seq=579 arm=3 e=59.53mJ n=457 k=8 us=99742
+TX seq=580 arm=3 e=59.29mJ n=444 k=9 us=99583
+ACK_TERIMA n=10 penanda=571
+REWARD pdr=1.00 e_rata=59.39mJ e_norm=0.738 r=0.262 rssi=-69
+UPD,t=0,arm=3,r=0.262177
+TX seq=581 arm=4 e=80.45mJ n=494 k=0 us=107778
+TX seq=582 arm=4 e=80.48mJ n=494 k=1 us=107805
+TX seq=583 arm=4 e=80.54mJ n=494 k=2 us=107805
+TX seq=584 arm=4 e=80.52mJ n=494 k=3 us=107805
+TX seq=585 arm=4 e=80.46mJ n=494 k=4 us=107804
+TX seq=586 arm=4 e=80.50mJ n=494 k=5 us=107804
+TX seq=587 arm=4 e=80.62mJ n=494 k=6 us=107805
+TX seq=588 arm=4 e=80.60mJ n=494 k=7 us=107805
+TX seq=589 arm=4 e=80.72mJ n=494 k=8 us=107805
+TX seq=590 arm=4 e=80.60mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=581
+REWARD pdr=1.00 e_rata=80.55mJ e_norm=1.000 r=0.000 rssi=-67
+UPD,t=0,arm=4,r=0.000000
+TX seq=591 arm=1 e=42.60mJ n=381 k=0 us=83225
+TX seq=592 arm=1 e=42.49mJ n=371 k=1 us=83286
+TX seq=593 arm=1 e=42.65mJ n=381 k=2 us=83222
+TX seq=594 arm=1 e=42.59mJ n=371 k=3 us=83286
+TX seq=595 arm=1 e=42.63mJ n=381 k=4 us=83221
+TX seq=596 arm=1 e=42.50mJ n=371 k=5 us=83286
+TX seq=597 arm=1 e=42.70mJ n=381 k=6 us=83219
+TX seq=598 arm=1 e=42.54mJ n=371 k=7 us=83288
+TX seq=599 arm=1 e=42.62mJ n=381 k=8 us=83219
+TX seq=600 arm=1 e=42.59mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=591
+REWARD pdr=1.00 e_rata=42.59mJ e_norm=0.529 r=0.471 rssi=-67
+UPD,t=0,arm=1,r=0.470921
+SWEEP_PUTARAN p=16 urutan=4,1,2,3
+TX seq=601 arm=4 e=80.64mJ n=494 k=0 us=107780
+TX seq=602 arm=4 e=80.59mJ n=494 k=1 us=107801
+TX seq=603 arm=4 e=80.68mJ n=494 k=2 us=107805
+TX seq=604 arm=4 e=80.69mJ n=494 k=3 us=107805
+TX seq=605 arm=4 e=80.68mJ n=494 k=4 us=107805
+TX seq=606 arm=4 e=80.69mJ n=494 k=5 us=107805
+TX seq=607 arm=4 e=80.62mJ n=494 k=6 us=107805
+TX seq=608 arm=4 e=80.56mJ n=494 k=7 us=107805
+TX seq=609 arm=4 e=80.56mJ n=494 k=8 us=107805
+TX seq=610 arm=4 e=80.51mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=601
+REWARD pdr=1.00 e_rata=80.62mJ e_norm=1.000 r=0.000 rssi=-64
+UPD,t=0,arm=4,r=0.000000
+TX seq=611 arm=1 e=42.67mJ n=381 k=0 us=83222
+TX seq=612 arm=1 e=42.54mJ n=371 k=1 us=83272
+TX seq=613 arm=1 e=42.64mJ n=381 k=2 us=83219
+TX seq=614 arm=1 e=42.49mJ n=371 k=3 us=83288
+TX seq=615 arm=1 e=42.72mJ n=381 k=4 us=83219
+TX seq=616 arm=1 e=42.56mJ n=371 k=5 us=83272
+TX seq=617 arm=1 e=42.63mJ n=381 k=6 us=83219
+TX seq=618 arm=1 e=42.57mJ n=371 k=7 us=83289
+TX seq=619 arm=1 e=42.70mJ n=381 k=8 us=83222
+TX seq=620 arm=1 e=42.56mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=611
+REWARD pdr=1.00 e_rata=42.61mJ e_norm=0.529 r=0.471 rssi=-66
+UPD,t=0,arm=1,r=0.470702
+TX seq=621 arm=2 e=46.21mJ n=381 k=0 us=83223
+TX seq=622 arm=2 e=46.13mJ n=371 k=1 us=83288
+TX seq=623 arm=2 e=46.26mJ n=381 k=2 us=83222
+TX seq=624 arm=2 e=46.12mJ n=371 k=3 us=83286
+TX seq=625 arm=2 e=46.19mJ n=381 k=4 us=83219
+TX seq=626 arm=2 e=46.22mJ n=371 k=5 us=83286
+TX seq=627 arm=2 e=46.26mJ n=381 k=6 us=83219
+TX seq=628 arm=2 e=46.11mJ n=371 k=7 us=83288
+TX seq=629 arm=2 e=46.22mJ n=381 k=8 us=83221
+TX seq=630 arm=2 e=46.15mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=621
+REWARD pdr=1.00 e_rata=46.19mJ e_norm=0.574 r=0.426 rssi=-68
+UPD,t=0,arm=2,r=0.426245
+TX seq=631 arm=3 e=59.52mJ n=457 k=0 us=99760
+TX seq=632 arm=3 e=59.28mJ n=444 k=1 us=99590
+TX seq=633 arm=3 e=59.50mJ n=457 k=2 us=99741
+TX seq=634 arm=3 e=59.30mJ n=444 k=3 us=99589
+TX seq=635 arm=3 e=59.56mJ n=457 k=4 us=99741
+TX seq=636 arm=3 e=59.29mJ n=444 k=5 us=99583
+TX seq=637 arm=3 e=59.50mJ n=457 k=6 us=99742
+TX seq=638 arm=3 e=59.27mJ n=444 k=7 us=99590
+TX seq=639 arm=3 e=59.52mJ n=457 k=8 us=99742
+TX seq=640 arm=3 e=59.28mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=631
+REWARD pdr=1.00 e_rata=59.40mJ e_norm=0.738 r=0.262 rssi=-67
+UPD,t=0,arm=3,r=0.262054
+SWEEP_PUTARAN p=17 urutan=3,1,2,4
+TX seq=641 arm=3 e=59.54mJ n=457 k=0 us=99742
+TX seq=642 arm=3 e=59.25mJ n=444 k=1 us=99586
+TX seq=643 arm=3 e=59.61mJ n=457 k=2 us=99741
+TX seq=644 arm=3 e=59.25mJ n=444 k=3 us=99590
+TX seq=645 arm=3 e=59.62mJ n=457 k=4 us=99741
+TX seq=646 arm=3 e=59.26mJ n=444 k=5 us=99590
+TX seq=647 arm=3 e=59.62mJ n=457 k=6 us=99741
+TX seq=648 arm=3 e=59.26mJ n=444 k=7 us=99589
+TX seq=649 arm=3 e=59.62mJ n=457 k=8 us=99741
+TX seq=650 arm=3 e=59.25mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=641
+REWARD pdr=1.00 e_rata=59.43mJ e_norm=0.738 r=0.262 rssi=-66
+UPD,t=0,arm=3,r=0.261750
+TX seq=651 arm=1 e=42.65mJ n=381 k=0 us=83208
+TX seq=652 arm=1 e=42.59mJ n=371 k=1 us=83286
+TX seq=653 arm=1 e=42.63mJ n=381 k=2 us=83221
+TX seq=654 arm=1 e=42.61mJ n=371 k=3 us=83286
+TX seq=655 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=656 arm=1 e=42.53mJ n=371 k=5 us=83288
+TX seq=657 arm=1 e=42.74mJ n=381 k=6 us=83222
+TX seq=658 arm=1 e=42.58mJ n=371 k=7 us=83286
+TX seq=659 arm=1 e=42.69mJ n=381 k=8 us=83222
+TX seq=660 arm=1 e=42.55mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=651
+REWARD pdr=1.00 e_rata=42.63mJ e_norm=0.530 r=0.470 rssi=-66
+UPD,t=0,arm=1,r=0.470488
+TX seq=661 arm=2 e=46.30mJ n=381 k=0 us=83217
+TX seq=662 arm=2 e=46.22mJ n=371 k=1 us=83288
+TX seq=663 arm=2 e=46.25mJ n=381 k=2 us=83219
+TX seq=664 arm=2 e=46.11mJ n=371 k=3 us=83286
+TX seq=665 arm=2 e=46.35mJ n=381 k=4 us=83219
+TX seq=666 arm=2 e=46.16mJ n=371 k=5 us=83290
+TX seq=667 arm=2 e=46.24mJ n=381 k=6 us=83219
+TX seq=668 arm=2 e=46.12mJ n=371 k=7 us=83286
+TX seq=669 arm=2 e=46.26mJ n=381 k=8 us=83220
+TX seq=670 arm=2 e=46.15mJ n=371 k=9 us=83286
+ACK_TERIMA n=9 penanda=661
+REWARD pdr=0.90 e_rata=46.22mJ e_norm=0.574 r=0.326 rssi=-67
+UPD,t=0,arm=2,r=0.325883
+TX seq=671 arm=4 e=80.55mJ n=494 k=0 us=107796
+TX seq=672 arm=4 e=80.59mJ n=494 k=1 us=107805
+TX seq=673 arm=4 e=80.66mJ n=494 k=2 us=107805
+TX seq=674 arm=4 e=80.70mJ n=494 k=3 us=107805
+TX seq=675 arm=4 e=80.67mJ n=494 k=4 us=107805
+TX seq=676 arm=4 e=80.68mJ n=494 k=5 us=107805
+TX seq=677 arm=4 e=80.67mJ n=494 k=6 us=107805
+TX seq=678 arm=4 e=80.59mJ n=494 k=7 us=107805
+TX seq=679 arm=4 e=80.63mJ n=494 k=8 us=107805
+TX seq=680 arm=4 e=80.53mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=671
+REWARD pdr=1.00 e_rata=80.63mJ e_norm=1.000 r=0.000 rssi=-67
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=18 urutan=4,3,2,1
+TX seq=681 arm=4 e=80.59mJ n=494 k=0 us=107785
+TX seq=682 arm=4 e=80.64mJ n=494 k=1 us=107801
+TX seq=683 arm=4 e=80.47mJ n=494 k=2 us=107805
+TX seq=684 arm=4 e=80.68mJ n=494 k=3 us=107805
+TX seq=685 arm=4 e=80.69mJ n=494 k=4 us=107805
+TX seq=686 arm=4 e=80.64mJ n=494 k=5 us=107805
+TX seq=687 arm=4 e=80.71mJ n=494 k=6 us=107805
+TX seq=688 arm=4 e=80.69mJ n=494 k=7 us=107805
+TX seq=689 arm=4 e=80.70mJ n=494 k=8 us=107805
+TX seq=690 arm=4 e=80.59mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=681
+REWARD pdr=1.00 e_rata=80.64mJ e_norm=1.000 r=0.000 rssi=-67
+UPD,t=0,arm=4,r=0.000000
+TX seq=691 arm=3 e=59.53mJ n=457 k=0 us=99741
+TX seq=692 arm=3 e=59.30mJ n=444 k=1 us=99590
+TX seq=693 arm=3 e=59.56mJ n=457 k=2 us=99741
+TX seq=694 arm=3 e=59.40mJ n=444 k=3 us=99590
+TX seq=695 arm=3 e=59.55mJ n=457 k=4 us=99741
+TX seq=696 arm=3 e=59.38mJ n=444 k=5 us=99589
+TX seq=697 arm=3 e=59.54mJ n=457 k=6 us=99742
+TX seq=698 arm=3 e=59.33mJ n=444 k=7 us=99590
+TX seq=699 arm=3 e=59.55mJ n=457 k=8 us=99742
+TX seq=700 arm=3 e=59.38mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=691
+REWARD pdr=1.00 e_rata=59.45mJ e_norm=0.739 r=0.261 rssi=-66
+UPD,t=0,arm=3,r=0.261454
+TX seq=701 arm=2 e=46.27mJ n=381 k=0 us=83233
+TX seq=702 arm=2 e=46.10mJ n=371 k=1 us=83286
+TX seq=703 arm=2 e=46.36mJ n=381 k=2 us=83222
+TX seq=704 arm=2 e=46.20mJ n=371 k=3 us=83286
+TX seq=705 arm=2 e=46.26mJ n=381 k=4 us=83221
+TX seq=706 arm=2 e=46.15mJ n=371 k=5 us=83286
+TX seq=707 arm=2 e=46.28mJ n=381 k=6 us=83222
+TX seq=708 arm=2 e=46.16mJ n=371 k=7 us=83288
+TX seq=709 arm=2 e=46.24mJ n=381 k=8 us=83219
+TX seq=710 arm=2 e=46.23mJ n=371 k=9 us=83286
+ACK_TERIMA n=9 penanda=701
+REWARD pdr=0.90 e_rata=46.23mJ e_norm=0.574 r=0.326 rssi=-67
+UPD,t=0,arm=2,r=0.325766
+TX seq=711 arm=1 e=42.71mJ n=381 k=0 us=83223
+TX seq=712 arm=1 e=42.56mJ n=371 k=1 us=83286
+TX seq=713 arm=1 e=42.76mJ n=381 k=2 us=83222
+TX seq=714 arm=1 e=42.56mJ n=371 k=3 us=83290
+TX seq=715 arm=1 e=42.69mJ n=381 k=4 us=83222
+TX seq=716 arm=1 e=42.55mJ n=371 k=5 us=83286
+TX seq=717 arm=1 e=42.73mJ n=381 k=6 us=83219
+TX seq=718 arm=1 e=42.62mJ n=371 k=7 us=83286
+TX seq=719 arm=1 e=42.67mJ n=381 k=8 us=83221
+TX seq=720 arm=1 e=42.59mJ n=371 k=9 us=83288
+ACK_TERIMA n=10 penanda=711
+REWARD pdr=1.00 e_rata=42.64mJ e_norm=0.530 r=0.470 rssi=-66
+UPD,t=0,arm=1,r=0.470262
+SWEEP_PUTARAN p=19 urutan=3,2,4,1
+TX seq=721 arm=3 e=59.61mJ n=457 k=0 us=99764
+TX seq=722 arm=3 e=59.30mJ n=444 k=1 us=99586
+TX seq=723 arm=3 e=59.52mJ n=457 k=2 us=99741
+TX seq=724 arm=3 e=59.30mJ n=444 k=3 us=99590
+TX seq=725 arm=3 e=59.53mJ n=457 k=4 us=99741
+TX seq=726 arm=3 e=59.30mJ n=444 k=5 us=99589
+TX seq=727 arm=3 e=59.52mJ n=457 k=6 us=99742
+TX seq=728 arm=3 e=59.32mJ n=444 k=7 us=99590
+TX seq=729 arm=3 e=59.57mJ n=457 k=8 us=99741
+TX seq=730 arm=3 e=59.33mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=721
+REWARD pdr=1.00 e_rata=59.43mJ e_norm=0.738 r=0.262 rssi=-66
+UPD,t=0,arm=3,r=0.261733
+TX seq=731 arm=2 e=46.26mJ n=381 k=0 us=83221
+TX seq=732 arm=2 e=46.19mJ n=371 k=1 us=83288
+TX seq=733 arm=2 e=46.31mJ n=381 k=2 us=83219
+TX seq=734 arm=2 e=46.10mJ n=371 k=3 us=83288
+TX seq=735 arm=2 e=46.34mJ n=381 k=4 us=83222
+TX seq=736 arm=2 e=46.21mJ n=371 k=5 us=83286
+TX seq=737 arm=2 e=46.24mJ n=381 k=6 us=83220
+TX seq=738 arm=2 e=46.21mJ n=371 k=7 us=83286
+TX seq=739 arm=2 e=46.32mJ n=381 k=8 us=83219
+TX seq=740 arm=2 e=46.19mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=731
+REWARD pdr=1.00 e_rata=46.24mJ e_norm=0.574 r=0.426 rssi=-66
+UPD,t=0,arm=2,r=0.425621
+TX seq=741 arm=4 e=80.67mJ n=494 k=0 us=107804
+TX seq=742 arm=4 e=80.63mJ n=494 k=1 us=107805
+TX seq=743 arm=4 e=80.63mJ n=494 k=2 us=107805
+TX seq=744 arm=4 e=80.78mJ n=494 k=3 us=107805
+TX seq=745 arm=4 e=80.70mJ n=494 k=4 us=107805
+TX seq=746 arm=4 e=80.79mJ n=494 k=5 us=107805
+TX seq=747 arm=4 e=80.70mJ n=494 k=6 us=107805
+TX seq=748 arm=4 e=80.76mJ n=494 k=7 us=107805
+TX seq=749 arm=4 e=80.68mJ n=494 k=8 us=107805
+TX seq=750 arm=4 e=80.68mJ n=494 k=9 us=107805
+ACK_TERIMA n=9 penanda=741
+REWARD pdr=0.90 e_rata=80.70mJ e_norm=1.000 r=-0.100 rssi=-65
+UPD,t=0,arm=4,r=-0.100000
+TX seq=751 arm=1 e=42.67mJ n=381 k=0 us=83246
+TX seq=752 arm=1 e=42.60mJ n=371 k=1 us=83290
+TX seq=753 arm=1 e=42.68mJ n=381 k=2 us=83222
+TX seq=754 arm=1 e=42.62mJ n=371 k=3 us=83286
+TX seq=755 arm=1 e=42.67mJ n=381 k=4 us=83219
+TX seq=756 arm=1 e=42.57mJ n=371 k=5 us=83288
+TX seq=757 arm=1 e=42.69mJ n=381 k=6 us=83219
+TX seq=758 arm=1 e=42.62mJ n=371 k=7 us=83286
+TX seq=759 arm=1 e=42.72mJ n=381 k=8 us=83222
+TX seq=760 arm=1 e=42.55mJ n=371 k=9 us=83288
+ACK_TERIMA n=10 penanda=751
+REWARD pdr=1.00 e_rata=42.64mJ e_norm=0.530 r=0.470 rssi=-67
+UPD,t=0,arm=1,r=0.470315
+SWEEP_PUTARAN p=20 urutan=1,3,2,4
+TX seq=761 arm=1 e=42.69mJ n=381 k=0 us=83217
+TX seq=762 arm=1 e=42.68mJ n=371 k=1 us=83284
+TX seq=763 arm=1 e=42.71mJ n=381 k=2 us=83219
+TX seq=764 arm=1 e=42.60mJ n=371 k=3 us=83288
+TX seq=765 arm=1 e=42.70mJ n=381 k=4 us=83221
+TX seq=766 arm=1 e=42.61mJ n=371 k=5 us=83290
+TX seq=767 arm=1 e=42.63mJ n=381 k=6 us=83222
+TX seq=768 arm=1 e=42.56mJ n=371 k=7 us=83272
+TX seq=769 arm=1 e=42.73mJ n=381 k=8 us=83219
+TX seq=770 arm=1 e=42.59mJ n=371 k=9 us=83288
+ACK_TERIMA n=10 penanda=761
+REWARD pdr=1.00 e_rata=42.65mJ e_norm=0.530 r=0.470 rssi=-66
+UPD,t=0,arm=1,r=0.470186
+TX seq=771 arm=3 e=59.56mJ n=457 k=0 us=99746
+TX seq=772 arm=3 e=59.35mJ n=444 k=1 us=99590
+TX seq=773 arm=3 e=59.60mJ n=457 k=2 us=99741
+TX seq=774 arm=3 e=59.36mJ n=444 k=3 us=99590
+TX seq=775 arm=3 e=59.57mJ n=457 k=4 us=99742
+TX seq=776 arm=3 e=59.38mJ n=444 k=5 us=99590
+TX seq=777 arm=3 e=59.61mJ n=457 k=6 us=99742
+TX seq=778 arm=3 e=59.36mJ n=444 k=7 us=99590
+TX seq=779 arm=3 e=59.56mJ n=457 k=8 us=99741
+TX seq=780 arm=3 e=59.37mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=771
+REWARD pdr=1.00 e_rata=59.47mJ e_norm=0.739 r=0.261 rssi=-66
+UPD,t=0,arm=3,r=0.261195
+TX seq=781 arm=2 e=46.27mJ n=381 k=0 us=83222
+TX seq=782 arm=2 e=46.21mJ n=371 k=1 us=83286
+TX seq=783 arm=2 e=46.39mJ n=381 k=2 us=83222
+TX seq=784 arm=2 e=46.11mJ n=371 k=3 us=83276
+TX seq=785 arm=2 e=46.31mJ n=381 k=4 us=83222
+TX seq=786 arm=2 e=46.19mJ n=371 k=5 us=83286
+TX seq=787 arm=2 e=46.34mJ n=381 k=6 us=83220
+TX seq=788 arm=2 e=46.16mJ n=371 k=7 us=83288
+TX seq=789 arm=2 e=46.31mJ n=381 k=8 us=83219
+TX seq=790 arm=2 e=46.25mJ n=371 k=9 us=83290
+ACK_TERIMA n=10 penanda=781
+REWARD pdr=1.00 e_rata=46.25mJ e_norm=0.575 r=0.425 rssi=-67
+UPD,t=0,arm=2,r=0.425421
+TX seq=791 arm=4 e=80.60mJ n=494 k=0 us=107797
+TX seq=792 arm=4 e=80.63mJ n=494 k=1 us=107805
+TX seq=793 arm=4 e=80.58mJ n=494 k=2 us=107805
+TX seq=794 arm=4 e=80.63mJ n=494 k=3 us=107805
+TX seq=795 arm=4 e=80.76mJ n=494 k=4 us=107805
+TX seq=796 arm=4 e=80.74mJ n=494 k=5 us=107805
+TX seq=797 arm=4 e=80.83mJ n=494 k=6 us=107779
+TX seq=798 arm=4 e=80.76mJ n=494 k=7 us=107779
+TX seq=799 arm=4 e=80.69mJ n=494 k=8 us=107804
+TX seq=800 arm=4 e=80.66mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=791
+REWARD pdr=1.00 e_rata=80.69mJ e_norm=1.000 r=0.000 rssi=-66
+UPD,t=0,arm=4,r=0.000000
+SWEEP_PUTARAN p=21 urutan=4,2,3,1
+TX seq=801 arm=4 e=80.64mJ n=494 k=0 us=107779
+TX seq=802 arm=4 e=80.73mJ n=494 k=1 us=107801
+TX seq=803 arm=4 e=80.57mJ n=494 k=2 us=107805
+TX seq=804 arm=4 e=80.61mJ n=494 k=3 us=107805
+TX seq=805 arm=4 e=80.62mJ n=494 k=4 us=107805
+TX seq=806 arm=4 e=80.75mJ n=494 k=5 us=107805
+TX seq=807 arm=4 e=80.74mJ n=494 k=6 us=107805
+TX seq=808 arm=4 e=80.86mJ n=494 k=7 us=107805
+TX seq=809 arm=4 e=80.85mJ n=494 k=8 us=107805
+TX seq=810 arm=4 e=80.71mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=801
+REWARD pdr=1.00 e_rata=80.71mJ e_norm=1.000 r=0.000 rssi=-66
+UPD,t=0,arm=4,r=0.000000
+TX seq=811 arm=2 e=46.26mJ n=381 k=0 us=83219
+TX seq=812 arm=2 e=46.14mJ n=371 k=1 us=83286
+TX seq=813 arm=2 e=46.35mJ n=381 k=2 us=83219
+TX seq=814 arm=2 e=46.22mJ n=371 k=3 us=83290
+TX seq=815 arm=2 e=46.28mJ n=381 k=4 us=83220
+TX seq=816 arm=2 e=46.20mJ n=371 k=5 us=83286
+TX seq=817 arm=2 e=46.39mJ n=381 k=6 us=83219
+TX seq=818 arm=2 e=46.13mJ n=371 k=7 us=83288
+TX seq=819 arm=2 e=46.25mJ n=381 k=8 us=83222
+TX seq=820 arm=2 e=46.21mJ n=371 k=9 us=83290
+ACK_TERIMA n=10 penanda=811
+REWARD pdr=1.00 e_rata=46.24mJ e_norm=0.574 r=0.426 rssi=-67
+UPD,t=0,arm=2,r=0.425537
+TX seq=821 arm=3 e=59.56mJ n=457 k=0 us=99730
+TX seq=822 arm=3 e=59.38mJ n=444 k=1 us=99590
+TX seq=823 arm=3 e=59.61mJ n=457 k=2 us=99742
+TX seq=824 arm=3 e=59.36mJ n=444 k=3 us=99589
+TX seq=825 arm=3 e=59.60mJ n=457 k=4 us=99741
+TX seq=826 arm=3 e=59.38mJ n=444 k=5 us=99590
+TX seq=827 arm=3 e=59.62mJ n=457 k=6 us=99742
+TX seq=828 arm=3 e=59.36mJ n=444 k=7 us=99590
+TX seq=829 arm=3 e=59.59mJ n=457 k=8 us=99742
+TX seq=830 arm=3 e=59.36mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=821
+REWARD pdr=1.00 e_rata=59.48mJ e_norm=0.739 r=0.261 rssi=-68
+UPD,t=0,arm=3,r=0.261084
+TX seq=831 arm=1 e=42.66mJ n=381 k=0 us=83235
+TX seq=832 arm=1 e=42.58mJ n=371 k=1 us=83288
+TX seq=833 arm=1 e=42.75mJ n=381 k=2 us=83222
+TX seq=834 arm=1 e=42.63mJ n=371 k=3 us=83286
+TX seq=835 arm=1 e=42.65mJ n=381 k=4 us=83220
+TX seq=836 arm=1 e=42.55mJ n=371 k=5 us=83286
+TX seq=837 arm=1 e=42.75mJ n=381 k=6 us=83219
+TX seq=838 arm=1 e=42.60mJ n=371 k=7 us=83286
+TX seq=839 arm=1 e=42.72mJ n=381 k=8 us=83219
+TX seq=840 arm=1 e=42.62mJ n=371 k=9 us=83290
+ACK_TERIMA n=10 penanda=831
+REWARD pdr=1.00 e_rata=42.65mJ e_norm=0.530 r=0.470 rssi=-67
+UPD,t=0,arm=1,r=0.470175
+SWEEP_PUTARAN p=22 urutan=3,4,1,2
+TX seq=841 arm=3 e=59.66mJ n=457 k=0 us=99742
+TX seq=842 arm=3 e=59.28mJ n=444 k=1 us=99585
+TX seq=843 arm=3 e=59.64mJ n=457 k=2 us=99741
+TX seq=844 arm=3 e=59.29mJ n=444 k=3 us=99590
+TX seq=845 arm=3 e=59.66mJ n=457 k=4 us=99741
+TX seq=846 arm=3 e=59.28mJ n=444 k=5 us=99590
+TX seq=847 arm=3 e=59.67mJ n=457 k=6 us=99741
+TX seq=848 arm=3 e=59.31mJ n=444 k=7 us=99590
+TX seq=849 arm=3 e=59.64mJ n=457 k=8 us=99741
+TX seq=850 arm=3 e=59.31mJ n=444 k=9 us=99589
+ACK_TERIMA n=10 penanda=841
+REWARD pdr=1.00 e_rata=59.47mJ e_norm=0.739 r=0.261 rssi=-67
+UPD,t=0,arm=3,r=0.261211
+TX seq=851 arm=4 e=80.69mJ n=494 k=0 us=107791
+TX seq=852 arm=4 e=80.85mJ n=494 k=1 us=107805
+TX seq=853 arm=4 e=80.77mJ n=494 k=2 us=107805
+TX seq=854 arm=4 e=80.73mJ n=494 k=3 us=107805
+TX seq=855 arm=4 e=80.67mJ n=494 k=4 us=107805
+TX seq=856 arm=4 e=80.59mJ n=494 k=5 us=107805
+TX seq=857 arm=4 e=80.62mJ n=494 k=6 us=107805
+TX seq=858 arm=4 e=80.66mJ n=494 k=7 us=107805
+TX seq=859 arm=4 e=80.79mJ n=494 k=8 us=107805
+TX seq=860 arm=4 e=80.80mJ n=494 k=9 us=107805
+ACK_TERIMA n=10 penanda=851
+REWARD pdr=1.00 e_rata=80.72mJ e_norm=1.000 r=0.000 rssi=-67
+UPD,t=0,arm=4,r=0.000000
+TX seq=861 arm=1 e=42.75mJ n=381 k=0 us=83217
+CONTACT_WINDOW keluar: timeout_window
+COOLDOWN sisa 60s
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4604
+ho 0 tail 12 room 4
+load:0x40078000,len:15468
+load:0x40080400,len:4
+ho 8 tail 4 room 4
+load:0x40080404,len:3180
+entry 0x400805b8
+Bangun: t=0 seq=862 vbatt=4.18V
+CONTACT_WINDOW masuk rssi=-77 t=0
+TX seq=862 arm=1 e=42.61mJ n=381 k=0 us=83327
+TX seq=863 arm=1 e=42.45mJ n=371 k=1 us=83278
+TX seq=864 arm=1 e=42.59mJ n=381 k=2 us=83222
+TX seq=865 arm=1 e=42.55mJ n=371 k=3 us=83286
+TX seq=866 arm=1 e=42.61mJ n=381 k=4 us=83219
+TX seq=867 arm=1 e=42.52mJ n=371 k=5 us=83286
+TX seq=868 arm=1 e=42.65mJ n=381 k=6 us=83221
+TX seq=869 arm=1 e=42.46mJ n=371 k=7 us=83287
+TX seq=870 arm=1 e=42.62mJ n=381 k=8 us=83220
+TX seq=871 arm=1 e=42.53mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=862
+REWARD pdr=1.00 e_rata=42.56mJ e_norm=0.529 r=0.471 rssi=-70
+UPD,t=0,arm=1,r=0.471310
+TX seq=872 arm=2 e=46.14mJ n=381 k=0 us=83210
+TX seq=873 arm=2 e=46.06mJ n=371 k=1 us=83286
+TX seq=874 arm=2 e=46.22mJ n=381 k=2 us=83219
+TX seq=875 arm=2 e=46.09mJ n=371 k=3 us=83286
+TX seq=876 arm=2 e=46.14mJ n=381 k=4 us=83221
+TX seq=877 arm=2 e=46.17mJ n=371 k=5 us=83286
+TX seq=878 arm=2 e=46.18mJ n=381 k=6 us=83219
+TX seq=879 arm=2 e=46.05mJ n=371 k=7 us=83271
+TX seq=880 arm=2 e=46.28mJ n=381 k=8 us=83219
+TX seq=881 arm=2 e=46.13mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=872
+REWARD pdr=1.00 e_rata=46.15mJ e_norm=0.573 r=0.427 rssi=-69
+UPD,t=0,arm=2,r=0.426732
+SWEEP_PUTARAN p=23 urutan=4,2,1,3
+TX seq=882 arm=4 e=80.61mJ n=494 k=0 us=107788
+TX seq=883 arm=4 e=80.51mJ n=494 k=1 us=107800
+TX seq=884 arm=4 e=80.55mJ n=494 k=2 us=107804
+TX seq=885 arm=4 e=80.47mJ n=494 k=3 us=107804
+TX seq=886 arm=4 e=80.60mJ n=494 k=4 us=107804
+TX seq=887 arm=4 e=80.63mJ n=494 k=5 us=107804
+TX seq=888 arm=4 e=80.67mJ n=494 k=6 us=107804
+TX seq=889 arm=4 e=80.63mJ n=494 k=7 us=107804
+TX seq=890 arm=4 e=80.57mJ n=494 k=8 us=107804
+TX seq=891 arm=4 e=80.58mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=882
+REWARD pdr=1.00 e_rata=80.58mJ e_norm=1.000 r=0.000 rssi=-72
+UPD,t=0,arm=4,r=0.000000
+TX seq=892 arm=2 e=46.22mJ n=381 k=0 us=83232
+TX seq=893 arm=2 e=46.13mJ n=371 k=1 us=83286
+TX seq=894 arm=2 e=46.29mJ n=381 k=2 us=83222
+TX seq=895 arm=2 e=46.08mJ n=371 k=3 us=83286
+TX seq=896 arm=2 e=46.28mJ n=381 k=4 us=83219
+TX seq=897 arm=2 e=46.16mJ n=371 k=5 us=83286
+TX seq=898 arm=2 e=46.16mJ n=381 k=6 us=83222
+TX seq=899 arm=2 e=46.18mJ n=371 k=7 us=83287
+TX seq=900 arm=2 e=46.23mJ n=381 k=8 us=83221
+TX seq=901 arm=2 e=46.12mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=892
+REWARD pdr=1.00 e_rata=46.19mJ e_norm=0.574 r=0.426 rssi=-71
+UPD,t=0,arm=2,r=0.426268
+TX seq=902 arm=1 e=42.64mJ n=381 k=0 us=83228
+TX seq=903 arm=1 e=42.57mJ n=371 k=1 us=83286
+TX seq=904 arm=1 e=42.64mJ n=381 k=2 us=83220
+TX seq=905 arm=1 e=42.57mJ n=371 k=3 us=83286
+TX seq=906 arm=1 e=42.70mJ n=381 k=4 us=83220
+TX seq=907 arm=1 e=42.53mJ n=371 k=5 us=83286
+TX seq=908 arm=1 e=42.74mJ n=381 k=6 us=83220
+TX seq=909 arm=1 e=42.56mJ n=371 k=7 us=83286
+TX seq=910 arm=1 e=42.62mJ n=381 k=8 us=83219
+TX seq=911 arm=1 e=42.61mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=902
+REWARD pdr=1.00 e_rata=42.62mJ e_norm=0.529 r=0.471 rssi=-70
+UPD,t=0,arm=1,r=0.470589
+TX seq=912 arm=3 e=59.58mJ n=457 k=0 us=99764
+TX seq=913 arm=3 e=59.27mJ n=444 k=1 us=99589
+TX seq=914 arm=3 e=59.60mJ n=457 k=2 us=99741
+TX seq=915 arm=3 e=59.24mJ n=444 k=3 us=99589
+TX seq=916 arm=3 e=59.57mJ n=457 k=4 us=99741
+TX seq=917 arm=3 e=59.24mJ n=444 k=5 us=99589
+TX seq=918 arm=3 e=59.59mJ n=457 k=6 us=99742
+TX seq=919 arm=3 e=59.34mJ n=444 k=7 us=99589
+TX seq=920 arm=3 e=59.54mJ n=457 k=8 us=99740
+TX seq=921 arm=3 e=59.35mJ n=444 k=9 us=99590
+ACK_TERIMA n=10 penanda=912
+REWARD pdr=1.00 e_rata=59.43mJ e_norm=0.738 r=0.262 rssi=-71
+UPD,t=0,arm=3,r=0.261720
+SWEEP_PUTARAN p=24 urutan=4,1,2,3
+TX seq=922 arm=4 e=80.72mJ n=494 k=0 us=107782
+TX seq=923 arm=4 e=80.70mJ n=494 k=1 us=107800
+TX seq=924 arm=4 e=80.64mJ n=494 k=2 us=107804
+TX seq=925 arm=4 e=80.53mJ n=494 k=3 us=107804
+TX seq=926 arm=4 e=80.73mJ n=494 k=4 us=107804
+TX seq=927 arm=4 e=80.79mJ n=494 k=5 us=107804
+TX seq=928 arm=4 e=80.75mJ n=494 k=6 us=107804
+TX seq=929 arm=4 e=80.78mJ n=494 k=7 us=107804
+TX seq=930 arm=4 e=80.82mJ n=494 k=8 us=107804
+TX seq=931 arm=4 e=80.77mJ n=494 k=9 us=107804
+ACK_TERIMA n=10 penanda=922
+REWARD pdr=1.00 e_rata=80.72mJ e_norm=1.000 r=0.000 rssi=-70
+UPD,t=0,arm=4,r=0.000000
+TX seq=932 arm=1 e=42.68mJ n=381 k=0 us=83226
+TX seq=933 arm=1 e=42.68mJ n=371 k=1 us=83287
+TX seq=934 arm=1 e=42.68mJ n=381 k=2 us=83222
+TX seq=935 arm=1 e=42.59mJ n=371 k=3 us=83287
+TX seq=936 arm=1 e=42.76mJ n=381 k=4 us=83219
+TX seq=937 arm=1 e=42.58mJ n=371 k=5 us=83286
+TX seq=938 arm=1 e=42.68mJ n=381 k=6 us=83220
+TX seq=939 arm=1 e=42.63mJ n=371 k=7 us=83287
+TX seq=940 arm=1 e=42.70mJ n=381 k=8 us=83222
+TX seq=941 arm=1 e=42.57mJ n=371 k=9 us=83286
+ACK_TERIMA n=10 penanda=932
+REWARD pdr=1.00 e_rata=42.66mJ e_norm=0.530 r=0.470 rssi=-71
+UPD,t=0,arm=1,r=0.470121
+TX seq=942 arm=2 e=46.31mJ n=381 k=0 us=83230
+# rekam selesai 2026-12-10 10:59:30 baris=645

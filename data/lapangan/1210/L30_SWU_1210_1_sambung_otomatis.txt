@@ -1,0 +1,18 @@
+13:25:53 mulai mengawasi L30_SWU_1210_1_lanjut2
+13:26:34 putus (SerialException); terakhir ditulis 13:25:45; lanjut ke L30_SWU_1210_1_lanjut3
+13:26:50 putus (SerialException); terakhir ditulis 13:26:30; lanjut ke L30_SWU_1210_1_lanjut4
+13:31:23 lanjut4 macet tanpa error sejak 13:26:46 (2 lintasan tidak tercatat, keterangan Wahyu); dihentikan manual, lanjut ke L30_SWU_1210_1_lanjut5
+13:31:36 mulai mengawasi L30_SWU_1210_1_lanjut5
+13:32:09 lanjut5 tidak dijawab gateway; dihentikan, menunggu cabut-colok
+13:33:26 mulai mengawasi L30_SWU_1210_1_lanjut6
+14:35:00 mulai mengawasi L30_SWU_1210_1_lanjut7
+14:38:38 putus (SerialException); terakhir ditulis 14:37:26; lanjut ke L30_SWU_1210_1_lanjut8
+14:40:35 putus (SerialException); terakhir ditulis 14:40:25; lanjut ke L30_SWU_1210_1_lanjut9
+14:41:17 putus (SerialException); terakhir ditulis 14:40:41; lanjut ke L30_SWU_1210_1_lanjut10
+14:42:28 putus (SerialException); terakhir ditulis 14:41:14; lanjut ke L30_SWU_1210_1_lanjut11
+14:47:39 putus (SerialException); terakhir ditulis 14:47:29; lanjut ke L30_SWU_1210_1_lanjut12
+14:48:01 putus (SerialException); terakhir ditulis 14:47:36; lanjut ke L30_SWU_1210_1_lanjut13
+14:50:40 putus (SerialException); terakhir ditulis 14:50:29; lanjut ke L30_SWU_1210_1_lanjut14
+14:51:28 putus (SerialException); terakhir ditulis 14:50:37; lanjut ke L30_SWU_1210_1_lanjut15
+14:52:43 putus (SerialException); terakhir ditulis 14:51:25; lanjut ke L30_SWU_1210_1_lanjut16
+14:52:55 L30_SWU_1210_1_lanjut16 tidak dijawab gateway; perlu cabut-colok

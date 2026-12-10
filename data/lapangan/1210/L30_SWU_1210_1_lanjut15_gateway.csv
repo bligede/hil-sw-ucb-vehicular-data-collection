@@ -1,0 +1,6 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-10 14:51:24 port=COM11
+# id_window=L30_SWU_1210_1 diterima, berlaku pada siklus berikutnya
+# id_window=L30_SWU_1210_1 berlaku
+# rekam putus (SerialException), berkas terakhir ditulis 14:51:25; disambung otomatis ke L30_SWU_1210_1_lanjut16 pada 14:52:38
+# rekam berakhir: port COM11 hilang (CP2102 tidak terbaca) sekitar 14:52:43; tidak dilanjutkan karena sambungan L30 dihentikan untuk salin GPX

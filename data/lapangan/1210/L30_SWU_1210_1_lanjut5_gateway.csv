@@ -1,0 +1,3 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-10 13:31:28 port=COM11
+# gateway tidak menjawab sesudah dibuka 13:31:28 (tidak ada baris id_window); dihentikan 13:32:09, menunggu cabut-colok CP2102

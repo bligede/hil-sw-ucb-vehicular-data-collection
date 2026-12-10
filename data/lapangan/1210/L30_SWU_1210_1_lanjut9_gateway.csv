@@ -1,0 +1,13 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-10 14:40:31 port=COM11
+DATA,14164054,L30_SWU_1210_1,10302,1,43.5,4.05,-86,8.5,-42,148,1010
+# id_window=L30_SWU_1210_1 diterima, berlaku pada siklus berikutnya
+DATA,14164639,L30_SWU_1210_1,10303,1,43.5,4.05,-93,0.0,-54,152,1006
+DATA,14165224,L30_SWU_1210_1,10304,1,43.4,4.05,-95,-3.8,-46,148,1002
+DATA,14166394,L30_SWU_1210_1,10306,1,43.5,4.05,-95,-2.8,-46,148,994
+DATA,14166979,L30_SWU_1210_1,10307,1,43.5,4.05,-98,-6.2,-46,152,1006
+ACK,14167787,L30_SWU_1210_1,8,10299,,,,,,,
+# id_window=L30_SWU_1210_1 berlaku
+DATA,14167886,L30_SWU_1210_1,10309,1,43.5,4.04,-98,-9.5,-42,148,1002
+ACK,14173468,L30_SWU_1210_1,1,10309,,,,,,,
+# rekam putus (SerialException), berkas terakhir ditulis 14:40:41; disambung otomatis ke L30_SWU_1210_1_lanjut10 pada 14:41:13
