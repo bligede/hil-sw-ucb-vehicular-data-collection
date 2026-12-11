@@ -107,7 +107,10 @@ for r in rec:
         lin[-1].append(r)
     else:
         lin.append([r])
-tot = {"semua": 0, "tercatat": 0, "sah": 0, "lambat": 0, "cepat": 0, "tanpa_gps": 0}
+tot = {"semua": 0, "tercatat": 0, "sah": 0, "lambat": 0, "cepat": 0, "tanpa_gps": 0, "diam": 0}
+# keputusan saat motor diam tidak sah (aturan lapangan); diperiksa pada MODE lalu, ambang baku 1 km/jam
+DIAM_KMJ = float(os.environ.get("DIAM_KMJ", "1.0"))
+DIAM_CEK = os.environ.get("MODE", "lalu") == "lalu"
 baris = []
 HW = float(os.environ.get("HW", "3"))  # kecepatan lokal tiap keputusan: perpindahan sumbu jalan dalam +-HW s
 def v_at(t):
@@ -137,9 +140,12 @@ if os.environ.get("MODE", "lalu") == "lalu":
             i += 1
     lin2 = [[] for _ in LL]
     mids = [(LL[k][1] + LL[k+1][0]) / 2 for k in range(len(LL) - 1)]
+    diluar = []  # keputusan jauh di luar rentang lintasan GPS (lebih dari 120 s): tanpa kecepatan
     for r in rec:
+        if not LL or r[2] < LL[0][0] - 120 or r[2] > LL[-1][1] + 120:
+            diluar.append(r); continue
         lin2[bisect.bisect_left(mids, r[2])].append(r)
-    lin = [(L, LL[k][2]) for k, L in enumerate(lin2) if L]
+    lin = [(L, LL[k][2]) for k, L in enumerate(lin2) if L] + ([(diluar, None)] if diluar else [])
 if os.environ.get("MODE", "lalu") == "kontak":
     # cara SOP (olah_lintasan_gps.py): lintasan = kontak gateway (DATA dengan jeda <= 20 s), kecepatan = |s_keluar - s_masuk| / lama
     # kontak; tambahan keputusan 9 Des: kontak yang GPS-nya berlubang (> 5 s) tidak dihitung
@@ -186,6 +192,8 @@ for i, L in enumerate(lin, 1):
         if not r[3]: continue
         tot["tercatat"] += 1
         if v is None: tot["tanpa_gps"] += 1; ng += 1
+        elif DIAM_CEK and (lambda w: w is not None and w < DIAM_KMJ)(v_at(r[2])):
+            tot["diam"] += 1; nl += 1  # motor diam saat keputusan (GPS +-HW s di bawah DIAM_KMJ): tidak sah
         elif vmin <= v <= vmax: tot["sah"] += 1; ns += 1
         elif v < vmin: tot["lambat"] += 1; nl += 1
         else: tot["cepat"] += 1; nc += 1
@@ -200,7 +208,7 @@ snode = (nx - mx) * math.cos(ang) + (ny - my) * math.sin(ang)
 dd = sorted(abs(s_at(r[2]) - snode) for r in rec if s_at(r[2]) is not None)
 if dd: print("jarak sepanjang jalan dari node saat keputusan: median %.0f m, p90 %.0f m, maks %.0f m" % (dd[len(dd)//2], dd[int(len(dd)*0.9)], dd[-1]))
 print("offset jam gateway->PC %.2f s; bagian:" % off, [c[2] for c in cakupan])
-print("JUMLAH: keputusan %(semua)d, tercatat gateway %(tercatat)d, SAH %(sah)d, lambat %(lambat)d, cepat %(cepat)d, tanpa GPS %(tanpa_gps)d" % tot)
+print("JUMLAH: keputusan %(semua)d, tercatat gateway %(tercatat)d, SAH %(sah)d, lambat %(lambat)d, cepat %(cepat)d, tanpa GPS %(tanpa_gps)d, diam %(diam)d" % tot)
 if keluar:
     with open(keluar, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["lintasan", "jam_mulai", "keputusan", "tercatat_gateway", "v_kmj_rentang", "sah", "lambat", "cepat", "tanpa_gps"]); w.writerows(baris)
