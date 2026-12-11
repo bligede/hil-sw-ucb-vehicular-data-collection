@@ -1,0 +1,23 @@
+11 Des 2026, catatan cepat operator G (bahan CATATAN_LAPANGAN_1211)
+- K05_SWP_1211_1 11:12:51-12:21:45, laptop N 236; sah 205 (4-6 km/jam, per lintasan); GPX kosong 11:33:04-11:35:08 (22 keputusan tidak dihitung); CP2102 putus 11:22:39, 11:28:54, 11:29:57 (bagian _lanjut3.._lanjut6).
+- K15_SWP_1211_1 12:31:55-13:46:56, laptop N 230; sah 213 (12-18 km/jam); CP2102 tidak putus.
+- K30_SWP_1211_1 13:52:09-14:14:30, laptop N 42; sah 36 (24-36 km/jam); CP2102 tidak putus.
+- ACUAN_1211_AKHIR 14:22:38 ditandai (-7/-6/-7/-8 dB, downlink -4); AKHIR_2 14:29:45 ditandai (-10/-10/-11/-10, downlink -8); AKHIR_3 14:35:38 penutup K (-4/-3/-4/-4, downlink -2, hilang 0/465). Sebab geser AKHIR/AKHIR_2 belum diketahui.
+- Energi: AWAL_4 -1,4..-1,8 % (vbatt 4,16), AKHIR_3 +1,2..+1,7 % (vbatt 4,04); tidak lulus +-1 %.
+- Jeda sekitar 62 s sekali per blok acuan ada di semua blok (AWAL_4, AKHIR, AKHIR_2): pola tetap, bukan node berhenti.
+- Tegangan sel (multimeter) sesudah blok K, sebelum diisi: 4,052 V.
+- Keterangan Wahyu: sebelum AKHIR_3 yang diperbaiki adalah jarak gateway dan antena yang agak miring (pada AKHIR dan AKHIR_2 jarak tidak tepat 3 m dan antena agak miring).
+- Cara hitung kuota disatukan (11 Des siang, atas permintaan Wahyu): lintasan = satu kali lalu melewati node menurut GPS,
+  kecepatan = rata-rata GPS pada ruas +-100 m dari node, yang dihitung = keputusan node (UPD, sama dengan laptop N),
+  ruas dengan GPS berlubang > 5 s tidak dihitung. Hasil: L05 156, L15 206, L30 173+39, K05 209, K15 229, K30 193+41.
+  Pembanding alat SOP olah_lintasan_gps.py apa adanya (kontak gateway, ACK gateway): L05 133, L15 171, L30 142+28, K05 205, K15 212, K30 118+36.
+- Sel sesudah diisi saat makan siang: 4,191 V (multimeter).
+- Flash sweep_lemah di lapangan (MAC cocok, digest matched), bukti flash_verify_node_sweep_lemah.txt.
+- ACUAN_1211_TENGAH 16:25:56 ditandai (+4/+5/+4/+5 dB; jarak kurang dari 3 m menurut Wahyu); TENGAH_2 16:31:50 pembuka lemah
+  (-3/-2/-4/-3, hilang 0/432; menit pertama masih sekitar +5 dB). Dugaan Wahyu: perangkat dingin menambah kualitas sinyal (tidak ada data suhu; sebab belum diketahui).
+- L05_SWP_1211_1 16:43:43-17:05:57, laptop N 105; 4 lintasan 5,0/5,3/5,2/5,1 km/jam; sah 104; L05 total 156+104 = 260. 1 paket # TOLAK alasan=vbatt (seq 902, rssi -97).
+- ACUAN_1211_AKHIR_4 17:12:52 penutup lemah: -1/0/-1/-1 dB, hilang 1/484; uplink lulus (status ditandai karena downlink belum dibandingkan tanpa log node).
+- Dengan log node: banner sweep_lemah "RSSI detect=-111 exit=-116" terlihat di ACUAN_1211_TENGAH_node.txt.
+  TENGAH downlink +5 dB, energi lulus; TENGAH_2 downlink -1 dB, energi lulus (+0,00..+0,24 %), ditandai hanya Arm 3 -4 dB;
+  AKHIR_4 TIDAK DITANDAI (uplink -1/0/-1/-1, downlink +1, energi -0,35..-0,65 %, hilang 1/484).
+- Tegangan sel akhir sesi (multimeter): 4,127 V (17:23).

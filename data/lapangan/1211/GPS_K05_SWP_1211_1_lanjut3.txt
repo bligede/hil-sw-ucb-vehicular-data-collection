@@ -1,0 +1,12 @@
+ZONA KONTAK DARI GPS  gateway data/lapangan/1211/K05_SWP_1211_1_lanjut3_gateway.csv
+  GPX data/lapangan/1211/20261211-111230 - K05 swp.gpx: 4042 titik, 11:12:30 s/d 12:22:23 (UTC+8)
+  jam gateway -> jam PC: selisih terkecil dari 2 kontak (sebaran 0.7 s)
+  sumbu jalan: ujung putar balik s = -199 m dan 186 m (panjang 385 m), lateral median 4.1 m
+  titik node: koordinat node (s = -3 m); taksiran dari puncak RSSI s = 63 m (selisih 66 m)
+
+  Kontak | arah | lama s | keputusan (ACK) | R masuk m | R keluar m | panjang zona m | kec. km/jam | RSSI puncak
+  1 | turun | 21 | 4 | 123 | -93 | 30 | 5.3 | -90
+  2 | turun | 43 | 7 | 45 | 13 | 58 | 4.9 | -73
+
+  R masuk (m sebelum node): median 84 (45..123); R keluar (m sesudah node): median -40 (-93..13)
+  panjang zona median 44 m; kecepatan selama kontak median 5.1 km/jam (4.9..5.3)

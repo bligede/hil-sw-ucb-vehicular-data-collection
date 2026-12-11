@@ -1,0 +1,8 @@
+11:13:11 mulai mengawasi K05_SWP_1211_1
+11:23:13 K05_SWP_1211_1_lanjut tidak dijawab gateway; dicoba lagi
+11:24:12 K05_SWP_1211_1_lanjut2 tidak dijawab gateway; dicoba lagi
+11:24:32 tidak dijawab; terakhir ditulis 11:22:39; lanjut ke K05_SWP_1211_1_lanjut3
+11:29:05 putus (SerialException); terakhir ditulis 11:28:19; lanjut ke K05_SWP_1211_1_lanjut4
+11:30:09 putus (SerialException); terakhir ditulis 11:28:54; lanjut ke K05_SWP_1211_1_lanjut5
+11:30:56 putus (SerialException); terakhir ditulis 11:29:57; lanjut ke K05_SWP_1211_1_lanjut6
+12:21:45 dihentikan (aba-aba stop; laptop N 236)

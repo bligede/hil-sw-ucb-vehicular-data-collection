@@ -1,0 +1,5 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-11 11:28:53 port=COM11
+# id_window=K05_SWP_1211_1 diterima, berlaku pada siklus berikutnya
+# id_window=K05_SWP_1211_1 berlaku
+# rekam putus (SerialException), berkas terakhir ditulis 11:28:54; disambung otomatis ke K05_SWP_1211_1_lanjut5 pada 11:29:56

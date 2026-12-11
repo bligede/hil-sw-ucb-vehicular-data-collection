@@ -1,0 +1,30 @@
+{
+ "node_s": -3.374885830090626,
+ "node_cara": "koordinat node",
+ "node_puncak_s": -7.759572372297182,
+ "geser_jam": 1796957319.307,
+ "kontak": [
+  {
+   "kontak": 1,
+   "arah": "turun",
+   "lama_s": 101.5,
+   "keputusan_ack": 18,
+   "r_masuk_m": 59.5,
+   "r_keluar_m": 88.7,
+   "panjang_m": 148.2,
+   "kec_kmj": 5.3,
+   "rssi_puncak": -70
+  },
+  {
+   "kontak": 2,
+   "arah": "naik",
+   "lama_s": 125.3,
+   "keputusan_ack": 22,
+   "r_masuk_m": 108.4,
+   "r_keluar_m": 75.8,
+   "panjang_m": 184.2,
+   "kec_kmj": 5.3,
+   "rssi_puncak": -76
+  }
+ ]
+}

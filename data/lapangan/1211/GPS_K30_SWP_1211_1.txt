@@ -1,0 +1,24 @@
+ZONA KONTAK DARI GPS  gateway data/lapangan/1211/K30_SWP_1211_1_gateway.csv
+  GPX data/lapangan/1211/20261211-135240 - K30swp.gpx: 1333 titik, 13:52:40 s/d 14:14:52 (UTC+8)
+  jam gateway -> jam PC: selisih terkecil dari 13 kontak (sebaran 1.5 s)
+  sumbu jalan: ujung putar balik s = -332 m dan 295 m (panjang 627 m), lateral median 5.3 m
+  titik node: koordinat node (s = 33 m); taksiran dari puncak RSSI s = 42 m (selisih 9 m)
+
+  Kontak | arah | lama s | keputusan (ACK) | R masuk m | R keluar m | panjang zona m | kec. km/jam | RSSI puncak
+  1 | turun | 11 | 2 | 23 | 62 | 85 | 28.2 | -80
+  2 | naik | 11 | 2 | 34 | 61 | 95 | 30.5 | -76
+  3 | turun | 16 | 3 | 20 | 111 | 130 | 29.3 | -81
+  4 | naik | 16 | 3 | 75 | 49 | 124 | 27.7 | -75
+  5 | turun | 11 | 2 | 53 | 43 | 96 | 31.5 | -77
+  6 | naik | 11 | 2 | 31 | 57 | 88 | 28.7 | -83
+  7 | turun | 21 | 4 | 32 | 119 | 151 | 26.1 | -80
+  8 | naik | 10 | 2 | 26 | 44 | 70 | 25.3 | -73
+  9 | turun | 22 | 4 | 38 | 138 | 175 | 29.2 | -82
+  10 | naik | 22 | 4 | 76 | 96 | 172 | 28.0 | -85
+  11 | turun | 9 | 2 | 59 | 8 | 67 | 28.2 | -69
+  12 | naik | 15 | 3 | 78 | 36 | 115 | 27.0 | -75
+  13 | turun | 20 | 3 | 36 | 124 | 160 | 29.0 | -70
+
+  R masuk (m sebelum node): median 36 (20..78); R keluar (m sesudah node): median 61 (8..138)
+  panjang zona median 115 m; kecepatan selama kontak median 28.2 km/jam (25.3..31.5)
+  batas masuk (s mutlak, median kontak >= 60 m): arah naik -22 m, arah turun 69 m; tengahnya s = 24 m -> bila zona simetris terhadap node: R deteksi sekitar 45 m per sisi
