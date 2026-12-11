@@ -1,0 +1,2 @@
+node di-reset lewat USB
+Merekam ke data/lapangan/1211/uji_meja/UJI_MEJA_1211_*.  Ctrl+C untuk berhenti.
