@@ -19,10 +19,13 @@ henti() {
 }
 echo "$(date +%H:%M:%S) mulai mengawasi $AKTIF" >> $LOG
 pantau $AKTIF
+# perbaikan 12 Des 2026: Traceback lama yang sudah ada di stdout sebelum pengawasan dimulai tidak dihitung
+# (dulu membuat pengawas langsung pindah ke bagian berikutnya). Hanya isi stdout sesudah OFS byte yang diperiksa.
+OFS=$(stat -c %s $D/${AKTIF}_rekam_stdout.txt 2>/dev/null || echo 0)
 while true; do
   F=$D/${AKTIF}_gateway.csv; S=$D/${AKTIF}_rekam_stdout.txt
   sebab=""
-  if grep -q "Traceback\|SerialException" $S 2>/dev/null; then sebab="putus (SerialException)"; fi
+  if tail -c +$((OFS+1)) $S 2>/dev/null | grep -q "Traceback\|SerialException"; then sebab="putus (SerialException)"; fi
   if [ -z "$sebab" ] && [ -f $F ]; then
     a=$(( $(date +%s) - $(stat -c %Y $F) ))
     [ $a -gt $DIAM ] && sebab="diam $a s tanpa error"
@@ -37,7 +40,7 @@ while true; do
       $PY -I tools/rekam.py --gateway $PORT --id $ID --detik 0 --awalan $D/$BARU > $D/${BARU}_rekam_stdout.txt 2>&1 &
       sleep 12
       if grep -q "id_window=$ID berlaku" $D/${BARU}_gateway.csv 2>/dev/null; then
-        AKTIF=$BARU; pantau $AKTIF
+        AKTIF=$BARU; OFS=0; pantau $AKTIF
         echo "$(date +%H:%M:%S) $sebab; terakhir ditulis $akhir; lanjut ke $AKTIF" >> $LOG
         break
       fi

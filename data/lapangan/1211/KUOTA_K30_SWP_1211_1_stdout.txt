@@ -1,0 +1,16 @@
+  1 13:54:11 keputusan  2 tercatat  2  v=26.0-26.0   sah  2 lambat  0 cepat  0 tanpaGPS 0
+  2 13:55:33 keputusan  2 tercatat  2  v=29.4-29.4   sah  2 lambat  0 cepat  0 tanpaGPS 0
+  3 13:56:47 keputusan  4 tercatat  4  v=28.8-28.8   sah  4 lambat  0 cepat  0 tanpaGPS 0
+  4 13:58:29 keputusan  4 tercatat  4  v=27.9-27.9   sah  4 lambat  0 cepat  0 tanpaGPS 0
+  5 14:00:00 keputusan  2 tercatat  2  v=30.0-30.0   sah  2 lambat  0 cepat  0 tanpaGPS 0
+  6 14:01:45 keputusan  2 tercatat  2  v=28.6-28.6   sah  2 lambat  0 cepat  0 tanpaGPS 0
+  7 14:04:05 keputusan  4 tercatat  4  v=25.6-25.6   sah  4 lambat  0 cepat  0 tanpaGPS 0
+  8 14:05:39 keputusan  3 tercatat  3  v=26.7-26.7   sah  3 lambat  0 cepat  0 tanpaGPS 0
+  9 14:06:47 keputusan  4 tercatat  4  v=27.9-27.9   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 10 14:07:42 keputusan  5 tercatat  5  v=27.6-27.6   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 11 14:09:40 keputusan  2 tercatat  2  v=24.7-24.7   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 12 14:11:13 keputusan  3 tercatat  3  v=27.0-27.0   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 13 14:12:26 keputusan  5 tercatat  4  v=28.1-28.1   sah  4 lambat  0 cepat  0 tanpaGPS 0
+jarak sepanjang jalan dari node saat keputusan: median 57 m, p90 171 m, maks 296 m
+offset jam gateway->PC 1796957319.41 s; bagian: ['K30_SWP_1211_1_gateway.csv']
+JUMLAH: keputusan 42, tercatat gateway 41, SAH 41, lambat 0, cepat 0, tanpa GPS 0, diam 0

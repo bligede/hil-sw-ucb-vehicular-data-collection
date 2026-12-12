@@ -1,0 +1,37 @@
+  1 12:33:48 keputusan  5 tercatat  5  v=14.6-14.6   sah  5 lambat  0 cepat  0 tanpaGPS 0
+  2 12:35:17 keputusan  9 tercatat  9  v=13.8-13.8   sah  8 lambat  1 cepat  0 tanpaGPS 0
+  3 12:38:30 keputusan  4 tercatat  4  v=13.9-13.9   sah  4 lambat  0 cepat  0 tanpaGPS 0
+  4 12:39:36 keputusan  8 tercatat  8  v=14.1-14.1   sah  8 lambat  0 cepat  0 tanpaGPS 0
+  5 12:41:32 keputusan  5 tercatat  5  v=13.9-13.9   sah  5 lambat  0 cepat  0 tanpaGPS 0
+  6 12:44:12 keputusan  4 tercatat  4  v=15.4-15.4   sah  4 lambat  0 cepat  0 tanpaGPS 0
+  7 12:45:37 keputusan  9 tercatat  9  v=14.2-14.2   sah  8 lambat  1 cepat  0 tanpaGPS 0
+  8 12:48:36 keputusan  8 tercatat  8  v=14.6-14.6   sah  7 lambat  1 cepat  0 tanpaGPS 0
+  9 12:51:42 keputusan  7 tercatat  7  v=15.0-15.0   sah  7 lambat  0 cepat  0 tanpaGPS 0
+ 10 12:53:41 keputusan  7 tercatat  7  v=14.0-14.0   sah  7 lambat  0 cepat  0 tanpaGPS 0
+ 11 12:55:23 keputusan  9 tercatat  9  v=15.1-15.1   sah  8 lambat  1 cepat  0 tanpaGPS 0
+ 12 12:58:00 keputusan 10 tercatat 10  v=14.2-14.2   sah 10 lambat  0 cepat  0 tanpaGPS 0
+ 13 12:59:54 keputusan  7 tercatat  7  v=14.5-14.5   sah  7 lambat  0 cepat  0 tanpaGPS 0
+ 14 13:01:33 keputusan  9 tercatat  9  v=14.2-14.2   sah  9 lambat  0 cepat  0 tanpaGPS 0
+ 15 13:03:29 keputusan  6 tercatat  6  v=13.8-13.8   sah  6 lambat  0 cepat  0 tanpaGPS 0
+ 16 13:05:11 keputusan 10 tercatat 10  v=14.9-14.9   sah 10 lambat  0 cepat  0 tanpaGPS 0
+ 17 13:08:18 keputusan  4 tercatat  4  v=14.2-14.2   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 18 13:09:45 keputusan  8 tercatat  8  v=15.2-15.2   sah  8 lambat  0 cepat  0 tanpaGPS 0
+ 19 13:12:34 keputusan  6 tercatat  6  v=13.7-13.7   sah  6 lambat  0 cepat  0 tanpaGPS 0
+ 20 13:14:23 keputusan  5 tercatat  5  v=14.9-14.9   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 21 13:15:28 keputusan  8 tercatat  8  v=14.3-14.3   sah  8 lambat  0 cepat  0 tanpaGPS 0
+ 22 13:17:49 keputusan  6 tercatat  6  v=15.6-15.6   sah  6 lambat  0 cepat  0 tanpaGPS 0
+ 23 13:21:06 keputusan  5 tercatat  5  v=14.9-14.9   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 24 13:22:40 keputusan  6 tercatat  6  v=14.2-14.2   sah  5 lambat  1 cepat  0 tanpaGPS 0
+ 25 13:25:12 keputusan  4 tercatat  4  v=13.8-13.8   sah  3 lambat  1 cepat  0 tanpaGPS 0
+ 26 13:28:25 keputusan  5 tercatat  5  v=14.1-14.1   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 27 13:29:54 keputusan  5 tercatat  5  v=15.5-15.5   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 28 13:32:23 keputusan  8 tercatat  8  v=14.6-14.6   sah  7 lambat  1 cepat  0 tanpaGPS 0
+ 29 13:35:22 keputusan  9 tercatat  9  v=13.9-13.9   sah  9 lambat  0 cepat  0 tanpaGPS 0
+ 30 13:37:03 keputusan  8 tercatat  8  v=14.1-14.1   sah  8 lambat  0 cepat  0 tanpaGPS 0
+ 31 13:39:04 keputusan  8 tercatat  8  v=14.5-14.5   sah  8 lambat  0 cepat  0 tanpaGPS 0
+ 32 13:40:34 keputusan  7 tercatat  7  v=15.0-15.0   sah  6 lambat  1 cepat  0 tanpaGPS 0
+ 33 13:43:37 keputusan  3 tercatat  3  v=14.0-14.0   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 34 13:45:04 keputusan  8 tercatat  7  v=14.9-14.9   sah  7 lambat  0 cepat  0 tanpaGPS 0
+jarak sepanjang jalan dari node saat keputusan: median 43 m, p90 123 m, maks 209 m
+offset jam gateway->PC 1796957318.89 s; bagian: ['K15_SWP_1211_1_gateway.csv']
+JUMLAH: keputusan 230, tercatat gateway 229, SAH 221, lambat 0, cepat 0, tanpa GPS 0, diam 8

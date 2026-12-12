@@ -10,7 +10,7 @@ Cara baku (MODE=lalu, disepakati 11 Des 2026; dipakai untuk semua rekaman):
 - keputusan yang seq-nya jatuh di celah rekaman gateway tidak dihitung.
 MODE lain (lintasan, kontak, per keputusan) hanya untuk pembanding.
 
-Pemakaian: python -I tools/kuota_gps.py FOLDER ID GPX VMIN VMAX [--csv keluar.csv]
+Pemakaian: python -I tools/kuota_gps.py FOLDER ID GPX[|GPX2...] VMIN VMAX [--csv keluar.csv] [--keputusan kep.csv]
   env GGLOB: pola berkas gateway (baku ID*), RUAS: setengah panjang ruas (baku 100)
 """
 import bisect, csv, glob, math, os, re, sys, datetime as dt
@@ -27,13 +27,13 @@ JEDA = 20.0
 pts = {}
 cakupan = []
 offs = []
+bag = []  # per berkas gateway: (nama, offset jam berkas atau None, [(seq, ts_ms)])
 for g in sorted(g for g in glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv")) if "_gabungan_" not in g):
     rows = [r for r in csv.reader(open(g, encoding="utf-8", errors="replace")) if r]
     D = [(int(r[3]), int(r[1])) for r in rows if r[0] == "DATA" and len(r) > 3 and r[1].isdigit() and r[3].isdigit()]
-    for s, t in D:
-        pts.setdefault(s, t)
     if not D:
         continue
+    offs_g = []
     cakupan.append((min(s for s, _ in D), max(s for s, _ in D), os.path.basename(g)))
     # offset jam: pantau "kontak N mulai" vs DATA pertama kontak N
     p = g[:-4] + "_pantau.txt"
@@ -50,8 +50,27 @@ for g in sorted(g for g in glob.glob(os.path.join(folder, os.environ.get("GGLOB"
             m = re.match(r"(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) kontak (\d+) mulai", ln)
             if m and int(m.group(2)) <= len(kont):
                 pc = dt.datetime.strptime(m.group(1), "%Y-%m-%d %H:%M:%S").timestamp()
-                offs.append(pc - int(kont[int(m.group(2)) - 1][0][1]) / 1000)
+                offs_g.append(pc - int(kont[int(m.group(2)) - 1][0][1]) / 1000)
+    offs += offs_g
+    bag.append((os.path.basename(g), min(offs_g) if offs_g else None, D))
+# offset jam per kelompok berkas (perbaikan 12 Des 2026): ts_ms gateway mulai dari nol lagi sesudah gateway
+# dimatikan-dinyalakan, sehingga berkas dari boot gateway berbeda punya offset berbeda jauh. Offset berkas yang
+# berselisih <= KLUSTER s dianggap satu boot dan memakai min offset kelompoknya (sama dengan cara lama, min semua
+# berkas, bila gateway tidak pernah reboot; hitungan rekaman lama tidak berubah).
+KLUSTER = 30.0
+ob = sorted(o for _, o, _ in bag if o is not None)
+klas = []
+for o in ob:
+    if klas and o - klas[-1][-1] <= KLUSTER: klas[-1].append(o)
+    else: klas.append([o])
+def off_kel(o):
+    return min(next(k for k in klas if o in k)) if o is not None else min(offs)
 off = min(offs)
+OFF_BERKAS = {}
+for nm, o, D in bag:
+    OFF_BERKAS[nm] = off_kel(o)
+    for s, t in D:
+        pts.setdefault(s, t / 1000 + OFF_BERKAS[nm])
 S = sorted(pts)
 T = [pts[s] for s in S]
 
@@ -60,7 +79,7 @@ def seq2pc(s):
     if i == 0: i = 1
     if i >= len(S): i = len(S) - 1
     s0, s1, t0, t1 = S[i-1], S[i], T[i-1], T[i]
-    return (t0 + (t1 - t0) * (s - s0) / (s1 - s0)) / 1000 + off
+    return t0 + (t1 - t0) * (s - s0) / (s1 - s0)
 
 # 2. node: UPD -> seq TX terakhir
 dec = []
@@ -75,14 +94,15 @@ for ln in open(os.path.join(folder, ID + "_node.txt"), encoding="utf-8", errors=
 
 # 3. GPS
 ns = {"g": "http://www.topografix.com/GPX/1/1"}
-tr = ET.parse(gpx).getroot()
+# GPX boleh lebih dari satu berkas, dipisah "|" (mis. rekaman HP terputus di tengah skenario, 12 Des 2026)
 G = []
-for p in tr.iter():
-    if p.tag.endswith("trkpt"):
-        tt = [c for c in p if c.tag.endswith("time")]
-        if not tt: continue
-        t = dt.datetime.strptime(tt[0].text[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=dt.timezone.utc).timestamp()
-        G.append((t, float(p.get("lat")), float(p.get("lon"))))
+for gx in gpx.split("|"):
+    for p in ET.parse(gx).getroot().iter():
+        if p.tag.endswith("trkpt"):
+            tt = [c for c in p if c.tag.endswith("time")]
+            if not tt: continue
+            t = dt.datetime.strptime(tt[0].text[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=dt.timezone.utc).timestamp()
+            G.append((t, float(p.get("lat")), float(p.get("lon"))))
 G.sort()
 lat0, lon0 = G[0][1], G[0][2]
 X = [((lo - lon0) * 111320 * math.cos(math.radians(lat0)), (la - lat0) * 110540) for _, la, lo in G]
@@ -155,7 +175,7 @@ if os.environ.get("MODE", "lalu") == "kontak":
     # kontak; tambahan keputusan 9 Des: kontak yang GPS-nya berlubang (> 5 s) tidak dihitung
     KT = []
     for g in sorted(g for g in glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv")) if "_gabungan_" not in g):
-        Dt = sorted(int(r[1]) / 1000 + off for r in csv.reader(open(g, encoding="utf-8", errors="replace"))
+        Dt = sorted(int(r[1]) / 1000 + OFF_BERKAS.get(os.path.basename(g), off) for r in csv.reader(open(g, encoding="utf-8", errors="replace"))
                     if r and r[0] == "DATA" and len(r) > 3 and r[1].isdigit())
         if not Dt: continue
         cur = [Dt[0]]
@@ -212,6 +232,8 @@ snode = (nx - mx) * math.cos(ang) + (ny - my) * math.sin(ang)
 dd = sorted(abs(s_at(r[2]) - snode) for r in rec if s_at(r[2]) is not None)
 if dd: print("jarak sepanjang jalan dari node saat keputusan: median %.0f m, p90 %.0f m, maks %.0f m" % (dd[len(dd)//2], dd[int(len(dd)*0.9)], dd[-1]))
 print("offset jam gateway->PC %.2f s; bagian:" % off, [c[2] for c in cakupan])
+if len(klas) > 1:
+    print("gateway reboot terdeteksi: %d kelompok offset;" % len(klas), {nm: round(o, 2) for nm, o in OFF_BERKAS.items()})
 print("JUMLAH: keputusan %(semua)d, tercatat gateway %(tercatat)d, SAH %(sah)d, lambat %(lambat)d, cepat %(cepat)d, tanpa GPS %(tanpa_gps)d, diam %(diam)d" % tot)
 if keluar:
     with open(keluar, "w", newline="", encoding="utf-8") as f:

@@ -1,0 +1,47 @@
+  1 17:03:43 keputusan  4 tercatat  0  v=28.2-28.2   sah  0 lambat  0 cepat  0 tanpaGPS 0
+  2 17:06:51 keputusan  2 tercatat  0  v=26.8-26.8   sah  0 lambat  0 cepat  0 tanpaGPS 0
+  3 17:11:00 keputusan  3 tercatat  2  v=28.8-28.8   sah  2 lambat  0 cepat  0 tanpaGPS 0
+  4 17:12:19 keputusan  5 tercatat  5  v=28.2-28.2   sah  5 lambat  0 cepat  0 tanpaGPS 0
+  5 17:13:21 keputusan  3 tercatat  3  v=29.6-29.6   sah  3 lambat  0 cepat  0 tanpaGPS 0
+  6 17:14:06 keputusan  4 tercatat  3  v=27.5-27.5   sah  3 lambat  0 cepat  0 tanpaGPS 0
+  7 17:15:45 keputusan  1 tercatat  0  v=29.1-29.1   sah  0 lambat  0 cepat  0 tanpaGPS 0
+  8 17:16:45 keputusan  3 tercatat  0  v=26.2-26.2   sah  0 lambat  0 cepat  0 tanpaGPS 0
+  9 17:19:44 keputusan  3 tercatat  1  v=28.5-28.5   sah  1 lambat  0 cepat  0 tanpaGPS 0
+ 10 17:21:33 keputusan  4 tercatat  4  v=27.7-27.7   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 11 17:22:42 keputusan  5 tercatat  5  v=30.0-30.0   sah  5 lambat  0 cepat  0 tanpaGPS 0
+ 12 17:23:53 keputusan  3 tercatat  3  v=27.7-27.7   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 13 17:25:22 keputusan  2 tercatat  2  v=29.9-29.9   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 14 17:26:17 keputusan  3 tercatat  3  v=28.5-28.5   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 15 17:27:26 keputusan  2 tercatat  2  v=29.0-29.0   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 16 17:28:23 keputusan  4 tercatat  4  v=26.8-26.8   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 17 17:29:40 keputusan  2 tercatat  2  v=30.7-30.7   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 18 17:30:48 keputusan  3 tercatat  3  v=27.6-27.6   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 19 17:31:53 keputusan  2 tercatat  2  v=28.8-28.8   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 20 17:32:53 keputusan  3 tercatat  3  v=25.9-25.9   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 21 17:33:53 keputusan  2 tercatat  2  v=29.6-29.6   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 22 17:35:17 keputusan  2 tercatat  2  v=26.9-26.9   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 23 17:36:26 keputusan  7 tercatat  4  v=-           sah  0 lambat  0 cepat  0 tanpaGPS 4
+ 24 17:40:36 keputusan  7 tercatat  3  v=28.8-28.8   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 25 17:44:07 keputusan  3 tercatat  3  v=28.3-28.3   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 26 17:45:28 keputusan  2 tercatat  2  v=28.3-28.3   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 27 17:46:17 keputusan  3 tercatat  3  v=28.2-28.2   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 28 17:47:32 keputusan  2 tercatat  2  v=28.1-28.1   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 29 17:48:46 keputusan  2 tercatat  2  v=28.8-28.8   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 30 17:49:56 keputusan  2 tercatat  2  v=28.1-28.1   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 31 17:52:48 keputusan  2 tercatat  2  v=27.2-27.2   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 32 17:53:38 keputusan  3 tercatat  3  v=27.9-27.9   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 33 17:54:44 keputusan  3 tercatat  3  v=29.3-29.3   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 34 17:55:56 keputusan  4 tercatat  4  v=28.2-28.2   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 35 17:57:20 keputusan  2 tercatat  2  v=29.5-29.5   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 36 17:58:24 keputusan  4 tercatat  4  v=27.7-27.7   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 37 17:59:22 keputusan  3 tercatat  3  v=29.7-29.7   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 38 18:00:34 keputusan  4 tercatat  4  v=25.1-25.1   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 39 18:02:47 keputusan  2 tercatat  2  v=28.5-28.5   sah  2 lambat  0 cepat  0 tanpaGPS 0
+ 40 18:03:51 keputusan  3 tercatat  3  v=30.9-30.9   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 41 18:04:37 keputusan  3 tercatat  3  v=31.1-31.1   sah  3 lambat  0 cepat  0 tanpaGPS 0
+ 42 18:05:44 keputusan  4 tercatat  4  v=26.9-26.9   sah  4 lambat  0 cepat  0 tanpaGPS 0
+ 43 18:06:39 keputusan  3 tercatat  2  v=28.2-28.2   sah  2 lambat  0 cepat  0 tanpaGPS 0
+jarak sepanjang jalan dari node saat keputusan: median 40 m, p90 148 m, maks 216 m
+offset jam gateway->PC 1797065883.99 s; bagian: ['K30_SWU_1212_1_lanjut10_gateway.csv', 'K30_SWU_1212_1_lanjut4_gateway.csv', 'K30_SWU_1212_1_lanjut8_gateway.csv', 'K30_SWU_1212_1_lanjut9_gateway.csv']
+gateway reboot terdeteksi: 2 kelompok offset; {'K30_SWU_1212_1_lanjut10_gateway.csv': 1797068472.37, 'K30_SWU_1212_1_lanjut4_gateway.csv': 1797065883.99, 'K30_SWU_1212_1_lanjut8_gateway.csv': 1797065883.99, 'K30_SWU_1212_1_lanjut9_gateway.csv': 1797065883.99}
+JUMLAH: keputusan 133, tercatat gateway 111, SAH 107, lambat 0, cepat 0, tanpa GPS 4, diam 0
