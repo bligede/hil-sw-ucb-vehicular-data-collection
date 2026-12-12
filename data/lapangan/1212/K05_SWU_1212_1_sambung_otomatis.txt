@@ -1,0 +1,2 @@
+11:23:08 mulai mengawasi K05_SWU_1212_1
+12:05:48 diam 303 s tanpa error; terakhir ditulis 12:00:29; lanjut ke K05_SWU_1212_1_lanjut

@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\Wahyu\TESIS\firmware\tools\rekam.py", line 131, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\Wahyu\TESIS\firmware\tools\rekam.py", line 88, in main
+    g = buka_tanpa_reset(a.gateway)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Wahyu\TESIS\firmware\tools\rekam.py", line 39, in buka_tanpa_reset
+    s.open()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\serial\serialwin32.py", line 80, in open
+    self._reconfigure_port()
+  File "C:\Users\user\AppData\Local\Programs\Python\Python312\Lib\site-packages\serial\serialwin32.py", line 222, in _reconfigure_port
+    raise SerialException(
+serial.serialutil.SerialException: Cannot configure port, something went wrong. Original message: PermissionError(13, 'A device attached to the system is not functioning.', None, 31)

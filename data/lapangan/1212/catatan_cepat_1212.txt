@@ -1,0 +1,51 @@
+- Tegangan sel di lapangan sebelum AWAL (laporan Wahyu, 10:32): 4,2 V. Syarat mulai > 4,15 V terpenuhi.
+- ACUAN_1212_AWAL 10:42:10-10:47:40 (sweep_kuat): hilang 0/484, uplink +1/+2/+1/+1 dB, downlink +3,5 dB (> 3 dB), energi -1,53..-1,96 % (vbatt 4,20). STATUS: SESI DITANDAI (downlink).
+- Flash swucb_kuat 10:51 (MAC ac:67:b2:3c:84:24, SHA-256 af9117b1, verify cocok). Node mati, belum dinyalakan.
+- Flash sweep_kuat 10:59 untuk mengulang blok pembuka (MAC cocok, SHA-256 1b6e872c, verify cocok).
+- ACUAN_1212_AWAL_2 11:00:49-11:06:20: hilang 0/485, uplink +1/+2/+1/+1 dB, downlink +3,0 dB, energi -1,30..-1,84 % (vbatt 4,18). STATUS: tidak ditandai. Blok pembuka sesi 6.
+  Log node disalin dengan nama ACUAN_1212_AWAL2_node.txt; salinan bernama baku ACUAN_1212_AWAL_2_node.txt dibuat, berkas asli tetap.
+- Flash swucb_kuat 11:11 sesudah AWAL_2 (MAC cocok, SHA-256 af9117b1, verify cocok). Berkas flash_verify_node_swucb_kuat.txt (10:51) tidak dipakai untuk rekaman: node di-flash ulang ke sweep_kuat untuk AWAL_2.
+- K05_SWU_1212_1: stop atas kata Wahyu 12:45. Paket terakhir 12:00:29; bagian _lanjut 12:05:36 (diam 303 s); bagian _lanjut DATA 966, ACK 110. Total ACK gateway 229.
+- 12:47 hujan turun (laporan Wahyu), sesudah K05 berhenti. Node tetap menyala (status agen dijaga), gateway mati.
+- K05_SWU_1212_1: laptop N 230 keputusan, 17 lintasan 5,1-6,1 km/jam; kuota_gps SAH 212 (lintasan 8, 6,1 km/jam, 16 cepat). Kuota terpenuhi.
+- 12:57 KEPUTUSAN Wahyu: K30_SWU direkam sebelum K15_SWU (hujan). Urutan agen hari ini menjadi K05 -> K30 -> (K15 bila waktu cukup). Penyimpangan dari urutan rencana K05-K15-K30, dicatat.
+- 13:02 hujan reda (laporan Wahyu).
+- 14:03 hujan lagi saat K30 (laporan Wahyu). Rekaman gateway K30_SWU_1212_1 dihentikan 14:03:47. Node tetap menyala, gateway dimatikan.
+- K30_SWU_1212_1 (13:09-14:03): log node 107 keputusan t=231-337 bersambung dari K05, tanpa RESET AGEN; 43 lintasan 24-30 km/jam; kuota_gps SAH 105 (diam 2). Kurang 95.
+- 16:39 hujan reda (laporan Wahyu).
+- 16:47 KEPUTUSAN Wahyu: K30_SWU dilanjutkan sampai 200 sah walau lewat 17.30 (bisa sampai malam). Penyimpangan dari batas lintasan terakhir 17.30 di skenario Sesi 6. Blok ACUAN_1212_AKHIR sesudah K30.
+- 16:56 K30 lanjut: rekam pertama gagal (COM11 semaphore timeout), rekam kedua 16:54:23 hanya menerima byte acak lalu diam, id_window tidak diterima gateway. Rekam dihentikan.
+- K30 lanjut: rekam ketiga 17:00:26 berhasil, id_window berlaku; berkas percobaan gagal disimpan sebagai K30_SWU_1212_1_lanjut_gagal_gateway.csv (tanpa DATA).
+- 17:00:48 penyambung otomatis membaca Traceback lama (percobaan gagal 16:53 di K30_SWU_1212_1_lanjut_rekam_stdout.txt) dan pindah ke _lanjut2 (17:00:36, id_window berlaku). Bagian _lanjut kosong (0 DATA). Perlu perbaikan alat: abaikan stdout sebelum pengawasan dimulai.
+- 17:03 USB gateway putus (ClearCommError Access denied), sesudah itu gateway tidak menjawab id_window (lanjut3-lanjut7 kosong). Penyambung otomatis dan rekam dihentikan 17:07. Sejak 17:00 tidak ada DATA. Sebabnya belum diketahui (dugaan: gateway/kabel lembap sesudah hujan).
+- 17:09 uji USB: gateway menjawab id_window. Rekam K30_SWU_1212_1_lanjut8 mulai 17:09:45, penyambung otomatis mengawasi lanjut8.
+- 17:14:35 DATA terakhir di lanjut8 (4 lintasan, 14 ACK). Dua lintasan sesudahnya tanpa DATA walau rekam hidup dan port terbuka. Rekam dan penyambung dihentikan 17:18:16 untuk menyalakan ulang gateway. Sebabnya belum diketahui.
+- 17:19 gateway dinyalakan ulang; uji id_window lulus; rekam K30_SWU_1212_1_lanjut9 mulai 17:19:57 dengan penyambung otomatis.
+- 17:37:30 DATA terakhir di lanjut9 (15 lintasan, 41 ACK); dua lintasan sesudahnya tanpa DATA, port tetap terbuka (pola sama dengan 17:14). Rekam dihentikan 17:40:26 untuk menyalakan ulang gateway. Sebabnya belum diketahui.
+- 17:42 gateway dinyalakan ulang kedua kali; rekam K30_SWU_1212_1_lanjut10 mulai 17:42:09.
+- K30_SWU_1212_1 lanjut: stop atas kata Wahyu 18:08:43; laptop N 133 (log lanjut); ACK gateway sesudah hujan 14+41+55 = 110.
+- K30_SWU_1212_1_lanjut (16:53-18:08): log node 133 keputusan t=338-470 bersambung, tanpa RESET AGEN. Tercatat gateway 111, 22 tidak tercatat (sebagian besar saat gateway macet 17:14-17:19 dan 17:37-17:42; node menerima ACK timeout, reward -1 masuk window agen).
+  Kuota dihitung per bagian gateway karena jam gateway mulai dari nol sesudah dinyalakan ulang (satu offset untuk semua bagian memberi 95, salah): lanjut8 13, lanjut9 38 (tanpa GPS 4), lanjut10 56 = 107 sah.
+  K30_SWU_1212_1 total: 105 + 107 = 212 sah. Kuota terpenuhi. Perlu perbaikan kuota_gps.py: offset jam per bagian gateway.
+- 18:21 KEPUTUSAN Wahyu: K15_SWU_1212_1 direkam malam ini dengan agen yang sama (urutan K05 -> K30 -> K15), kondisi gelap diabaikan. Blok AKHIR sesudah K15.
+- 19:54 Wahyu mematikan internet sebentar (HP lowbat). Rekam K15 lanjut dan penyambung otomatis tetap berjalan lokal.
+- K15_SWU_1212_1: stop atas kata Wahyu 20:22:31; laptop N 241.
+- K15_SWU_1212_1 (18:21-20:22): log node 241 keputusan t=471-711 bersambung, tanpa RESET AGEN; 57 lintasan 13,3-14,8 km/jam; kuota per bagian gateway: utama 154 (tanpa GPS 10, diam 3) + lanjut 71 = 225 sah. Kuota terpenuhi. Jeda 19:46-19:54 (HP lowbat).
+- Flash sweep_kuat 20:38 untuk ACUAN_1212_AKHIR (MAC cocok, SHA-256 1b6e872c, verify cocok).
+- ACUAN_1212_AKHIR 20:41:32 dihentikan 20:44:31: uplink sementara 5-6 dB lebih lemah dari AWAL_2; Wahyu: jarak kurang dari 3 m, lalu diralat: jarak LEBIH dari 3 m. DITANDAI (pemasangan), tidak dipakai. Diulang sebagai ACUAN_1212_AKHIR_2.
+- ACUAN_1212_AKHIR_2 20:45:05 dihentikan 20:46:52: uplink 6,5-7,5 dB lebih lemah dari AWAL_2, laju paket rendah (43 paket dalam 80 s). DITANDAI, tidak dipakai. Sebabnya belum diketahui.
+
+21:00 ACUAN_1212_AKHIR_4 selesai (20:54:42 mulai, 330 s DATA). Analisis gateway saja (log node belum disalin):
+  loss 2/485 (0.41 %), vbatt 3.97 awal/akhir, min 3.96 V.
+  uplink med Arm1-4: -78/-74/-71/-65 (AWAL_2: -72.8/-68.9/-65.4/-59.6, sekitar -5 dB).
+  geser vs hari pertama: -4/-3/-5/-4 dB. STATUS: DITANDAI (butir 13).
+  Sebabnya belum diketahui. Rencana: hentikan blok penutup malam ini, periksa antena dan konektor besok pagi di tempat terang.
+
+21:05 salin: log node AKHIR, AKHIR_2, AKHIR_3, AKHIR_4 tersalin (21:03). Analisis lengkap (olah_blok_acuan, pembanding 1205 AWAL_S2):
+  AKHIR   (176 s, dihentikan, jarak > 3 m): uplink -5/-5/-5.5/-5, downlink -4.0, loss 0/318. DITANDAI.
+  AKHIR_2 (102 s, dihentikan): uplink -6/-5/-6/-5, downlink -4.0, loss 0/75. DITANDAI.
+  AKHIR_3 (330 s): uplink -4/-3/-5/-4, downlink -2.0, loss 3/346 menurut log node (0.87 %), energi LULUS. DITANDAI (uplink).
+  AKHIR_4 (330 s): uplink -4/-3/-5/-4, downlink -2.0, loss 2/485 (0.41 %), energi -0.99..-1.08 %. DITANDAI (uplink).
+  Pembanding AWAL_2 pagi: uplink +1/+2/+1/+1, downlink +3.0. Jadi uplink dan downlink sama-sama turun sekitar 5 dB dari pagi.
+  vbatt node 3.96-3.98 V (di atas batas henti 3.95 V).
+  Keputusan Wahyu: blok penutup Sesi 6 berhenti di AKHIR_4, status DITANDAI. Sebabnya belum diketahui. Antena dan konektor diperiksa besok pagi tanpa diubah posisinya.

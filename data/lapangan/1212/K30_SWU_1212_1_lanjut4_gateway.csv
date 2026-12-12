@@ -1,0 +1,8 @@
+jenis,ts_ms,id_window,seq,arm,e_prev_mJ,vbatt,rssi,snr,ax,ay,az
+# rekam mulai 2026-12-12 17:03:56 port=COM11
+DATA,352625,K30_SWU_1212_1,3402,2,45.9,4.04,-94,-2.2,-101,140,982
+# id_window=K30_SWU_1212_1 diterima, berlaku pada siklus berikutnya
+DATA,353209,K30_SWU_1212_1,3403,2,46.0,4.03,-91,1.8,-105,140,982
+DATA,353792,K30_SWU_1212_1,3404,2,45.9,4.04,-88,5.2,-105,140,982
+DATA,354376,K30_SWU_1212_1,3405,2,46.0,4.03,-88,5.2,-105,144,982
+# rekam tidak dijawab, berkas terakhir ditulis 17:00:37; disambung otomatis ke K30_SWU_1212_1_lanjut5 pada 17:04:14

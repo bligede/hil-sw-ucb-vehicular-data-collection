@@ -1,0 +1,2 @@
+18:22:05 mulai mengawasi K15_SWU_1212_1
+19:51:49 diam 301 s tanpa error; terakhir ditulis 19:46:34; lanjut ke K15_SWU_1212_1_lanjut

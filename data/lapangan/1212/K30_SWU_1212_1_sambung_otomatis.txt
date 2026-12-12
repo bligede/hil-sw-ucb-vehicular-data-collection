@@ -1,0 +1,11 @@
+13:09:32 mulai mengawasi K30_SWU_1212_1
+17:00:34 mulai mengawasi K30_SWU_1212_1_lanjut
+17:00:48 putus (SerialException); terakhir ditulis 17:00:26; lanjut ke K30_SWU_1212_1_lanjut2
+17:03:46 K30_SWU_1212_1_lanjut3 tidak dijawab gateway; dicoba lagi
+17:04:08 K30_SWU_1212_1_lanjut4 tidak dijawab gateway; dicoba lagi
+17:04:27 K30_SWU_1212_1_lanjut5 tidak dijawab gateway; dicoba lagi
+17:04:45 K30_SWU_1212_1_lanjut6 tidak dijawab gateway; dicoba lagi
+17:05:06 tidak dijawab; terakhir ditulis 17:00:37; lanjut ke K30_SWU_1212_1_lanjut7
+17:09:52 mulai mengawasi K30_SWU_1212_1_lanjut8
+17:20:11 mulai mengawasi K30_SWU_1212_1_lanjut9
+17:42:17 mulai mengawasi K30_SWU_1212_1_lanjut10
