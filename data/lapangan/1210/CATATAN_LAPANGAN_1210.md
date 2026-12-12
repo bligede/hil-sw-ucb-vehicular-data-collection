@@ -29,18 +29,19 @@ Esptool 5.3.1 milik Python312, MAC ac:67:b2:3c:84:24, write-flash "Hash of data 
 | ACUAN_1210_AWAL_2 | 10:54:20-10:59:28 | tidak dipakai, DITANDAI | geser +6/+7/+6/+7 dB, downlink +7 dB; hilang 3/441; energi lulus |
 | ACUAN_1210_AWAL_3 | 11:00:21-11:05:29 | pembuka sesi, tidak ditandai | geser +1/+2/+1/+1 dB, downlink +1 dB; hilang 0/441; energi lulus |
 | (flash) | 11:09 | | swucb_lemah |
-| L05_SWU_1210_1 | 11:18:38-12:06:33 | sah (sebagian) | log node t = 36..332 (296 keputusan); CP2102 putus 1 kali, lanjut di _lanjut 11:58:02 |
+| L05_SWU_1210_1 | 11:18:38-12:06:33 | sah (sebagian) | log node t = 37..332 (296 keputusan); CP2102 putus 1 kali, lanjut di _lanjut 11:58:02 |
 | L15_SWU_1210_1 | 12:09:37-13:14:15 | sah | t = 333..627 (295 keputusan); CP2102 putus 2 kali dan macet 1 kali tanpa error (12:50:28, dua lintasan tanpa DATA); bagian _lanjut, _lanjut2, _lanjut3 |
 | L30_SWU_1210_1 | 13:15:29-14:13:24 | sah | t = 628..878 (251 keputusan); CP2102 putus/macet 6 kali (13:18-13:33), bagian _lanjut.._lanjut6 |
-| (tanpa log) | 14:14:28-14:34:23 | tidak tercatat | t = 879..1009 (131 keputusan) tidak ada di log node mana pun dan tidak ada rekam gateway. Sebabnya belum diketahui |
-| L30_SWU_1210_1 sambungan | 14:34:41-14:52:43 | sah | log node L30_SWU_1210_1_lanjut_node.txt, t = 1010..1066 (56 keputusan); gateway _lanjut7.._lanjut15, CP2102 putus 9 kali, disambung otomatis; berakhir karena port COM11 hilang 14:52:43 |
-| L05_SWU_1210_1 sambungan | 15:01:58-15:28:34 | sah, penyimpangan | log node L05_SWU_1210_1_lanjut_node.txt, t = 1066..1214 (148 keputusan); gateway L05_SWU_1210_1_sambung; agen sama sesudah L15 dan L30 (pilihan A Wahyu) |
+| (tanpa log) | 14:14:28-14:34:23 | tidak tercatat | t = 879..1010 (132 keputusan) tidak ada di log node mana pun dan tidak ada rekam gateway. Sebabnya belum diketahui |
+| L30_SWU_1210_1 sambungan | 14:34:41-14:52:43 | sah | log node L30_SWU_1210_1_lanjut_node.txt, t = 1011..1066 (56 keputusan); gateway _lanjut7.._lanjut15, CP2102 putus 9 kali, disambung otomatis; berakhir karena port COM11 hilang 14:52:43 |
+| L05_SWU_1210_1 sambungan | 15:01:58-15:28:34 | sah, penyimpangan | log node L05_SWU_1210_1_lanjut_node.txt, t = 1067..1214 (148 keputusan); gateway L05_SWU_1210_1_sambung; agen sama sesudah L15 dan L30 (pilihan A Wahyu) |
 | (flash) | 15:37 | | sweep_lemah |
 | ACUAN_1210_AKHIR | 15:43:09-15:48:40 | tidak dipakai, DITANDAI | geser +5/+5/+5/+5 dB, downlink +5 dB; hilang 0/485; energi lulus |
 | ACUAN_1210_AKHIR_2 | 15:51:27-15:56:58 | penutup sesi, DITANDAI | geser -3/-2/-3/-4 dB (Arm 4 lewat batas), downlink -2 dB; hilang 0/477; energi lulus |
 
-RESET AGEN SW-UCB tidak ada di log node hari ini: log node L05_SWU_1210_1 dimulai 11:18:20 pada t=36, jadi reset agen
-sesudah flash 11:09 dan 36 keputusan pertama (t = 0..35) tidak tercatat. Sebabnya belum diketahui. Akibatnya replay
+RESET AGEN SW-UCB tidak ada di log node hari ini: log node L05_SWU_1210_1 dimulai 11:18:20 (baris Bangun t=36,
+keputusan pertama UPD t=37), jadi reset agen sesudah flash 11:09 dan 36 keputusan pertama (t = 1..36) tidak tercatat
+(keputusan pertama sesudah reset bernomor t=1, seperti di log K05_SWU_1212_1). Sebabnya belum diketahui. Akibatnya replay
 agen dari nol tidak dapat dijalankan untuk sesi ini.
 
 Pembacaan CP2102 terhenti 19 kali sepanjang hari (16 SerialException, 2 macet tanpa error, 1 tidak menjawab). USB

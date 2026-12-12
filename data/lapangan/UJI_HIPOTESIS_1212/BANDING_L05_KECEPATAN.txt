@@ -1,0 +1,26 @@
+PERBANDINGAN L05_SWU_1210_1 (pagi 10 Des) MENURUT KECEPATAN LINTASAN (tools/banding_l05_kecepatan.py)
+agen SW-UCB sama (t 37..330); keputusan tanpa GPS dan saat motor diam tidak ikut
+
+dalam batas (<= 6 km/jam): lintasan [1, 3, 5, 6, 7], kecepatan [5.4, 5.6, 5.9, 5.9, 6.0] km/jam
+  keputusan 157, PDR 0.824, ACK diterima 0.917, reward rata +0.108, E/paket sukses 63.70 mJ, arm [37, 54, 59, 7]
+  keputusan per lintasan: [35, 30, 33, 30, 29], t: ['37-71', '100-129', '158-190', '191-220', '221-249']
+    lintasan  1  5.4 km/jam  keputusan 35  PDR 0.786  ACK 0.943  reward +0.146  E/sukses  61.42  arm [7, 25, 1, 2]
+    lintasan  3  5.6 km/jam  keputusan 30  PDR 0.780  ACK 0.900  reward +0.094  E/sukses  62.03  arm [20, 1, 9, 0]
+    lintasan  5  5.9 km/jam  keputusan 33  PDR 0.842  ACK 0.970  reward +0.099  E/sukses  69.79  arm [2, 1, 30, 0]
+    lintasan  6  5.9 km/jam  keputusan 30  PDR 0.873  ACK 0.867  reward +0.049  E/sukses  67.34  arm [0, 11, 14, 5]
+    lintasan  7  6.0 km/jam  keputusan 29  PDR 0.841  ACK 0.897  reward +0.149  E/sukses  57.03  arm [8, 16, 5, 0]
+
+di atas batas (> 6 km/jam): lintasan [2, 4, 9, 10], kecepatan [6.6, 6.1, 6.1, 6.6] km/jam
+  keputusan 109, PDR 0.864, ACK diterima 0.872, reward rata +0.116, E/paket sukses 60.96 mJ, arm [6, 66, 29, 8]
+  keputusan per lintasan: [28, 27, 30, 24], t: ['72-99', '131-157', '276-305', '307-330']
+    lintasan  2  6.6 km/jam  keputusan 28  PDR 0.818  ACK 0.821  reward +0.063  E/sukses  64.13  arm [0, 19, 7, 2]
+    lintasan  4  6.1 km/jam  keputusan 27  PDR 0.893  ACK 0.815  reward -0.000  E/sukses  67.63  arm [1, 3, 20, 3]
+    lintasan  9  6.1 km/jam  keputusan 30  PDR 0.860  ACK 0.967  reward +0.244  E/sukses  54.97  arm [4, 24, 2, 0]
+    lintasan 10  6.6 km/jam  keputusan 24  PDR 0.892  ACK 0.875  reward +0.147  E/sukses  57.26  arm [1, 20, 0, 3]
+
+Selisih (di atas batas - dalam batas), bootstrap 10000 ulangan, unit lintasan (4 vs 5 lintasan):
+  pdr                 +0.041  CI 95 % [-0.003, +0.082]
+  ack                 -0.046  CI 95 % [-0.110, +0.030]
+  reward              +0.007  CI 95 % [-0.088, +0.109]
+  e_sukses            -2.742  CI 95 % [-9.308, +3.774]
+  kep_per_lintasan    -4.150  CI 95 % [-7.100, -1.350]

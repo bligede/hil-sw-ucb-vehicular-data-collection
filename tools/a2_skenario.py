@@ -109,7 +109,7 @@ for s, bg in SKEN.items():
             ["%.3f" % x["rata"][a] for a in (1, 2, 3, 4)], x["terbaik"], x["setara"], x["kelas"], ci))
 
 # SW-UCB L: arm pada keputusan sah, fase peralihan = 50 keputusan pertama skenario (t agen)
-SWU = [("L05", "L05_SWU_1210_1", 0), ("L15", "L15_SWU_1210_1", 333), ("L30", "L30_SWU_1210_1", 628),
+SWU = [("L05", "L05_SWU_1210_1", 1), ("L15", "L15_SWU_1210_1", 333), ("L30", "L30_SWU_1210_1", 628),
        ("L30 sambungan", "L30_SWU_1210_1_lanjut", None), ("L05 sambungan", "L05_SWU_1210_1_lanjut", 1067)]
 hasil["swucb"] = {}
 for nama, id_, t0 in SWU:

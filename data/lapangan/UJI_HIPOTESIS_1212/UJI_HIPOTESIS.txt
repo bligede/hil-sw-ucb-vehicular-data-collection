@@ -1,0 +1,125 @@
+UJI HIPOTESIS H-MINOR 2, H-MINOR 3, H-MAYOR (b)  (tools/uji_hipotesis.py; aturan di kepala skrip)
+bootstrap 10000 ulangan, unit lintasan, benih 20261205; keputusan berstatus sah (kuota_gps MODE lalu)
+
+====================================================================================================
+SKENARIO K05  kelas KUAT (arm terbaik 2, setara [1])
+  sapuan ['K05_SWP_1211_1']: lintasan 13
+    Arm 1: paket  530, PDR  77.5 %, E/paket sukses  54.92 mJ (ganjil  52.16)
+    Arm 2: paket  530, PDR  88.5 %, E/paket sukses  52.22 mJ (ganjil  52.07)
+    Arm 3: paket  490, PDR  91.0 %, E/paket sukses  65.31 mJ (ganjil  65.81)
+    Arm 4: paket  520, PDR  97.9 %, E/paket sukses  82.31 mJ (ganjil  82.83)
+  statis optimal: Arm 2 (dipilih dari lintasan ganjil), dinilai pada 6 lintasan genap: 52.44 mJ
+  statis worst-case: Arm 4, 82.31 mJ (13 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 212, lintasan 16, arm [77, 107, 19, 9], E/paket sukses 53.96 mJ, PDR 88.4 % CI [85.8, 91.1]
+     E_SWUCB/E_optimal = 1.029, CI [0.957, 1.114] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +28.35 mJ, CI [+25.21, +31.11] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TERPENUHI
+  SW-UCB tunak: keputusan 163, lintasan 13, arm [77, 63, 16, 7], E/paket sukses 53.91 mJ, PDR 88.0 % CI [84.8, 91.2]
+     E_SWUCB/E_optimal = 1.028, CI [0.950, 1.123] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +28.40 mJ, CI [+24.66, +31.50] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TERPENUHI
+  H-Minor 2 (KUAT): arm terbanyak fase tunak [1] (hitungan [77, 63, 16, 7]) -> DIDUKUNG; bootstrap: arm terbanyak sama pada 65.4 % ulangan
+
+====================================================================================================
+SKENARIO K15  kelas KUAT (arm terbaik 3, setara [1, 2])
+  sapuan ['K15_SWP_1211_1']: lintasan 34
+    Arm 1: paket  560, PDR  64.6 %, E/paket sukses  66.47 mJ (ganjil  80.23)
+    Arm 2: paket  540, PDR  74.4 %, E/paket sukses  62.59 mJ (ganjil  64.17)
+    Arm 3: paket  550, PDR  87.1 %, E/paket sukses  68.90 mJ (ganjil  75.79)
+    Arm 4: paket  560, PDR  98.2 %, E/paket sukses  82.86 mJ (ganjil  83.53)
+  statis optimal: Arm 2 (dipilih dari lintasan ganjil), dinilai pada 17 lintasan genap: 61.76 mJ
+  statis worst-case: Arm 4, 82.86 mJ (34 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 225, lintasan 55, arm [129, 66, 18, 12], E/paket sukses 61.49 mJ, PDR 76.0 % CI [72.6, 79.5]
+     E_SWUCB/E_optimal = 0.996, CI [0.878, 1.126] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +21.37 mJ, CI [+17.66, +25.16] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  SW-UCB tunak: keputusan 187, lintasan 45, arm [97, 66, 13, 11], E/paket sukses 62.09 mJ, PDR 75.7 % CI [71.8, 79.8]
+     E_SWUCB/E_optimal = 1.005, CI [0.882, 1.144] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +20.77 mJ, CI [+16.44, +25.09] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  H-Minor 2 (KUAT): arm terbanyak fase tunak [1] (hitungan [97, 66, 13, 11]) -> DIDUKUNG; bootstrap: arm terbanyak sama pada 90.4 % ulangan
+
+====================================================================================================
+SKENARIO K30  kelas LEMAH (arm terbaik 4, setara [2, 3])
+  sapuan ['K30_SWP_1209_1', 'K30_SWP_1211_1']: lintasan 73
+    Arm 1: paket  590, PDR  39.0 %, E/paket sukses 110.26 mJ (ganjil 112.24)
+    Arm 2: paket  540, PDR  45.2 %, E/paket sukses 103.23 mJ (ganjil 127.61)
+    Arm 3: paket  590, PDR  63.6 %, E/paket sukses  94.52 mJ (ganjil  96.88)
+    Arm 4: paket  590, PDR  94.1 %, E/paket sukses  86.46 mJ (ganjil  86.04)
+  statis optimal: Arm 4 (dipilih dari lintasan ganjil), dinilai pada 25 lintasan genap: 86.93 mJ
+  statis worst-case: Arm 4, 86.46 mJ (53 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 212, lintasan 81, arm [45, 106, 34, 27], E/paket sukses 69.88 mJ, PDR 74.6 % CI [71.4, 77.9]
+     E_SWUCB/E_optimal = 0.804, CI [0.754, 0.854] -> tidak lebih dari 1,10: TERPENUHI
+     E_worst - E_SWUCB = +16.58 mJ, CI [+12.44, +20.91] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  SW-UCB tunak: keputusan 162, lintasan 62, arm [24, 95, 31, 12], E/paket sukses 66.62 mJ, PDR 76.3 % CI [72.8, 79.9]
+     E_SWUCB/E_optimal = 0.766, CI [0.717, 0.814] -> tidak lebih dari 1,10: TERPENUHI
+     E_worst - E_SWUCB = +19.84 mJ, CI [+15.89, +24.08] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  H-Minor 3 (LEMAH): arm terbanyak fase tunak [2] (hitungan [24, 95, 31, 12]), arm boleh [2, 3, 4] -> YA; PDR tunak 76.3 % CI [72.8, 79.9] -> >= 80 %: TIDAK; bootstrap arm terbanyak sama 100.0 %
+
+====================================================================================================
+SKENARIO L05  kelas KUAT (arm terbaik 2, setara [1, 3])
+  sapuan ['L05_SWP_1208_1', 'L05_SWP_1211_1']: lintasan 10
+    Arm 1: paket  610, PDR  64.9 %, E/paket sukses  65.73 mJ (ganjil  72.61)
+    Arm 2: paket  630, PDR  76.7 %, E/paket sukses  60.34 mJ (ganjil  65.77)
+    Arm 3: paket  640, PDR  84.8 %, E/paket sukses  70.16 mJ (ganjil  70.57)
+    Arm 4: paket  630, PDR  93.7 %, E/paket sukses  86.00 mJ (ganjil  86.25)
+  statis optimal: Arm 2 (dipilih dari lintasan ganjil), dinilai pada 5 lintasan genap: 55.87 mJ
+  statis worst-case: Arm 4, 86.00 mJ (10 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 295, lintasan 9, arm [121, 83, 74, 17], E/paket sukses 63.60 mJ, PDR 79.6 % CI [76.8, 82.7]
+     E_SWUCB/E_optimal = 1.138, CI [0.925, 1.318] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +22.40 mJ, CI [+19.30, +25.38] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK TEGAS
+  SW-UCB tunak: keputusan 235, lintasan 8, arm [77, 77, 72, 9], E/paket sukses 63.94 mJ, PDR 79.8 % CI [76.1, 83.4]
+     E_SWUCB/E_optimal = 1.144, CI [0.931, 1.325] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +22.06 mJ, CI [+18.72, +25.64] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK TEGAS
+  H-Minor 2 (KUAT): arm terbanyak fase tunak [1, 2] (hitungan [77, 77, 72, 9]) -> TIDAK DIDUKUNG; bootstrap: arm terbanyak sama pada 0.5 % ulangan
+
+====================================================================================================
+SKENARIO L15  kelas KUAT (arm terbaik 2, setara [1, 3])
+  sapuan ['L15_SWP_1208_1']: lintasan 22
+    Arm 1: paket  510, PDR  54.5 %, E/paket sukses  78.59 mJ (ganjil  79.70)
+    Arm 2: paket  510, PDR  68.6 %, E/paket sukses  67.55 mJ (ganjil  73.49)
+    Arm 3: paket  510, PDR  72.5 %, E/paket sukses  82.28 mJ (ganjil  87.70)
+    Arm 4: paket  510, PDR  89.2 %, E/paket sukses  90.45 mJ (ganjil  90.44)
+  statis optimal: Arm 2 (dipilih dari lintasan ganjil), dinilai pada 11 lintasan genap: 62.32 mJ
+  statis worst-case: Arm 4, 90.45 mJ (22 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 235, lintasan 22, arm [60, 80, 48, 47], E/paket sukses 69.84 mJ, PDR 80.0 % CI [76.2, 83.5]
+     E_SWUCB/E_optimal = 1.121, CI [0.946, 1.313] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +20.61 mJ, CI [+13.25, +28.70] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK TEGAS
+  SW-UCB tunak: keputusan 185, lintasan 18, arm [57, 61, 22, 45], E/paket sukses 70.15 mJ, PDR 80.1 % CI [75.3, 84.4]
+     E_SWUCB/E_optimal = 1.126, CI [0.940, 1.327] -> tidak lebih dari 1,10: TIDAK TEGAS
+     E_worst - E_SWUCB = +20.30 mJ, CI [+12.00, +29.15] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK TEGAS
+  H-Minor 2 (KUAT): arm terbanyak fase tunak [2] (hitungan [57, 61, 22, 45]) -> TIDAK DIDUKUNG; bootstrap: arm terbanyak sama pada 46.1 % ulangan
+
+====================================================================================================
+SKENARIO L30  kelas KUAT (arm terbaik 3, setara [1, 2, 4])
+  sapuan ['L30_SWP_1208_1', 'L30_SWP_1209_1']: lintasan 43
+    Arm 1: paket  520, PDR  43.8 %, E/paket sukses  96.86 mJ (ganjil  94.39)
+    Arm 2: paket  500, PDR  57.8 %, E/paket sukses  79.62 mJ (ganjil  71.43)
+    Arm 3: paket  540, PDR  79.6 %, E/paket sukses  74.32 mJ (ganjil  75.01)
+    Arm 4: paket  530, PDR  91.9 %, E/paket sukses  87.07 mJ (ganjil  84.36)
+  statis optimal: Arm 2 (dipilih dari lintasan ganjil), dinilai pada 21 lintasan genap: 89.92 mJ
+  statis worst-case: Arm 4, 87.07 mJ (38 lintasan); ada arm sapuan dengan PDR >= 80 %: ya
+  SW-UCB semua: keputusan 262, lintasan 47, arm [32, 178, 32, 20], E/paket sukses 66.72 mJ, PDR 76.5 % CI [73.7, 79.5]
+     E_SWUCB/E_optimal = 0.742, CI [0.513, 0.999] -> tidak lebih dari 1,10: TERPENUHI
+     E_worst - E_SWUCB = +20.35 mJ, CI [+15.40, +26.30] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  SW-UCB tunak: keputusan 191, lintasan 32, arm [13, 151, 11, 16], E/paket sukses 66.90 mJ, PDR 75.8 % CI [72.5, 79.3]
+     E_SWUCB/E_optimal = 0.744, CI [0.514, 1.007] -> tidak lebih dari 1,10: TERPENUHI
+     E_worst - E_SWUCB = +20.18 mJ, CI [+14.90, +26.34] -> lebih rendah dari worst-case: TERPENUHI
+     PDR >= 80 %: TIDAK
+  H-Minor 2 (KUAT): arm terbanyak fase tunak [2] (hitungan [13, 151, 11, 16]) -> TIDAK DIDUKUNG; bootstrap: arm terbanyak sama pada 100.0 % ulangan
+
+====================================================================================================
+RINGKASAN
+K05 KUAT  | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.029), PDR TERPENUHI | tunak: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.028), PDR TERPENUHI | DIDUKUNG
+K15 KUAT  | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (0.996), PDR TIDAK | tunak: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.005), PDR TIDAK | DIDUKUNG
+K30 LEMAH | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TERPENUHI (0.804), PDR TIDAK | tunak: <worst TERPENUHI, <=1,10 opt TERPENUHI (0.766), PDR TIDAK | H-Minor 3: arm YA, PDR TIDAK
+L05 KUAT  | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.138), PDR TIDAK TEGAS | tunak: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.144), PDR TIDAK TEGAS | TIDAK DIDUKUNG
+L15 KUAT  | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.121), PDR TIDAK TEGAS | tunak: <worst TERPENUHI, <=1,10 opt TIDAK TEGAS (1.126), PDR TIDAK TEGAS | TIDAK DIDUKUNG
+L30 KUAT  | H-Mayor(b) semua: <worst TERPENUHI, <=1,10 opt TERPENUHI (0.742), PDR TIDAK | tunak: <worst TERPENUHI, <=1,10 opt TERPENUHI (0.744), PDR TIDAK | TIDAK DIDUKUNG
