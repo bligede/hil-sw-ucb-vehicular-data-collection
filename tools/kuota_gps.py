@@ -18,13 +18,16 @@ import xml.etree.ElementTree as ET
 
 folder, ID, gpx, vmin, vmax = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), float(sys.argv[5])
 keluar = sys.argv[sys.argv.index("--csv") + 1] if "--csv" in sys.argv else None
+# berkas *_gabungan_gateway.csv (dibuat untuk A.2) tidak ikut: isinya salinan bagian lain dan menggeser offset jam
+# --keputusan berkas.csv: satu baris per keputusan node (t agen, seq, arm, status); tidak mengubah hitungan
+keluar_kep = sys.argv[sys.argv.index("--keputusan") + 1] if "--keputusan" in sys.argv else None
 JEDA = 20.0
 
 # 1. gateway: seq->ts dan cakupan per bagian
 pts = {}
 cakupan = []
 offs = []
-for g in sorted(glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv"))):
+for g in sorted(g for g in glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv")) if "_gabungan_" not in g):
     rows = [r for r in csv.reader(open(g, encoding="utf-8", errors="replace")) if r]
     D = [(int(r[3]), int(r[1])) for r in rows if r[0] == "DATA" and len(r) > 3 and r[1].isdigit() and r[3].isdigit()]
     for s, t in D:
@@ -68,7 +71,7 @@ for ln in open(os.path.join(folder, ID + "_node.txt"), encoding="utf-8", errors=
         last = int(m.group(1)); continue
     m = re.match(r"UPD,t=(\d+),arm=(\d)", ln)
     if m and last is not None:
-        dec.append((last, int(m.group(2))))
+        dec.append((last, int(m.group(2)), int(m.group(1))))
 
 # 3. GPS
 ns = {"g": "http://www.topografix.com/GPX/1/1"}
@@ -97,10 +100,11 @@ def s_at(t):
 
 # 4. kelompokkan per lintasan
 rec = []
-for s, a in dec:
+for s, a, tg in dec:
     tpc = seq2pc(s)
     tercatat = any(lo <= s <= hi for lo, hi, _ in cakupan)
-    rec.append([s, a, tpc, tercatat])
+    rec.append([s, a, tpc, tercatat, tg])
+status = {}
 lin = []
 for r in rec:
     if lin and r[2] - lin[-1][-1][2] <= JEDA:
@@ -150,7 +154,7 @@ if os.environ.get("MODE", "lalu") == "kontak":
     # cara SOP (olah_lintasan_gps.py): lintasan = kontak gateway (DATA dengan jeda <= 20 s), kecepatan = |s_keluar - s_masuk| / lama
     # kontak; tambahan keputusan 9 Des: kontak yang GPS-nya berlubang (> 5 s) tidak dihitung
     KT = []
-    for g in sorted(glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv"))):
+    for g in sorted(g for g in glob.glob(os.path.join(folder, os.environ.get("GGLOB", ID + "*") + "_gateway.csv")) if "_gabungan_" not in g):
         Dt = sorted(int(r[1]) / 1000 + off for r in csv.reader(open(g, encoding="utf-8", errors="replace"))
                     if r and r[0] == "DATA" and len(r) > 3 and r[1].isdigit())
         if not Dt: continue
@@ -189,14 +193,14 @@ for i, L in enumerate(lin, 1):
     ns = nl = nc = ng = 0
     for r, v in zip(L, vs):
         tot["semua"] += 1
-        if not r[3]: continue
+        if not r[3]: status[id(r)] = (i, "tidak_tercatat"); continue
         tot["tercatat"] += 1
-        if v is None: tot["tanpa_gps"] += 1; ng += 1
+        if v is None: tot["tanpa_gps"] += 1; ng += 1; status[id(r)] = (i, "tanpa_gps")
         elif DIAM_CEK and (lambda w: w is not None and w < DIAM_KMJ)(v_at(r[2])):
-            tot["diam"] += 1; nl += 1  # motor diam saat keputusan (GPS +-HW s di bawah DIAM_KMJ): tidak sah
-        elif vmin <= v <= vmax: tot["sah"] += 1; ns += 1
-        elif v < vmin: tot["lambat"] += 1; nl += 1
-        else: tot["cepat"] += 1; nc += 1
+            tot["diam"] += 1; nl += 1; status[id(r)] = (i, "diam")  # motor diam saat keputusan (GPS +-HW s di bawah DIAM_KMJ): tidak sah
+        elif vmin <= v <= vmax: tot["sah"] += 1; ns += 1; status[id(r)] = (i, "sah")
+        elif v < vmin: tot["lambat"] += 1; nl += 1; status[id(r)] = (i, "lambat")
+        else: tot["cepat"] += 1; nc += 1; status[id(r)] = (i, "cepat")
     vv = [v for v in vs if v is not None]
     jam = dt.datetime.fromtimestamp(L[0][2]).strftime("%H:%M:%S")
     rng = "-" if not vv else "%.1f-%.1f" % (min(vv), max(vv))
@@ -212,3 +216,9 @@ print("JUMLAH: keputusan %(semua)d, tercatat gateway %(tercatat)d, SAH %(sah)d, 
 if keluar:
     with open(keluar, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f); w.writerow(["lintasan", "jam_mulai", "keputusan", "tercatat_gateway", "v_kmj_rentang", "sah", "lambat", "cepat", "tanpa_gps"]); w.writerows(baris)
+if keluar_kep:
+    with open(keluar_kep, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f); w.writerow(["t", "seq", "arm", "lintasan", "status"])
+        for r in rec:
+            li, stt = status.get(id(r), ("-", "di_luar"))
+            w.writerow([r[4], r[0], r[1], li, stt])
