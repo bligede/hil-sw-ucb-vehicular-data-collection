@@ -1,0 +1,100 @@
+K05 kelas KUAT  n [53, 53, 49, 52] rata ['0.126', '0.270', '0.133', '-0.038'] terbaik Arm 2
+K15 kelas KUAT  n [56, 54, 55, 56] rata ['-0.023', '0.058', '0.079', '-0.089'] terbaik Arm 3
+K30 kelas LEMAH n [59, 54, 59, 59] rata ['-0.381', '-0.242', '-0.192', '-0.151'] terbaik Arm 4
+L05 kelas KUAT  n [61, 63, 64, 63] rata ['0.015', '0.101', '-0.011', '-0.142'] terbaik Arm 2
+L15 kelas KUAT  n [51, 51, 51, 51] rata ['-0.114', '-0.028', '-0.134', '-0.245'] terbaik Arm 2
+L30 kelas KUAT  n [52, 50, 54, 53] rata ['-0.268', '-0.152', '-0.086', '-0.223'] terbaik Arm 3
+Pemeriksaan: kumpulan reward sama dengan A2_SKENARIO_1212.json (n dan rata-rata).
+
+A. Simulasi offline, 200 percobaan berpasangan (benih 1001-1200), gagal = 250 untuk median
+
+L30->K30 (UTAMA), arm terbaik baru Arm 4
+  SW-UCB          : greedy median  49.0, rata  66.8, gagal   8 | dominasi median  46.0, gagal  10 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 146 | dominasi median 250.0, gagal 122 | SW-UCB cepat 156, seri   8, UCB1 cepat  36, p = 5.3e-19 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 142 | dominasi median 200.0, gagal  98 | SW-UCB cepat 159, seri   9, UCB1 cepat  32, p = 1.9e-21 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 165 | dominasi median 162.5, gagal  66 | SW-UCB cepat 184, seri   9, UCB1 cepat   7, p = 1.1e-45 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 167 | dominasi median  88.5, gagal  32 | SW-UCB cepat 186, seri   6, UCB1 cepat   8, p = 3.6e-45 | bagian 2 TERPENUHI
+
+K30->L30 (UTAMA), arm terbaik baru Arm 3
+  SW-UCB          : greedy median  33.0, rata  55.5, gagal   4 | dominasi median  39.5, gagal   5 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 203.0, gagal  94 | dominasi median 153.5, gagal  92 | SW-UCB cepat 132, seri  10, UCB1 cepat  58, p = 8.2e-08 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 142.5, gagal  75 | dominasi median  94.5, gagal  73 | SW-UCB cepat 141, seri   5, UCB1 cepat  54, p = 3.8e-10 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median  98.0, gagal  55 | dominasi median  45.0, gagal  45 | SW-UCB cepat 136, seri  10, UCB1 cepat  54, p = 2.4e-09 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median  86.5, gagal  42 | dominasi median  35.0, gagal  24 | SW-UCB cepat 138, seri  10, UCB1 cepat  52, p = 3.5e-10 | bagian 2 TERPENUHI
+
+K05->K30 (pelengkap), arm terbaik baru Arm 4
+  SW-UCB          : greedy median  63.5, rata  81.5, gagal   5 | dominasi median  65.0, gagal   9 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 199 | dominasi median 250.0, gagal 194 | SW-UCB cepat 194, seri   5, UCB1 cepat   1, p = 7.8e-57 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 200 | dominasi median 250.0, gagal 194 | SW-UCB cepat 195, seri   5, UCB1 cepat   0, p = 4e-59 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 200 | dominasi median 250.0, gagal 197 | SW-UCB cepat 195, seri   5, UCB1 cepat   0, p = 4e-59 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 200 | dominasi median 250.0, gagal 199 | SW-UCB cepat 195, seri   5, UCB1 cepat   0, p = 4e-59 | bagian 2 TERPENUHI
+
+K30->K05 (pelengkap), arm terbaik baru Arm 2
+  SW-UCB          : greedy median  37.5, rata  38.0, gagal   0 | dominasi median  37.5, gagal   0 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 186 | dominasi median 250.0, gagal 186 | SW-UCB cepat 187, seri   2, UCB1 cepat  11, p = 1.8e-42 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 184 | dominasi median 250.0, gagal 184 | SW-UCB cepat 184, seri   4, UCB1 cepat  12, p = 1e-40 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 182 | dominasi median 250.0, gagal 182 | SW-UCB cepat 185, seri   1, UCB1 cepat  14, p = 3e-39 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 147 | dominasi median 250.0, gagal 149 | SW-UCB cepat 164, seri   1, UCB1 cepat  35, p = 3.7e-21 | bagian 2 TERPENUHI
+
+K15->K30 (pelengkap), arm terbaik baru Arm 4
+  SW-UCB          : greedy median  63.5, rata  80.3, gagal   2 | dominasi median  61.0, gagal  13 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 196 | dominasi median 250.0, gagal 158 | SW-UCB cepat 196, seri   2, UCB1 cepat   2, p = 9.8e-56 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 196 | dominasi median 250.0, gagal 157 | SW-UCB cepat 196, seri   2, UCB1 cepat   2, p = 9.8e-56 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 198 | dominasi median 250.0, gagal 144 | SW-UCB cepat 196, seri   2, UCB1 cepat   2, p = 9.8e-56 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 200 | dominasi median 250.0, gagal 164 | SW-UCB cepat 198, seri   2, UCB1 cepat   0, p = 5e-60 | bagian 2 TERPENUHI
+
+K30->K15 (pelengkap), arm terbaik baru Arm 3
+  SW-UCB          : greedy median  35.0, rata  50.3, gagal   3 | dominasi median  43.5, gagal   8 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 142 | dominasi median 250.0, gagal 143 | SW-UCB cepat 144, seri  11, UCB1 cepat  45, p = 2.8e-13 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 137 | dominasi median 250.0, gagal 139 | SW-UCB cepat 147, seri  12, UCB1 cepat  41, p = 3.3e-15 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 108 | dominasi median 250.0, gagal 113 | SW-UCB cepat 135, seri   9, UCB1 cepat  56, p = 1e-08 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median  51.5, gagal  67 | dominasi median  31.5, gagal  69 | SW-UCB cepat 125, seri   8, UCB1 cepat  67, p = 3.4e-05 | bagian 2 TERPENUHI
+
+L05->K30 (pelengkap), arm terbaik baru Arm 4
+  SW-UCB          : greedy median  56.0, rata  77.1, gagal   5 | dominasi median  55.5, gagal   9 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 191 | dominasi median 250.0, gagal 147 | SW-UCB cepat 188, seri   5, UCB1 cepat   7, p = 7.9e-47 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 195 | dominasi median 250.0, gagal 147 | SW-UCB cepat 192, seri   5, UCB1 cepat   3, p = 4.9e-53 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 199 | dominasi median 250.0, gagal 127 | SW-UCB cepat 194, seri   5, UCB1 cepat   1, p = 7.8e-57 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 200 | dominasi median 250.0, gagal 144 | SW-UCB cepat 195, seri   5, UCB1 cepat   0, p = 4e-59 | bagian 2 TERPENUHI
+
+K30->L05 (pelengkap), arm terbaik baru Arm 2
+  SW-UCB          : greedy median  46.5, rata  69.9, gagal   8 | dominasi median  55.5, gagal  15 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 176 | dominasi median 250.0, gagal 176 | SW-UCB cepat 174, seri  10, UCB1 cepat  16, p = 1e-34 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 165 | dominasi median 250.0, gagal 165 | SW-UCB cepat 168, seri  10, UCB1 cepat  22, p = 5e-29 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 134 | dominasi median 250.0, gagal 135 | SW-UCB cepat 169, seri   6, UCB1 cepat  25, p = 1.9e-27 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 122 | dominasi median 250.0, gagal 122 | SW-UCB cepat 150, seri   6, UCB1 cepat  44, p = 9.8e-15 | bagian 2 TERPENUHI
+
+L15->K30 (pelengkap), arm terbaik baru Arm 4
+  SW-UCB          : greedy median  50.0, rata  64.4, gagal   2 | dominasi median  46.5, gagal   4 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 157 | dominasi median 250.0, gagal 129 | SW-UCB cepat 182, seri   2, UCB1 cepat  16, p = 7.8e-37 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 168 | dominasi median 250.0, gagal 114 | SW-UCB cepat 189, seri   2, UCB1 cepat   9, p = 5.6e-45 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 250.0, gagal 179 | dominasi median 147.0, gagal  65 | SW-UCB cepat 198, seri   2, UCB1 cepat   0, p = 5e-60 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median 250.0, gagal 193 | dominasi median 123.5, gagal  47 | SW-UCB cepat 198, seri   2, UCB1 cepat   0, p = 5e-60 | bagian 2 TERPENUHI
+
+K30->L15 (pelengkap), arm terbaik baru Arm 2
+  SW-UCB          : greedy median  51.0, rata  68.9, gagal   4 | dominasi median  50.5, gagal  11 | bagian 1 TIDAK
+  UCB1 xi 0.05    : greedy median 250.0, gagal 144 | dominasi median 250.0, gagal 144 | SW-UCB cepat 162, seri   3, UCB1 cepat  35, p = 1e-20 | bagian 2 TERPENUHI
+  UCB1 xi 0.1     : greedy median 250.0, gagal 127 | dominasi median 250.0, gagal 127 | SW-UCB cepat 161, seri   6, UCB1 cepat  33, p = 2e-21 | bagian 2 TERPENUHI
+  UCB1 xi 0.2     : greedy median 216.5, gagal  96 | dominasi median 169.5, gagal  87 | SW-UCB cepat 149, seri   5, UCB1 cepat  46, p = 7.1e-14 | bagian 2 TERPENUHI
+  UCB1 xi 0.5     : greedy median  93.0, gagal  55 | dominasi median  47.5, gagal  45 | SW-UCB cepat 137, seri   5, UCB1 cepat  58, p = 1.5e-08 | bagian 2 TERPENUHI
+Putusan L30-K30 (UTAMA): bagian 1 tidak, bagian 2 terpenuhi -> H-Minor 1 TIDAK DIDUKUNG
+Putusan K05-K30 (pelengkap): bagian 1 tidak, bagian 2 terpenuhi -> H-Minor 1 TIDAK DIDUKUNG
+Putusan K15-K30 (pelengkap): bagian 1 tidak, bagian 2 terpenuhi -> H-Minor 1 TIDAK DIDUKUNG
+Putusan L05-K30 (pelengkap): bagian 1 tidak, bagian 2 terpenuhi -> H-Minor 1 TIDAK DIDUKUNG
+Putusan L15-K30 (pelengkap): bagian 1 tidak, bagian 2 terpenuhi -> H-Minor 1 TIDAK DIDUKUNG
+
+B. Peragaan di perangkat (12 Des, satu agen)
+  Awal K05    sebaran arm greedy Arm 1..4 = [89, 131, 10, 0]; arm setara arm terbaik (A.2): [1]
+  Awal K05    t   1..230 (-), arm terbaik K05 = Arm 2: perpindahan greedy 2 keputusan
+  K05 -> K30  sebaran arm greedy Arm 1..4 = [48, 164, 20, 8]; arm setara arm terbaik (A.2): [2, 3]
+  K05 -> K30  t 231..470 (kuat ke lemah), arm terbaik K30 = Arm 4: perpindahan greedy tidak terjadi dalam 240 keputusan
+  K30 -> K15  sebaran arm greedy Arm 1..4 = [154, 72, 11, 4]; arm setara arm terbaik (A.2): [1, 2]
+  K30 -> K15  t 471..711 (lemah ke kuat), arm terbaik K15 = Arm 3: perpindahan greedy tidak terjadi dalam 241 keputusan
+
+C. Lintasan terpotong oleh ACK hilang (lintasan dengan >= 1 keputusan sah)
+  K05  sapuan  8 dari 13 lintasan | SW-UCB 14 dari 16 lintasan
+  K15  sapuan 10 dari 34 lintasan | SW-UCB 23 dari 55 lintasan
+  K30  sapuan  9 dari 73 lintasan | SW-UCB 33 dari 81 lintasan
+  L05  sapuan  9 dari 10 lintasan | SW-UCB  5 dari  9 lintasan
+  L15  sapuan 20 dari 22 lintasan | SW-UCB 15 dari 22 lintasan
+  L30  sapuan 25 dari 43 lintasan | SW-UCB 31 dari 47 lintasan

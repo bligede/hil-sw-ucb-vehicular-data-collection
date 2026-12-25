@@ -1,0 +1,49 @@
+R TERUKUR PER SKENARIO (tools/zona_r.py, aturan di kepala skrip)
+Satuan meter dan detik. R = setengah panjang zona; batas zona = posisi terjauh sebelum dan sesudah node dari paket yang diterima gateway (selubung).
+
+Sk   Rekaman    Lin  R med     R P10-P90   masuk  keluar panjang   lama lama min-maks      v  tGPS
+K05  sapuan      13     72         45-95      86      53     144    100        44-331    5.2     0
+K05  swucb       16     56         49-68      74      35     111     73        60-561    5.4     0
+K05  gabungan    29     59         49-81      76      38     117     93        44-561    5.4     0
+K15  sapuan      34     73         40-94      64      58     146     54        15-218   13.3     0
+K15  swucb       54     38         20-62      46      29      76     28         5-610   12.6     1
+K15  gabungan    88     42         23-84      52      35      84     44         5-610   12.7     1
+K30  sapuan      72     44         21-80      37      49      87     11         1-206   27.8     1
+K30  swucb       81     39         18-65      58      24      78     22         2-177   20.5     0
+K30  gabungan   153     41         19-76      47      33      82     16         1-206   25.2     1
+L05  sapuan      10    112       100-136     145      78     224    156       122-202    5.4     0
+L05  swucb        9    146       138-154     155     134     292    200       171-217    5.6     0
+L05  gabungan    19    134       103-151     150     122     269    176       122-217    5.4     0
+L15  sapuan      22     92        78-101     136      43     185     47        37-114   14.0     0
+L15  swucb       22    132        98-138     146     110     263     66         7-277   14.6     0
+L15  gabungan    44    100        80-137     140      64     201     55         7-277   14.0     0
+L30  sapuan      43     83        64-108     131      41     166     22        10-100   27.7     0
+L30  swucb       47    115        86-138     142      85     230     30         11-95   29.3     0
+L30  gabungan    90     98        67-134     137      56     195     27        10-100   28.5     0
+
+Pembanding aturan awal (paket pertama sampai paket terakhir) dan lintasan berlama kontak > 240 s
+  K05  sapuan    R awal   72 (masuk   86, keluar   53); lama > 240 s: 2 lintasan
+  K05  swucb     R awal   55 (masuk   74, keluar   35); lama > 240 s: 3 lintasan
+  K05  gabungan  R awal   57 (masuk   76, keluar   38); lama > 240 s: 5 lintasan
+  K15  sapuan    R awal   60 (masuk   48, keluar   58); lama > 240 s: 0 lintasan
+  K15  swucb     R awal   33 (masuk   33, keluar   29); lama > 240 s: 1 lintasan
+  K15  gabungan  R awal   40 (masuk   39, keluar   35); lama > 240 s: 1 lintasan
+  K30  sapuan    R awal   43 (masuk   30, keluar   49); lama > 240 s: 0 lintasan
+  K30  swucb     R awal   33 (masuk   44, keluar   19); lama > 240 s: 0 lintasan
+  K30  gabungan  R awal   39 (masuk   36, keluar   31); lama > 240 s: 0 lintasan
+  L05  sapuan    R awal  112 (masuk  145, keluar   78); lama > 240 s: 0 lintasan
+  L05  swucb     R awal  146 (masuk  153, keluar  134); lama > 240 s: 0 lintasan
+  L05  gabungan  R awal  134 (masuk  149, keluar  122); lama > 240 s: 0 lintasan
+  L15  sapuan    R awal   86 (masuk  135, keluar   43); lama > 240 s: 0 lintasan
+  L15  swucb     R awal  130 (masuk  140, keluar  110); lama > 240 s: 1 lintasan
+  L15  gabungan  R awal   99 (masuk  136, keluar   64); lama > 240 s: 1 lintasan
+  L30  sapuan    R awal   80 (masuk  124, keluar   39); lama > 240 s: 0 lintasan
+  L30  swucb     R awal  114 (masuk  134, keluar   85); lama > 240 s: 0 lintasan
+  L30  gabungan  R awal   93 (masuk  132, keluar   54); lama > 240 s: 0 lintasan
+
+Pelengkap: taksiran jarak lateral d dari GPS (ketelitian GPS HP beberapa meter) dan jumlah titik GPS per hari
+  1208: d sekitar 2.9 m, 8428 titik GPS
+  1209: d sekitar 4.0 m, 7149 titik GPS
+  1210: d sekitar 5.9 m, 12158 titik GPS
+  1211: d sekitar 4.7 m, 11240 titik GPS
+  1212: d sekitar 4.1 m, 19380 titik GPS
